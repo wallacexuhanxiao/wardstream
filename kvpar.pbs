@@ -1,0 +1,47 @@
+#!/bin/bash
+#PBS -P CFP04-CF-057
+#PBS -N wskvpar
+#PBS -j oe
+#PBS -k oed
+#PBS -l select=1:ncpus=12:mem=200gb:ngpus=1
+# Runs the kv lines of $WS_PLAN, up to $WS_PAR of them at the same time on the one GPU
+# (each stream_kv.py process needs ~19 GB; single-stream decoding leaves the GPU mostly idle).
+# Plan line format, same as job.pbs:  name | kv | python | model | extra args
+# Decision latencies measured this way are inflated by sharing the GPU; stats.json records
+# `concurrent` so they are never compared with solo runs.
+set -uo pipefail
+W=/scratch/e0985859/wardstream
+IMAGE=/app1/common/singularity-img/hopper/pytorch/pytorch_2.7.0_cuda_12.8.sif
+COMPAT=/scratch/e0985859/semantic_verifier/compat_libs/x11-ubuntu22
+PLAN=${WS_PLAN:?set WS_PLAN}
+PAR=${WS_PAR:-5}
+module load singularity
+mkdir -p $W/runs $W/logs
+echo "host $(hostname) job ${PBS_JOBID:-?} start $(date -Is) par=$PAR"
+nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
+
+run_one() {
+  local name=$1 py=$2 model=$3 extra=$4 out=$W/runs/$1 t0=$(date +%s)
+  local LDP=""; [[ $py == *pt27cu128* ]] && LDP="--env LD_LIBRARY_PATH=$COMPAT:/usr/local/cuda/compat/lib:/.singularity.d/libs"
+  singularity exec --nv -e $LDP --env HF_HUB_OFFLINE=1 --env TRANSFORMERS_OFFLINE=1 --env PYTHONNOUSERSITE=1 \
+    --env XDG_CACHE_HOME=$W/cache --env PYTHONPATH=$W/code --env PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True \
+    --env OMP_NUM_THREADS=2 --env WS_CONCURRENT=$PAR \
+    "$IMAGE" $py -u $W/code/stream_kv.py --manifest $W/clips_manifest.json --clips $W/clips \
+    --model $model --out $out $extra > $out/run.log 2>&1 < /dev/null
+  echo "$name rc=$? sec=$(( $(date +%s) - t0 ))"
+}
+
+mapfile -t PLAN_LINES < "$PLAN"   # read up front: /scratch is a network filesystem
+for line in "${PLAN_LINES[@]}"; do
+  IFS='|' read -r name kind py model extra <<< "$line"
+  name=$(echo $name); kind=$(echo $kind); py=$(echo $py); model=$(echo $model)
+  [[ -z "$name" || "$name" == \#* ]] && continue
+  [[ $kind != kv ]] && { echo "skip $name (kind $kind not supported here)"; continue; }
+  [[ -s $W/runs/$name/stats.json ]] && { echo "skip $name (done)"; continue; }
+  mkdir -p $W/runs/$name
+  while (( $(jobs -rp | wc -l) >= PAR )); do wait -n; done
+  run_one "$name" "$py" "$model" "$extra" &
+  sleep 40   # stagger model loading (host RAM)
+done
+wait
+echo "end $(date -Is)"

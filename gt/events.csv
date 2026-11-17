@@ -1,0 +1,21 @@
+# clip,time,event   (approximate to +-3 s)
+c05,8,turning
+c07,33,getting_out_of_bed
+c01,232,turning
+c01,258,turning
+c03,142,getting_out_of_bed
+c03,182,turning
+c09,152,getting_out_of_bed
+c10,12,turning
+c10,70,turning
+c10,144,getting_out_of_bed
+# c10 also turns side->side (right to left) at ~39 s; not scored because posture is supine/side only
+c27,113,getting_out_of_bed
+c29,12,turning
+c29,26,turning
+c29,33,turning
+c29,44,turning
+c29,116,getting_out_of_bed
+c31,40,turning
+c31,171,getting_out_of_bed
+c18,3,getting_out_of_bed

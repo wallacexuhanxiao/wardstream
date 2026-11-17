@@ -1,0 +1,50 @@
+#!/bin/bash
+#PBS -P CFP04-CF-057
+#PBS -N wardstream
+#PBS -j oe
+#PBS -k oed
+#PBS -l select=1:ncpus=12:mem=128gb:ngpus=1
+# Runs every line of $WS_PLAN in order. Line format (| separated):
+#   name | kind (vlm|baseline) | python | model path or - | extra args
+set -uo pipefail
+W=/scratch/e0985859/wardstream
+IMAGE=/app1/common/singularity-img/hopper/pytorch/pytorch_2.7.0_cuda_12.8.sif
+HF=/scratch/Projects/CFP-04/CFP04-CF-057/hf_cache
+PLAN=${WS_PLAN:?set WS_PLAN}
+module load singularity
+mkdir -p $W/runs $W/logs
+echo "host $(hostname) job ${PBS_JOBID:-?} start $(date -Is)"
+nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
+
+# Read the whole plan up front: /scratch is a network filesystem and the plan file may be
+# replaced while the job runs (that killed an earlier job with "read error").
+mapfile -t PLAN_LINES < "$PLAN"
+for line in "${PLAN_LINES[@]}"; do
+  IFS='|' read -r name kind py model extra <<< "$line"
+  name=$(echo $name); kind=$(echo $kind); py=$(echo $py); model=$(echo $model)
+  [[ -z "$name" || "$name" == \#* ]] && continue
+  out=$W/runs/$name
+  if [[ -s $out/stats.json ]]; then echo "skip $name (done)"; continue; fi
+  mkdir -p $out
+  t0=$(date +%s)
+  # the transformers-5 env ships opencv-python (not headless): needs the X11 compat libs
+  COMPAT=/scratch/e0985859/semantic_verifier/compat_libs/x11-ubuntu22
+  LDP=""; [[ $py == *pt27cu128* ]] && LDP="--env LD_LIBRARY_PATH=$COMPAT:/usr/local/cuda/compat/lib:/.singularity.d/libs"
+  if [[ $kind == baseline ]]; then
+    ORT_THREADS=10 OMP_NUM_THREADS=4 $W/venv_baseline/bin/python -u $W/code/run_baseline.py --manifest $W/clips_manifest.json \
+      --clips $W/clips --code $W/baseline_code --out $out > $out/run.log 2>&1 < /dev/null
+  elif [[ $kind == kv ]]; then
+    singularity exec --nv -e $LDP --env HF_HUB_OFFLINE=1 --env TRANSFORMERS_OFFLINE=1 --env PYTHONNOUSERSITE=1 \
+      --env XDG_CACHE_HOME=$W/cache --env PYTHONPATH=$W/code --env PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True \
+      "$IMAGE" $py -u $W/code/stream_kv.py --manifest $W/clips_manifest.json --clips $W/clips \
+      --model $model --out $out $extra > $out/run.log 2>&1 < /dev/null
+  else
+    singularity exec --nv -e $LDP \
+      --env HF_HOME=$W/hf_home --env HF_HUB_OFFLINE=1 --env TRANSFORMERS_OFFLINE=1 \
+      --env PYTHONNOUSERSITE=1 --env XDG_CACHE_HOME=$W/cache --env PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True \
+      "$IMAGE" $py -u $W/code/stream_vlm.py --manifest $W/clips_manifest.json --clips $W/clips \
+      --model $model --out $out $extra > $out/run.log 2>&1 < /dev/null
+  fi
+  echo "$name rc=$? sec=$(( $(date +%s) - t0 ))"
+done
+echo "end $(date -Is)"

@@ -1,0 +1,23 @@
+{
+ "manifest": "/scratch/e0985859/wardstream/clips_manifest.json",
+ "clips": "/scratch/e0985859/wardstream/clips",
+ "model": "/scratch/e0985859/wardstream/hf_home/hub/models--Qwen--Qwen3-VL-8B-Instruct/snapshots/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+ "out": "/scratch/e0985859/wardstream/runs/wsh_s2",
+ "stream": "c01,c02,c04,c05,c06,c07,c08,c11,c12,c13,c14,c15,c16,c17,c18,c20,c21,c22,c23,c24,c25,c26,c28,c30",
+ "window": 4,
+ "scale": 1.0,
+ "crop": "none",
+ "step": 2,
+ "trigger_thr": 0.5,
+ "trigger_head": "/scratch/e0985859/wardstream/heads/info_head.npz",
+ "dump_features": false,
+ "features_only": false,
+ "heartbeat": 30,
+ "qa_every": 0,
+ "qa_methods": "window,rekv,uniform",
+ "retrieve": 16,
+ "no_archive": true,
+ "max_seconds": 0,
+ "barrier_dir": "",
+ "barrier_n": 1
+}

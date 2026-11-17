@@ -1,0 +1,2 @@
+kvj_window4_full | kv | /scratch/e0985859/semantic_verifier/venvs/pt27cu128/bin/python | /scratch/e0985859/wardstream/hf_home/hub/models--Qwen--Qwen3-VL-8B-Instruct/snapshots/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b | --policy window --window 4 --crop none --answer json
+kvj_event_a8_full | kv | /scratch/e0985859/semantic_verifier/venvs/pt27cu128/bin/python | /scratch/e0985859/wardstream/hf_home/hub/models--Qwen--Qwen3-VL-8B-Instruct/snapshots/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b | --policy event --window 4 --anchors 8 --trigger vlm --crop none --answer json

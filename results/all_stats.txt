@@ -1,0 +1,76 @@
+== _baseline_truncated
+{ "c01": {  "ok": false,  "seconds": 41.45268177986145,  "video_seconds": 348.3 }, "c02": {  "ok": false,  "seconds": 12.400166034698486,  "video_seconds": 116.7 }, "c03": {  "ok": false,  "seconds": 21.449193477630615,  "video_seconds": 199.7 }, "c04": {  "ok": false,  "seconds": 10.269632577896118,  "video_seconds": 95.7 }, "c05": {  "ok": false,  "seconds": 5.99325966835022,  "video_seconds": 55.3 }, "c06": {  "ok": false,  "seconds": 9.577012538909912,  "video_seconds": 89.0 }, "c07": {  "ok": false,  "seconds": 4.435611248016357,  "video_seconds": 42.3 }, "c08": {  "ok": false,  "seconds": 5.947911024093628,  "video_seconds": 55.7 }, "c09": {  "ok": false,  "seconds": 20.0532968044281,  "video_seconds": 199.7 }, "c10": {  "ok": false,  "seconds": 19.132503271102905,  "video_seconds": 199.7 }, "c11": {  "ok": false,  "seconds": 3.888416051864624,  "video_seconds": 35.0 }, "c12": {  "ok": false,  "seconds": 7.765896320343018,  "video_seconds": 72.3 }, "c13": {  "ok": false,  "seconds": 4.020514488220215,  "video_seconds": 33.8 }, "c14": {  "ok": false,  "seconds": 15.184426069259644,  "video_seconds": 142.3 }, "c15": {  "ok": false,  "seconds": 4.1498167514801025,  "video_seconds": 36.0 }, "c16": {  "ok": false,  "seconds": 7.421546697616577,  "video_seconds": 70.3 }, "c17": {  "ok": false,  "seconds": 10.112699747085571,  "video_seconds": 91.3 }, "c18": {  "ok": false,  "seconds": 0.8161249160766602,  "video_seconds": 8.3 }, "c19": {  "ok": false,  "seconds": 20.7650203704834,  "video_seconds": 198.0 }, "c20": {  "ok": false,  "seconds": 60.83362317085266,  "video_seconds": 270.2 }, "c21": {  "ok": false,  "seconds": 11.656347036361694,  "video_seconds": 109.0 }, "c22": {  "ok": false,  "seconds": 3.6519737243652344,  "video_seconds": 32.0 }, "c23": {  "ok": false,  "seconds": 9.111888885498047,  "video_seconds": 86.7 }, "c24": {  "ok": false,  "seconds": 4.447222948074341,  "video_seconds": 39.3 }, "c25": {  "ok": false,  "seconds": 10.221706867218018,  "video_seconds": 95.7 }, "c26": {  "ok": false,  "seconds": 1.707683801651001,  "video_seconds": 15.7 }, "c27": {  "ok": false,  "seconds": 18.870336771011353,  "video_seconds": 196.3 }, "c28": {  "ok": false,  "seconds": 18.808896780014038,  "video_seconds": 178.0 }, "c29": {  "ok": false,  "seconds": 17.527108192443848,  "video_seconds": 196.3 }, "c30": {  "ok": false,  "seconds": 4.47928524017334,  "video_seconds": 42.0 }, "c31": {  "ok": false,  "seconds": 19.743220567703247,  "video_seconds": 198.0 }}
+== baseline_fixed
+{ "c01": {  "ok": true,  "seconds": 40.270965337753296,  "video_seconds": 348.3 }, "c02": {  "ok": true,  "seconds": 12.072079420089722,  "video_seconds": 116.7 }, "c03": {  "ok": true,  "seconds": 20.836357593536377,  "video_seconds": 199.7 }, "c04": {  "ok": true,  "seconds": 10.198409080505371,  "video_seconds": 95.7 }, "c05": {  "ok": true,  "seconds": 6.018749237060547,  "video_seconds": 55.3 }, "c06": {  "ok": true,  "seconds": 9.478515386581421,  "video_seconds": 89.0 }, "c07": {  "ok": true,  "seconds": 4.494664430618286,  "video_seconds": 42.3 }, "c08": {  "ok": true,  "seconds": 6.10493540763855,  "video_seconds": 55.7 }, "c09": {  "ok": true,  "seconds": 20.0111186504364,  "video_seconds": 199.7 }, "c10": {  "ok": true,  "seconds": 19.07767343521118,  "video_seconds": 199.7 }, "c11": {  "ok": true,  "seconds": 3.8501155376434326,  "video_seconds": 35.0 }, "c12": {  "ok": true,  "seconds": 7.871038198471069,  "video_seconds": 72.3 }, "c13": {  "ok": true,  "seconds": 4.1010472774505615,  "video_seconds": 33.8 }, "c14": {  "ok": true,  "seconds": 15.33528995513916,  "video_seconds": 142.3 }, "c15": {  "ok": true,  "seconds": 4.139711141586304,  "video_seconds": 36.0 }, "c16": {  "ok": true,  "seconds": 7.635099172592163,  "video_seconds": 70.3 }, "c17": {  "ok": true,  "seconds": 10.100667476654053,  "video_seconds": 91.3 }, "c18": {  "ok": true,  "seconds": 0.8236100673675537,  "video_seconds": 8.3 }, "c19": {  "ok": true,  "seconds": 21.358807802200317,  "video_seconds": 198.0 }, "c20": {  "ok": true,  "seconds": 59.939027547836304,  "video_seconds": 270.2 }, "c21": {  "ok": true,  "seconds": 11.828662157058716,  "video_seconds": 109.0 }, "c22": {  "ok": true,  "seconds": 3.5810329914093018,  "video_seconds": 32.0 }, "c23": {  "ok": true,  "seconds": 9.27624249458313,  "video_seconds": 86.7 }, "c24": {  "ok": true,  "seconds": 4.279728651046753,  "video_seconds": 39.3 }, "c25": {  "ok": true,  "seconds": 10.107578992843628,  "video_seconds": 95.7 }, "c26": {  "ok": true,  "seconds": 1.7355148792266846,  "video_seconds": 15.7 }, "c27": {  "ok": true,  "seconds": 18.51820206642151,  "video_seconds": 196.3 }, "c28": {  "ok": true,  "seconds": 17.71230411529541,  "video_seconds": 178.0 }, "c29": {  "ok": true,  "seconds": 17.24336266517639,  "video_seconds": 196.3 }, "c30": {  "ok": true,  "seconds": 4.643076419830322,  "video_seconds": 42.0 }, "c31": {  "ok": true,  "seconds": 19.801880359649658,  "video_seconds": 198.0 }}
+== kv3_event_w4_a8
+{ "policy": "event", "answer": "mcq", "wall_seconds": 397.62505412101746, "decisions": 1792, "mean_decision_latency": 0.15440588165074587, "peak_mem_gb": 18.713949696}
+== kv3_full
+{ "policy": "full", "answer": "mcq", "wall_seconds": 1098.3698191642761, "decisions": 1792, "mean_decision_latency": 0.479267363303474, "peak_mem_gb": 44.760435712}
+== kv3_redund_b8
+{ "policy": "redundancy", "answer": "mcq", "wall_seconds": 385.0922873020172, "decisions": 1792, "mean_decision_latency": 0.15041454868125065, "peak_mem_gb": 18.358276096}
+== kv3_reprefill_k4
+{ "policy": "reprefill", "wall_seconds": 561.7819936275482, "decisions": 1792, "mean_decision_latency": 0.29723699630371164, "peak_mem_gb": 17.973424128}
+== kv3_window16
+{ "policy": "window", "answer": "mcq", "wall_seconds": 437.5552113056183, "decisions": 1792, "mean_decision_latency": 0.17135348729789257, "peak_mem_gb": 19.067853824}
+== kv3_window4
+{ "policy": "window", "wall_seconds": 374.0032184123993, "decisions": 1792, "mean_decision_latency": 0.14499933259295567, "peak_mem_gb": 18.00614144}
+== kv_event_w4_a8
+{ "policy": "event", "answer": "mcq", "wall_seconds": 835.6608657836914, "decisions": 1792, "mean_decision_latency": 0.27500279394111465, "peak_mem_gb": 17.518273536}
+== kv_full
+{ "policy": "full", "wall_seconds": 2107.6724619865417, "decisions": 1792, "mean_decision_latency": 0.8181498489741769, "peak_mem_gb": 39.856100864}
+== kv_redund_b8
+{ "policy": "redundancy", "answer": "mcq", "wall_seconds": 791.3033442497253, "decisions": 1792, "mean_decision_latency": 0.2530811530138765, "peak_mem_gb": 17.253361664}
+== kv_reprefill_k4
+{ "policy": "reprefill", "wall_seconds": 1280.470641374588, "decisions": 1792, "mean_decision_latency": 0.6965649987437895, "peak_mem_gb": 17.004410368}
+== kv_window16
+{ "policy": "window", "answer": "mcq", "wall_seconds": 895.6044363975525, "decisions": 1792, "mean_decision_latency": 0.30113791594547884, "peak_mem_gb": 17.791990784}
+== kv_window4
+{ "policy": "window", "wall_seconds": 740.27104139328, "decisions": 1792, "mean_decision_latency": 0.23590834545237677, "peak_mem_gb": 17.075784192}
+== kvj_event_w4_a8
+{ "policy": "event", "answer": "json", "wall_seconds": 1551.0940999984741, "decisions": 1792, "mean_decision_latency": 0.7945959788880178, "peak_mem_gb": 18.71529472}
+== kvj_full
+{ "policy": "full", "answer": "json", "wall_seconds": 2001.0108425617218, "decisions": 1792, "mean_decision_latency": 0.981127719927047, "peak_mem_gb": 44.792415744}
+== kvj_reprefill_k4
+{ "policy": "reprefill", "answer": "json", "wall_seconds": 1699.1236085891724, "decisions": 1792, "mean_decision_latency": 0.924212963453361, "peak_mem_gb": 18.00687872}
+== kvj_window4
+{ "policy": "window", "answer": "json", "wall_seconds": 1520.285453081131, "decisions": 1792, "mean_decision_latency": 0.7817185744643211, "peak_mem_gb": 18.006454272}
+== kvjsmoke_window4
+{ "policy": "window", "answer": "json", "wall_seconds": 174.43839693069458, "decisions": 169, "mean_decision_latency": 0.8052804371308998, "peak_mem_gb": 17.96398592}
+== kvsmoke2_window4
+{ "policy": "window", "wall_seconds": 86.72118639945984, "decisions": 169, "mean_decision_latency": 0.25444827841583795, "peak_mem_gb": 17.019885056}
+== kvsmoke_event
+{ "policy": "event", "wall_seconds": 44.64373826980591, "decisions": 69, "mean_decision_latency": 0.31037932547970093, "peak_mem_gb": 17.739693056}
+== kvsmoke_full
+{ "policy": "full", "wall_seconds": 63.60658884048462, "decisions": 69, "mean_decision_latency": 0.41437652145606885, "peak_mem_gb": 20.283667456}
+== kvsmoke_reprefill
+{ "policy": "reprefill", "wall_seconds": 62.93535876274109, "decisions": 69, "mean_decision_latency": 0.7461500997128694, "peak_mem_gb": 16.952510464}
+== q3b_ledger
+{"skipped": true, "reason": "deprioritised to free a GPU slot for the JSON KV controls"}
+== q3vl8b_gate_hints
+{ "n_clips": 31, "video_seconds": 3548.633333333333, "calls": 935, "skipped": 858, "gpu_seconds": 353.5048520565033, "wall_seconds": 408.52880001068115, "parse_fail": 0}
+== q3vl8b_gate_hints_bed
+{ "n_clips": 31, "video_seconds": 3548.633333333333, "calls": 935, "skipped": 858, "gpu_seconds": 266.62899470329285, "wall_seconds": 299.16372656822205, "parse_fail": 0}
+== q3vl8b_ledger_bed_v2
+{ "n_clips": 31, "video_seconds": 3548.633333333333, "calls": 1793, "skipped": 0, "gpu_seconds": 487.65488624572754, "wall_seconds": 520.8274736404419, "parse_fail": 0}
+== q3vl8b_ledger_gate_v2
+{ "n_clips": 31, "video_seconds": 3548.633333333333, "calls": 935, "skipped": 858, "gpu_seconds": 327.06852626800537, "wall_seconds": 370.82103300094604, "parse_fail": 0}
+== q3vl8b_ledger_v2
+{ "n_clips": 31, "video_seconds": 3548.633333333333, "calls": 1793, "skipped": 0, "gpu_seconds": 618.8176131248474, "wall_seconds": 655.7803740501404, "parse_fail": 0}
+== q3vl8b_none_v2
+{ "n_clips": 31, "video_seconds": 3548.633333333333, "calls": 1793, "skipped": 0, "gpu_seconds": 505.9737138748169, "wall_seconds": 544.0553748607635, "parse_fail": 0}
+== q7b_k1_none
+{"skipped": true, "reason": "deprioritised to free a GPU slot for the JSON KV controls"}
+== q7b_ledger
+{"skipped": true, "reason": "deprioritised: Qwen2.5-VL-7B too weak, ledger ablation done on Qwen3-VL"}
+== q7b_ledger_bed
+{"skipped": true, "reason": "deprioritised to free a GPU slot for the JSON KV controls"}
+== q7b_ledger_gate
+{ "n_clips": 31, "video_seconds": 3548.633333333333, "calls": 935, "skipped": 858, "gpu_seconds": 1630.4832990169525, "wall_seconds": 1663.2257070541382, "parse_fail": 0}
+== q7b_ledger_hints
+{ "n_clips": 31, "video_seconds": 3548.633333333333, "calls": 1793, "skipped": 0, "gpu_seconds": 3213.4430689811707, "wall_seconds": 3256.9783046245575, "parse_fail": 0}
+== q7b_none
+{ "n_clips": 31, "video_seconds": 3548.633333333333, "calls": 1793, "skipped": 0, "gpu_seconds": 3099.089623451233, "wall_seconds": 3132.95911693573, "parse_fail": 0}
+== smoke_q3b_ledger
+{ "n_clips": 3, "video_seconds": 133.66666666666669, "calls": 69, "skipped": 0, "gpu_seconds": 105.40126609802246, "wall_seconds": 136.47860741615295, "parse_fail": 0}
+== smoke_q7b_none
+{ "n_clips": 3, "video_seconds": 133.66666666666669, "calls": 69, "skipped": 0, "gpu_seconds": 83.44759821891785, "wall_seconds": 100.4254515171051, "parse_fail": 0}

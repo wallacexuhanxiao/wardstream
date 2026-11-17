@@ -1,0 +1,67 @@
+{
+ "stream": "c19,c10,c27,c09,c03,c29,c31",
+ "segments": [
+  {
+   "clip": "c19",
+   "offset": 0,
+   "dur": 198.0,
+   "frames": 199
+  },
+  {
+   "clip": "c10",
+   "offset": 199,
+   "dur": 199.66666666666666,
+   "frames": 200
+  },
+  {
+   "clip": "c27",
+   "offset": 399,
+   "dur": 196.33333333333334,
+   "frames": 197
+  },
+  {
+   "clip": "c09",
+   "offset": 596,
+   "dur": 199.66666666666666,
+   "frames": 200
+  },
+  {
+   "clip": "c03",
+   "offset": 796,
+   "dur": 199.66666666666666,
+   "frames": 200
+  },
+  {
+   "clip": "c29",
+   "offset": 996,
+   "dur": 196.33333333333334,
+   "frames": 197
+  },
+  {
+   "clip": "c31",
+   "offset": 1193,
+   "dur": 198.0,
+   "frames": 199
+  }
+ ],
+ "stream_seconds": 1392.0,
+ "run_seconds": 603.6132707595825,
+ "realtime_factor": 2.3061123196451883,
+ "frames": 1392,
+ "steps": 696,
+ "full_answers": 574,
+ "alerts": 100,
+ "mean_s": {
+  "encode": 0.05783793895409025,
+  "trigger": 0.02587834548676151,
+  "state": 0.7564514435126807,
+  "alert": 0.42351900577545165,
+  "qa_window": 0.3240369160970052,
+  "qa_rekv": 0.6046820799509685,
+  "qa_uniform": 0.5080880959828694
+ },
+ "gpu_peak_gb": 18.691324928,
+ "gpu_cache_tokens": 618,
+ "cpu_archive_gb": 24.672632832,
+ "concurrent": 1
+}

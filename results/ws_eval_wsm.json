@@ -1,0 +1,365 @@
+{
+ "wsm_s1": {
+  "stats": {
+   "stream": "c19,c10,c27,c09,c03,c29,c31",
+   "segments": [
+    {
+     "clip": "c19",
+     "offset": 0,
+     "dur": 198.0,
+     "frames": 199
+    },
+    {
+     "clip": "c10",
+     "offset": 199,
+     "dur": 199.66666666666666,
+     "frames": 200
+    },
+    {
+     "clip": "c27",
+     "offset": 399,
+     "dur": 196.33333333333334,
+     "frames": 197
+    },
+    {
+     "clip": "c09",
+     "offset": 596,
+     "dur": 199.66666666666666,
+     "frames": 200
+    },
+    {
+     "clip": "c03",
+     "offset": 796,
+     "dur": 199.66666666666666,
+     "frames": 200
+    },
+    {
+     "clip": "c29",
+     "offset": 996,
+     "dur": 196.33333333333334,
+     "frames": 197
+    },
+    {
+     "clip": "c31",
+     "offset": 1193,
+     "dur": 198.0,
+     "frames": 199
+    }
+   ],
+   "stream_seconds": 1392.0,
+   "run_seconds": 1168.527872800827,
+   "realtime_factor": 1.191242444789559,
+   "frames": 1392,
+   "steps": 696,
+   "full_answers": 633,
+   "alerts": 103,
+   "mean_s": {
+    "encode": 0.13565240920275107,
+    "head": null,
+    "trigger": 0.04740503807177489,
+    "state": 1.2980293316110427,
+    "alert": 0.7654538062012312,
+    "qa_window": 0.5779999256134033,
+    "qa_rekv": 0.9797882080078125,
+    "qa_uniform": 0.9683779716491699
+   },
+   "gpu_peak_gb": 18.70503936,
+   "gpu_cache_tokens": 649,
+   "cpu_archive_gb": 24.672632832,
+   "concurrent": 1,
+   "trigger": "yesno",
+   "perception": "marks"
+  },
+  "alerts": 102,
+  "changes": 28
+ },
+ "wsm_s2": {
+  "stats": {
+   "stream": "c01,c02,c04,c05,c06,c07,c08,c11,c12,c13,c14,c15,c16,c17,c18,c20,c21,c22,c23,c24,c25,c26,c28,c30",
+   "segments": [
+    {
+     "clip": "c01",
+     "offset": 0,
+     "dur": 348.3333333333333,
+     "frames": 349
+    },
+    {
+     "clip": "c02",
+     "offset": 349,
+     "dur": 116.66666666666667,
+     "frames": 117
+    },
+    {
+     "clip": "c04",
+     "offset": 466,
+     "dur": 95.66666666666667,
+     "frames": 96
+    },
+    {
+     "clip": "c05",
+     "offset": 562,
+     "dur": 55.333333333333336,
+     "frames": 56
+    },
+    {
+     "clip": "c06",
+     "offset": 618,
+     "dur": 89.0,
+     "frames": 90
+    },
+    {
+     "clip": "c07",
+     "offset": 708,
+     "dur": 42.333333333333336,
+     "frames": 43
+    },
+    {
+     "clip": "c08",
+     "offset": 751,
+     "dur": 55.666666666666664,
+     "frames": 56
+    },
+    {
+     "clip": "c11",
+     "offset": 807,
+     "dur": 35.0,
+     "frames": 36
+    },
+    {
+     "clip": "c12",
+     "offset": 843,
+     "dur": 72.33333333333333,
+     "frames": 73
+    },
+    {
+     "clip": "c13",
+     "offset": 916,
+     "dur": 33.8,
+     "frames": 34
+    },
+    {
+     "clip": "c14",
+     "offset": 950,
+     "dur": 142.33333333333334,
+     "frames": 143
+    },
+    {
+     "clip": "c15",
+     "offset": 1093,
+     "dur": 36.0,
+     "frames": 37
+    },
+    {
+     "clip": "c16",
+     "offset": 1130,
+     "dur": 70.33333333333333,
+     "frames": 71
+    },
+    {
+     "clip": "c17",
+     "offset": 1201,
+     "dur": 91.33333333333333,
+     "frames": 92
+    },
+    {
+     "clip": "c18",
+     "offset": 1293,
+     "dur": 8.333333333333334,
+     "frames": 9
+    },
+    {
+     "clip": "c20",
+     "offset": 1302,
+     "dur": 270.1666666666667,
+     "frames": 270
+    },
+    {
+     "clip": "c21",
+     "offset": 1573,
+     "dur": 109.0,
+     "frames": 110
+    },
+    {
+     "clip": "c22",
+     "offset": 1683,
+     "dur": 32.0,
+     "frames": 33
+    },
+    {
+     "clip": "c23",
+     "offset": 1716,
+     "dur": 86.66666666666667,
+     "frames": 87
+    },
+    {
+     "clip": "c24",
+     "offset": 1803,
+     "dur": 39.333333333333336,
+     "frames": 40
+    },
+    {
+     "clip": "c25",
+     "offset": 1843,
+     "dur": 95.66666666666667,
+     "frames": 96
+    },
+    {
+     "clip": "c26",
+     "offset": 1939,
+     "dur": 15.666666666666666,
+     "frames": 16
+    },
+    {
+     "clip": "c28",
+     "offset": 1955,
+     "dur": 178.0,
+     "frames": 179
+    },
+    {
+     "clip": "c30",
+     "offset": 2134,
+     "dur": 42.0,
+     "frames": 43
+    }
+   ],
+   "stream_seconds": 2177.0,
+   "run_seconds": 1555.4532380104065,
+   "realtime_factor": 1.3995920589580817,
+   "frames": 2176,
+   "steps": 1088,
+   "full_answers": 807,
+   "alerts": 108,
+   "mean_s": {
+    "encode": 0.1410006233217085,
+    "head": null,
+    "trigger": 0.04927134623422342,
+    "state": 1.2892800068766654,
+    "alert": 0.764504055182139,
+    "qa_window": 0.5309895674387614,
+    "qa_rekv": 0.9613271377704762,
+    "qa_uniform": 0.866556997652407
+   },
+   "gpu_peak_gb": 19.202302464,
+   "gpu_cache_tokens": 649,
+   "cpu_archive_gb": 38.660898816,
+   "concurrent": 1,
+   "trigger": "yesno",
+   "perception": "marks"
+  },
+  "alerts": 101,
+  "changes": 16
+ },
+ "summary": {
+  "state": {
+   "macro_f1": 0.3893429213519137,
+   "acc": 0.7481348851089227,
+   "recall": {
+    "lying": 0.901,
+    "sitting": 0.184,
+    "off_bed": 0.067
+   },
+   "n": 3351
+  },
+  "other": {
+   "f1": 0.7568653717347622,
+   "precision": 0.7009925558312655,
+   "recall": 0.8224163027656477,
+   "acc": 0.8732541899441341,
+   "n": 2864
+  },
+  "exercise": {
+   "f1": 0.5010830324909747,
+   "precision": 0.5194610778443114,
+   "recall": 0.4839609483960948,
+   "acc": 0.7234893957583033,
+   "n": 2499
+  },
+  "alerts": {
+   "alerts": 203,
+   "alert_hits": 46,
+   "changes": 44,
+   "change_hits": 40,
+   "exits": 8,
+   "exit_hits": 6,
+   "minutes": 59.483333333333334,
+   "steps": 1784,
+   "full_answers": 1440
+  },
+  "qa": {
+   "window/exit": [
+    4,
+    14
+   ],
+   "window/all": [
+    11,
+    42
+   ],
+   "rekv/exit": [
+    4,
+    14
+   ],
+   "rekv/all": [
+    12,
+    42
+   ],
+   "uniform/exit": [
+    4,
+    14
+   ],
+   "uniform/all": [
+    8,
+    42
+   ],
+   "window/visit": [
+    7,
+    14
+   ],
+   "rekv/visit": [
+    4,
+    14
+   ],
+   "uniform/visit": [
+    3,
+    14
+   ],
+   "window/exercise": [
+    0,
+    14
+   ],
+   "rekv/exercise": [
+    4,
+    14
+   ],
+   "uniform/exercise": [
+    1,
+    14
+   ]
+  },
+  "qa_diag": {
+   "window": [
+    4,
+    32,
+    0,
+    10,
+    0,
+    4
+   ],
+   "rekv": [
+    30,
+    32,
+    7,
+    10,
+    16,
+    14
+   ],
+   "uniform": [
+    22,
+    32,
+    4,
+    10,
+    15,
+    18
+   ]
+  }
+ }
+}

@@ -1,0 +1,1088 @@
+{"t": 0.0, "p_yes": 0.0358, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "side", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"side\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 2.0, "p_yes": 0.0544, "fired": false, "src": [], "called": false}
+{"t": 4.0, "p_yes": 0.0816, "fired": false, "src": [], "called": false}
+{"t": 6.0, "p_yes": 0.0886, "fired": false, "src": [], "called": false}
+{"t": 8.0, "p_yes": 0.102, "fired": false, "src": [], "called": false}
+{"t": 10.0, "p_yes": 0.1647, "fired": false, "src": [], "called": false}
+{"t": 12.0, "p_yes": 0.2017, "fired": false, "src": [], "called": false}
+{"t": 14.0, "p_yes": 0.2354, "fired": false, "src": [], "called": false}
+{"t": 16.0, "p_yes": 0.2764, "fired": false, "src": [], "called": false}
+{"t": 18.0, "p_yes": 0.2917, "fired": false, "src": [], "called": false}
+{"t": 20.0, "p_yes": 0.2975, "fired": false, "src": [], "called": false}
+{"t": 22.0, "p_yes": 0.3077, "fired": false, "src": [], "called": false}
+{"t": 24.0, "p_yes": 0.3384, "fired": false, "src": [], "called": false}
+{"t": 26.0, "p_yes": 0.3597, "fired": false, "src": [], "called": false}
+{"t": 28.0, "p_yes": 0.4084, "fired": false, "src": [], "called": false}
+{"t": 30.0, "p_yes": 0.4312, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": true, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": true, \"event\": \"repetitive leg movement\"}"}
+{"t": 32.0, "p_yes": 0.0682, "fired": false, "src": [], "called": false}
+{"t": 34.0, "p_yes": 0.081, "fired": false, "src": [], "called": false}
+{"t": 36.0, "p_yes": 0.0863, "fired": false, "src": [], "called": false}
+{"t": 38.0, "p_yes": 0.1093, "fired": false, "src": [], "called": false}
+{"t": 40.0, "p_yes": 0.1252, "fired": false, "src": [], "called": false}
+{"t": 42.0, "p_yes": 0.1606, "fired": false, "src": [], "called": false}
+{"t": 44.0, "p_yes": 0.1795, "fired": false, "src": [], "called": false}
+{"t": 46.0, "p_yes": 0.2028, "fired": false, "src": [], "called": false}
+{"t": 48.0, "p_yes": 0.2279, "fired": false, "src": [], "called": false}
+{"t": 50.0, "p_yes": 0.239, "fired": false, "src": [], "called": false}
+{"t": 52.0, "p_yes": 0.2554, "fired": false, "src": [], "called": false}
+{"t": 54.0, "p_yes": 0.2794, "fired": false, "src": [], "called": false}
+{"t": 56.0, "p_yes": 0.329, "fired": false, "src": [], "called": false}
+{"t": 58.0, "p_yes": 0.3556, "fired": false, "src": [], "called": false}
+{"t": 60.0, "p_yes": 0.3689, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": true, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": true, \"event\": \"none\"}"}
+{"t": 62.0, "p_yes": 0.0057, "fired": false, "src": [], "called": false}
+{"t": 64.0, "p_yes": 0.027, "fired": false, "src": [], "called": false}
+{"t": 66.0, "p_yes": 0.043, "fired": false, "src": [], "called": false}
+{"t": 68.0, "p_yes": 0.0514, "fired": false, "src": [], "called": false}
+{"t": 70.0, "p_yes": 0.0737, "fired": false, "src": [], "called": false}
+{"t": 72.0, "p_yes": 0.1673, "fired": false, "src": [], "called": false}
+{"t": 74.0, "p_yes": 0.2222, "fired": false, "src": [], "called": false}
+{"t": 76.0, "p_yes": 0.2385, "fired": false, "src": [], "called": false}
+{"t": 78.0, "p_yes": 0.2584, "fired": false, "src": [], "called": false}
+{"t": 80.0, "p_yes": 0.3066, "fired": false, "src": [], "called": false}
+{"t": 82.0, "p_yes": 0.328, "fired": false, "src": [], "called": false}
+{"t": 84.0, "p_yes": 0.377, "fired": false, "src": [], "called": false}
+{"t": 86.0, "p_yes": 0.4422, "fired": false, "src": [], "called": false}
+{"t": 88.0, "p_yes": 0.4494, "fired": false, "src": [], "called": false}
+{"t": 90.0, "p_yes": 0.463, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 92.0, "p_yes": 0.0339, "fired": false, "src": [], "called": false}
+{"t": 94.0, "p_yes": 0.0463, "fired": false, "src": [], "called": false}
+{"t": 96.0, "p_yes": 0.0633, "fired": false, "src": [], "called": false}
+{"t": 98.0, "p_yes": 0.0716, "fired": false, "src": [], "called": false}
+{"t": 100.0, "p_yes": 0.0802, "fired": false, "src": [], "called": false}
+{"t": 102.0, "p_yes": 0.0984, "fired": false, "src": [], "called": false}
+{"t": 104.0, "p_yes": 0.1112, "fired": false, "src": [], "called": false}
+{"t": 106.0, "p_yes": 0.1189, "fired": false, "src": [], "called": false}
+{"t": 108.0, "p_yes": 0.187, "fired": false, "src": [], "called": false}
+{"t": 110.0, "p_yes": 0.1925, "fired": false, "src": [], "called": false}
+{"t": 112.0, "p_yes": 0.2098, "fired": false, "src": [], "called": false}
+{"t": 114.0, "p_yes": 0.2246, "fired": false, "src": [], "called": false}
+{"t": 116.0, "p_yes": 0.2637, "fired": false, "src": [], "called": false}
+{"t": 118.0, "p_yes": 0.2774, "fired": false, "src": [], "called": false}
+{"t": 120.0, "p_yes": 0.3032, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 122.0, "p_yes": 0.0132, "fired": false, "src": [], "called": false}
+{"t": 124.0, "p_yes": 0.0274, "fired": false, "src": [], "called": false}
+{"t": 126.0, "p_yes": 0.0331, "fired": false, "src": [], "called": false}
+{"t": 128.0, "p_yes": 0.0516, "fired": false, "src": [], "called": false}
+{"t": 130.0, "p_yes": 0.0616, "fired": false, "src": [], "called": false}
+{"t": 132.0, "p_yes": 0.0927, "fired": false, "src": [], "called": false}
+{"t": 134.0, "p_yes": 0.1163, "fired": false, "src": [], "called": false}
+{"t": 136.0, "p_yes": 0.1324, "fired": false, "src": [], "called": false}
+{"t": 138.0, "p_yes": 0.1452, "fired": false, "src": [], "called": false}
+{"t": 140.0, "p_yes": 0.1703, "fired": false, "src": [], "called": false}
+{"t": 142.0, "p_yes": 0.1802, "fired": false, "src": [], "called": false}
+{"t": 144.0, "p_yes": 0.2054, "fired": false, "src": [], "called": false}
+{"t": 146.0, "p_yes": 0.2457, "fired": false, "src": [], "called": false}
+{"t": 148.0, "p_yes": 0.2568, "fired": false, "src": [], "called": false}
+{"t": 150.0, "p_yes": 0.3047, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 152.0, "p_yes": 0.0591, "fired": false, "src": [], "called": false}
+{"t": 154.0, "p_yes": 0.0674, "fired": false, "src": [], "called": false}
+{"t": 156.0, "p_yes": 0.076, "fired": false, "src": [], "called": false}
+{"t": 158.0, "p_yes": 0.0914, "fired": false, "src": [], "called": false}
+{"t": 160.0, "p_yes": 0.1238, "fired": false, "src": [], "called": false}
+{"t": 162.0, "p_yes": 0.1439, "fired": false, "src": [], "called": false}
+{"t": 164.0, "p_yes": 0.171, "fired": false, "src": [], "called": false}
+{"t": 166.0, "p_yes": 0.1933, "fired": false, "src": [], "called": false}
+{"t": 168.0, "p_yes": 0.2052, "fired": false, "src": [], "called": false}
+{"t": 170.0, "p_yes": 0.2228, "fired": false, "src": [], "called": false}
+{"t": 172.0, "p_yes": 0.2435, "fired": false, "src": [], "called": false}
+{"t": 174.0, "p_yes": 0.2784, "fired": false, "src": [], "called": false}
+{"t": 176.0, "p_yes": 0.3317, "fired": false, "src": [], "called": false}
+{"t": 178.0, "p_yes": 0.3509, "fired": false, "src": [], "called": false}
+{"t": 180.0, "p_yes": 0.3706, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 182.0, "p_yes": 0.0129, "fired": false, "src": [], "called": false}
+{"t": 184.0, "p_yes": 0.0352, "fired": false, "src": [], "called": false}
+{"t": 186.0, "p_yes": 0.0419, "fired": false, "src": [], "called": false}
+{"t": 188.0, "p_yes": 0.0871, "fired": false, "src": [], "called": false}
+{"t": 190.0, "p_yes": 0.1094, "fired": false, "src": [], "called": false}
+{"t": 192.0, "p_yes": 0.1363, "fired": false, "src": [], "called": false}
+{"t": 194.0, "p_yes": 0.1596, "fired": false, "src": [], "called": false}
+{"t": 196.0, "p_yes": 0.183, "fired": false, "src": [], "called": false}
+{"t": 198.0, "p_yes": 0.2015, "fired": false, "src": [], "called": false}
+{"t": 200.0, "p_yes": 0.252, "fired": false, "src": [], "called": false}
+{"t": 202.0, "p_yes": 0.3198, "fired": false, "src": [], "called": false}
+{"t": 204.0, "p_yes": 0.3397, "fired": false, "src": [], "called": false}
+{"t": 206.0, "p_yes": 0.3493, "fired": false, "src": [], "called": false}
+{"t": 208.0, "p_yes": 0.3995, "fired": false, "src": [], "called": false}
+{"t": 210.0, "p_yes": 0.4251, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 212.0, "p_yes": 0.0146, "fired": false, "src": [], "called": false}
+{"t": 214.0, "p_yes": 0.0383, "fired": false, "src": [], "called": false}
+{"t": 216.0, "p_yes": 0.0544, "fired": false, "src": [], "called": false}
+{"t": 218.0, "p_yes": 0.0763, "fired": false, "src": [], "called": false}
+{"t": 220.0, "p_yes": 0.0876, "fired": false, "src": [], "called": false}
+{"t": 222.0, "p_yes": 0.124, "fired": false, "src": [], "called": false}
+{"t": 224.0, "p_yes": 0.2341, "fired": false, "src": [], "called": false}
+{"t": 226.0, "p_yes": 0.2854, "fired": false, "src": [], "called": false}
+{"t": 228.0, "p_yes": 0.3856, "fired": false, "src": [], "called": false}
+{"t": 230.0, "p_yes": 0.4702, "fired": false, "src": [], "called": false}
+{"t": 232.0, "p_yes": 0.6927, "fired": false, "src": [], "called": false}
+{"t": 234.0, "p_yes": 0.8049, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "side", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"side\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 236.0, "p_yes": 0.1028, "fired": false, "src": [], "called": false}
+{"t": 238.0, "p_yes": 0.2145, "fired": false, "src": [], "called": false}
+{"t": 240.0, "p_yes": 0.2547, "fired": false, "src": [], "called": false}
+{"t": 242.0, "p_yes": 0.2751, "fired": false, "src": [], "called": false}
+{"t": 244.0, "p_yes": 0.2968, "fired": false, "src": [], "called": false}
+{"t": 246.0, "p_yes": 0.4333, "fired": false, "src": [], "called": false}
+{"t": 248.0, "p_yes": 0.5249, "fired": false, "src": [], "called": false}
+{"t": 250.0, "p_yes": 0.5704, "fired": false, "src": [], "called": false}
+{"t": 252.0, "p_yes": 0.6518, "fired": false, "src": [], "called": false}
+{"t": 254.0, "p_yes": 0.6822, "fired": false, "src": [], "called": false}
+{"t": 256.0, "p_yes": 0.7008, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 258.0, "p_yes": 0.0588, "fired": false, "src": [], "called": false}
+{"t": 260.0, "p_yes": 0.1067, "fired": false, "src": [], "called": false}
+{"t": 262.0, "p_yes": 0.1767, "fired": false, "src": [], "called": false}
+{"t": 264.0, "p_yes": 0.2047, "fired": false, "src": [], "called": false}
+{"t": 266.0, "p_yes": 0.2422, "fired": false, "src": [], "called": false}
+{"t": 268.0, "p_yes": 0.2665, "fired": false, "src": [], "called": false}
+{"t": 270.0, "p_yes": 0.2871, "fired": false, "src": [], "called": false}
+{"t": 272.0, "p_yes": 0.308, "fired": false, "src": [], "called": false}
+{"t": 274.0, "p_yes": 0.3234, "fired": false, "src": [], "called": false}
+{"t": 276.0, "p_yes": 0.3349, "fired": false, "src": [], "called": false}
+{"t": 278.0, "p_yes": 0.3468, "fired": false, "src": [], "called": false}
+{"t": 280.0, "p_yes": 0.4177, "fired": false, "src": [], "called": false}
+{"t": 282.0, "p_yes": 0.4426, "fired": false, "src": [], "called": false}
+{"t": 284.0, "p_yes": 0.4991, "fired": false, "src": [], "called": false}
+{"t": 286.0, "p_yes": 0.521, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 288.0, "p_yes": 0.0181, "fired": false, "src": [], "called": false}
+{"t": 290.0, "p_yes": 0.0464, "fired": false, "src": [], "called": false}
+{"t": 292.0, "p_yes": 0.0661, "fired": false, "src": [], "called": false}
+{"t": 294.0, "p_yes": 0.0804, "fired": false, "src": [], "called": false}
+{"t": 296.0, "p_yes": 0.0914, "fired": false, "src": [], "called": false}
+{"t": 298.0, "p_yes": 0.1387, "fired": false, "src": [], "called": false}
+{"t": 300.0, "p_yes": 0.1761, "fired": false, "src": [], "called": false}
+{"t": 302.0, "p_yes": 0.224, "fired": false, "src": [], "called": false}
+{"t": 304.0, "p_yes": 0.2647, "fired": false, "src": [], "called": false}
+{"t": 306.0, "p_yes": 0.2859, "fired": false, "src": [], "called": false}
+{"t": 308.0, "p_yes": 0.3161, "fired": false, "src": [], "called": false}
+{"t": 310.0, "p_yes": 0.3308, "fired": false, "src": [], "called": false}
+{"t": 312.0, "p_yes": 0.3542, "fired": false, "src": [], "called": false}
+{"t": 314.0, "p_yes": 0.3617, "fired": false, "src": [], "called": false}
+{"t": 316.0, "p_yes": 0.3888, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 318.0, "p_yes": 0.0104, "fired": false, "src": [], "called": false}
+{"t": 320.0, "p_yes": 0.0419, "fired": false, "src": [], "called": false}
+{"t": 322.0, "p_yes": 0.0644, "fired": false, "src": [], "called": false}
+{"t": 324.0, "p_yes": 0.0814, "fired": false, "src": [], "called": false}
+{"t": 326.0, "p_yes": 0.0982, "fired": false, "src": [], "called": false}
+{"t": 328.0, "p_yes": 0.1067, "fired": false, "src": [], "called": false}
+{"t": 330.0, "p_yes": 0.1157, "fired": false, "src": [], "called": false}
+{"t": 332.0, "p_yes": 0.1283, "fired": false, "src": [], "called": false}
+{"t": 334.0, "p_yes": 0.131, "fired": false, "src": [], "called": false}
+{"t": 336.0, "p_yes": 0.1635, "fired": false, "src": [], "called": false}
+{"t": 338.0, "p_yes": 0.1854, "fired": false, "src": [], "called": false}
+{"t": 340.0, "p_yes": 0.2026, "fired": false, "src": [], "called": false}
+{"t": 342.0, "p_yes": 0.2211, "fired": false, "src": [], "called": false}
+{"t": 344.0, "p_yes": 0.2433, "fired": false, "src": [], "called": false}
+{"t": 346.0, "p_yes": 0.261, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 348.0, "p_yes": 0.0211, "fired": false, "src": [], "called": false}
+{"t": 350.0, "p_yes": 0.1667, "fired": false, "src": [], "called": false}
+{"t": 352.0, "p_yes": 0.2368, "fired": false, "src": [], "called": false}
+{"t": 354.0, "p_yes": 0.2954, "fired": false, "src": [], "called": false}
+{"t": 356.0, "p_yes": 0.3282, "fired": false, "src": [], "called": false}
+{"t": 358.0, "p_yes": 0.3829, "fired": false, "src": [], "called": false}
+{"t": 360.0, "p_yes": 0.4032, "fired": false, "src": [], "called": false}
+{"t": 362.0, "p_yes": 0.515, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": true, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": true, \"event\": \"none\"}"}
+{"t": 364.0, "p_yes": 0.0152, "fired": false, "src": [], "called": false}
+{"t": 366.0, "p_yes": 0.0648, "fired": false, "src": [], "called": false}
+{"t": 368.0, "p_yes": 0.1089, "fired": false, "src": [], "called": false}
+{"t": 370.0, "p_yes": 0.154, "fired": false, "src": [], "called": false}
+{"t": 372.0, "p_yes": 0.2018, "fired": false, "src": [], "called": false}
+{"t": 374.0, "p_yes": 0.2457, "fired": false, "src": [], "called": false}
+{"t": 376.0, "p_yes": 0.2712, "fired": false, "src": [], "called": false}
+{"t": 378.0, "p_yes": 0.2902, "fired": false, "src": [], "called": false}
+{"t": 380.0, "p_yes": 0.3065, "fired": false, "src": [], "called": false}
+{"t": 382.0, "p_yes": 0.3882, "fired": false, "src": [], "called": false}
+{"t": 384.0, "p_yes": 0.4604, "fired": false, "src": [], "called": false}
+{"t": 386.0, "p_yes": 0.5223, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": true, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": true, \"event\": \"exercising\"}"}
+{"t": 388.0, "p_yes": 0.0418, "fired": false, "src": [], "called": false}
+{"t": 390.0, "p_yes": 0.066, "fired": false, "src": [], "called": false}
+{"t": 392.0, "p_yes": 0.0822, "fired": false, "src": [], "called": false}
+{"t": 394.0, "p_yes": 0.0977, "fired": false, "src": [], "called": false}
+{"t": 396.0, "p_yes": 0.1643, "fired": false, "src": [], "called": false}
+{"t": 398.0, "p_yes": 0.1809, "fired": false, "src": [], "called": false}
+{"t": 400.0, "p_yes": 0.1991, "fired": false, "src": [], "called": false}
+{"t": 402.0, "p_yes": 0.2218, "fired": false, "src": [], "called": false}
+{"t": 404.0, "p_yes": 0.2385, "fired": false, "src": [], "called": false}
+{"t": 406.0, "p_yes": 0.2545, "fired": false, "src": [], "called": false}
+{"t": 408.0, "p_yes": 0.2753, "fired": false, "src": [], "called": false}
+{"t": 410.0, "p_yes": 0.2938, "fired": false, "src": [], "called": false}
+{"t": 412.0, "p_yes": 0.346, "fired": false, "src": [], "called": false}
+{"t": 414.0, "p_yes": 0.3683, "fired": false, "src": [], "called": false}
+{"t": 416.0, "p_yes": 0.4584, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 418.0, "p_yes": 0.2449, "fired": false, "src": [], "called": false}
+{"t": 420.0, "p_yes": 0.3302, "fired": false, "src": [], "called": false}
+{"t": 422.0, "p_yes": 0.4021, "fired": false, "src": [], "called": false}
+{"t": 424.0, "p_yes": 0.422, "fired": false, "src": [], "called": false}
+{"t": 426.0, "p_yes": 0.5776, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 428.0, "p_yes": 0.0494, "fired": false, "src": [], "called": false}
+{"t": 430.0, "p_yes": 0.1178, "fired": false, "src": [], "called": false}
+{"t": 432.0, "p_yes": 0.1477, "fired": false, "src": [], "called": false}
+{"t": 434.0, "p_yes": 0.3536, "fired": false, "src": [], "called": false}
+{"t": 436.0, "p_yes": 0.3999, "fired": false, "src": [], "called": false}
+{"t": 438.0, "p_yes": 0.4627, "fired": false, "src": [], "called": false}
+{"t": 440.0, "p_yes": 0.5583, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 442.0, "p_yes": 0.0373, "fired": false, "src": [], "called": false}
+{"t": 444.0, "p_yes": 0.0741, "fired": false, "src": [], "called": false}
+{"t": 446.0, "p_yes": 0.0907, "fired": false, "src": [], "called": false}
+{"t": 448.0, "p_yes": 0.1066, "fired": false, "src": [], "called": false}
+{"t": 450.0, "p_yes": 0.1183, "fired": false, "src": [], "called": false}
+{"t": 452.0, "p_yes": 0.1741, "fired": false, "src": [], "called": false}
+{"t": 454.0, "p_yes": 0.199, "fired": false, "src": [], "called": false}
+{"t": 456.0, "p_yes": 0.2179, "fired": false, "src": [], "called": false}
+{"t": 458.0, "p_yes": 0.2377, "fired": false, "src": [], "called": false}
+{"t": 460.0, "p_yes": 0.2467, "fired": false, "src": [], "called": false}
+{"t": 462.0, "p_yes": 0.2557, "fired": false, "src": [], "called": false}
+{"t": 464.0, "p_yes": 0.268, "fired": false, "src": [], "called": false}
+{"t": 466.0, "p_yes": 0.3472, "fired": false, "src": [], "called": false}
+{"t": 468.0, "p_yes": 0.4731, "fired": false, "src": [], "called": false}
+{"t": 470.0, "p_yes": 0.5091, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 472.0, "p_yes": 0.0647, "fired": false, "src": [], "called": false}
+{"t": 474.0, "p_yes": 0.0884, "fired": false, "src": [], "called": false}
+{"t": 476.0, "p_yes": 0.1096, "fired": false, "src": [], "called": false}
+{"t": 478.0, "p_yes": 0.1962, "fired": false, "src": [], "called": false}
+{"t": 480.0, "p_yes": 0.2904, "fired": false, "src": [], "called": false}
+{"t": 482.0, "p_yes": 0.3459, "fired": false, "src": [], "called": false}
+{"t": 484.0, "p_yes": 0.375, "fired": false, "src": [], "called": false}
+{"t": 486.0, "p_yes": 0.3932, "fired": false, "src": [], "called": false}
+{"t": 488.0, "p_yes": 0.4317, "fired": false, "src": [], "called": false}
+{"t": 490.0, "p_yes": 0.506, "fired": false, "src": [], "called": false}
+{"t": 492.0, "p_yes": 0.5243, "fired": false, "src": [], "called": false}
+{"t": 494.0, "p_yes": 0.5364, "fired": false, "src": [], "called": false}
+{"t": 496.0, "p_yes": 0.5455, "fired": false, "src": [], "called": false}
+{"t": 498.0, "p_yes": 0.5666, "fired": false, "src": [], "called": false}
+{"t": 500.0, "p_yes": 0.6024, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": true, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": true, \"event\": \"exercising\"}"}
+{"t": 502.0, "p_yes": 0.0636, "fired": false, "src": [], "called": false}
+{"t": 504.0, "p_yes": 0.0746, "fired": false, "src": [], "called": false}
+{"t": 506.0, "p_yes": 0.1452, "fired": false, "src": [], "called": false}
+{"t": 508.0, "p_yes": 0.208, "fired": false, "src": [], "called": false}
+{"t": 510.0, "p_yes": 0.3718, "fired": false, "src": [], "called": false}
+{"t": 512.0, "p_yes": 0.4332, "fired": false, "src": [], "called": false}
+{"t": 514.0, "p_yes": 0.4827, "fired": false, "src": [], "called": false}
+{"t": 516.0, "p_yes": 0.5932, "fired": false, "src": [], "called": false}
+{"t": 518.0, "p_yes": 0.6064, "fired": false, "src": [], "called": false}
+{"t": 520.0, "p_yes": 0.6627, "fired": false, "src": [], "called": false}
+{"t": 522.0, "p_yes": 0.7443, "fired": false, "src": [], "called": false}
+{"t": 524.0, "p_yes": 0.7848, "fired": false, "src": [], "called": false}
+{"t": 526.0, "p_yes": 0.8055, "fired": false, "src": [], "called": false}
+{"t": 528.0, "p_yes": 0.8846, "fired": false, "src": [], "called": false}
+{"t": 530.0, "p_yes": 0.9344, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 532.0, "p_yes": 0.0259, "fired": false, "src": [], "called": false}
+{"t": 534.0, "p_yes": 0.0612, "fired": false, "src": [], "called": false}
+{"t": 536.0, "p_yes": 0.0836, "fired": false, "src": [], "called": false}
+{"t": 538.0, "p_yes": 0.11, "fired": false, "src": [], "called": false}
+{"t": 540.0, "p_yes": 0.1423, "fired": false, "src": [], "called": false}
+{"t": 542.0, "p_yes": 0.1546, "fired": false, "src": [], "called": false}
+{"t": 544.0, "p_yes": 0.167, "fired": false, "src": [], "called": false}
+{"t": 546.0, "p_yes": 0.2416, "fired": false, "src": [], "called": false}
+{"t": 548.0, "p_yes": 0.2687, "fired": false, "src": [], "called": false}
+{"t": 550.0, "p_yes": 0.3319, "fired": false, "src": [], "called": false}
+{"t": 552.0, "p_yes": 0.3783, "fired": false, "src": [], "called": false}
+{"t": 554.0, "p_yes": 0.3997, "fired": false, "src": [], "called": false}
+{"t": 556.0, "p_yes": 0.4236, "fired": false, "src": [], "called": false}
+{"t": 558.0, "p_yes": 0.4512, "fired": false, "src": [], "called": false}
+{"t": 560.0, "p_yes": 0.475, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 562.0, "p_yes": 0.0685, "fired": false, "src": [], "called": false}
+{"t": 564.0, "p_yes": 0.2508, "fired": false, "src": [], "called": false}
+{"t": 566.0, "p_yes": 0.3423, "fired": false, "src": [], "called": false}
+{"t": 568.0, "p_yes": 0.3983, "fired": false, "src": [], "called": false}
+{"t": 570.0, "p_yes": 0.49, "fired": false, "src": [], "called": false}
+{"t": 572.0, "p_yes": 0.6877, "fired": false, "src": [], "called": false}
+{"t": 574.0, "p_yes": 0.7497, "fired": false, "src": [], "called": false}
+{"t": 576.0, "p_yes": 0.9621, "fired": false, "src": [], "called": false}
+{"t": 578.0, "p_yes": 1.0828, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "side", "other_person": true, "exercising": false, "event": "turning", "raw": "{\"patient_state\": \"lying\", \"posture\": \"side\", \"other_person\": true, \"exercising\": false, \"event\": \"turning\"}"}
+{"t": 580.0, "p_yes": 0.032, "fired": false, "src": [], "called": false}
+{"t": 582.0, "p_yes": 0.0721, "fired": false, "src": [], "called": false}
+{"t": 584.0, "p_yes": 0.3992, "fired": false, "src": [], "called": false}
+{"t": 586.0, "p_yes": 0.5033, "fired": false, "src": [], "called": false}
+{"t": 588.0, "p_yes": 0.6435, "fired": false, "src": [], "called": false}
+{"t": 590.0, "p_yes": 0.7798, "fired": false, "src": [], "called": false}
+{"t": 592.0, "p_yes": 0.8201, "fired": false, "src": [], "called": false}
+{"t": 594.0, "p_yes": 0.9753, "fired": false, "src": [], "called": false}
+{"t": 596.0, "p_yes": 1.0133, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 598.0, "p_yes": 0.0143, "fired": false, "src": [], "called": false}
+{"t": 600.0, "p_yes": 0.0376, "fired": false, "src": [], "called": false}
+{"t": 602.0, "p_yes": 0.0774, "fired": false, "src": [], "called": false}
+{"t": 604.0, "p_yes": 0.1475, "fired": false, "src": [], "called": false}
+{"t": 606.0, "p_yes": 0.1852, "fired": false, "src": [], "called": false}
+{"t": 608.0, "p_yes": 0.2126, "fired": false, "src": [], "called": false}
+{"t": 610.0, "p_yes": 0.4013, "fired": false, "src": [], "called": false}
+{"t": 612.0, "p_yes": 0.4338, "fired": false, "src": [], "called": false}
+{"t": 614.0, "p_yes": 0.806, "fired": false, "src": [], "called": false}
+{"t": 616.0, "p_yes": 1.0137, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 618.0, "p_yes": 0.2799, "fired": false, "src": [], "called": false}
+{"t": 620.0, "p_yes": 0.5183, "fired": false, "src": [], "called": false}
+{"t": 622.0, "p_yes": 0.5847, "fired": false, "src": [], "called": false}
+{"t": 624.0, "p_yes": 0.6096, "fired": false, "src": [], "called": false}
+{"t": 626.0, "p_yes": 0.6592, "fired": false, "src": [], "called": false}
+{"t": 628.0, "p_yes": 0.6816, "fired": false, "src": [], "called": false}
+{"t": 630.0, "p_yes": 0.6914, "fired": false, "src": [], "called": false}
+{"t": 632.0, "p_yes": 0.7246, "fired": false, "src": [], "called": false}
+{"t": 634.0, "p_yes": 0.7454, "fired": false, "src": [], "called": false}
+{"t": 636.0, "p_yes": 0.7749, "fired": false, "src": [], "called": false}
+{"t": 638.0, "p_yes": 0.8007, "fired": false, "src": [], "called": false}
+{"t": 640.0, "p_yes": 0.8254, "fired": false, "src": [], "called": false}
+{"t": 642.0, "p_yes": 0.8467, "fired": false, "src": [], "called": false}
+{"t": 644.0, "p_yes": 0.8573, "fired": false, "src": [], "called": false}
+{"t": 646.0, "p_yes": 0.873, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": true, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": true, \"event\": \"none\"}"}
+{"t": 648.0, "p_yes": 0.0304, "fired": false, "src": [], "called": false}
+{"t": 650.0, "p_yes": 0.0705, "fired": false, "src": [], "called": false}
+{"t": 652.0, "p_yes": 0.0817, "fired": false, "src": [], "called": false}
+{"t": 654.0, "p_yes": 0.1149, "fired": false, "src": [], "called": false}
+{"t": 656.0, "p_yes": 0.1579, "fired": false, "src": [], "called": false}
+{"t": 658.0, "p_yes": 0.2493, "fired": false, "src": [], "called": false}
+{"t": 660.0, "p_yes": 0.3656, "fired": false, "src": [], "called": false}
+{"t": 662.0, "p_yes": 0.3871, "fired": false, "src": [], "called": false}
+{"t": 664.0, "p_yes": 0.4346, "fired": false, "src": [], "called": false}
+{"t": 666.0, "p_yes": 0.4853, "fired": false, "src": [], "called": false}
+{"t": 668.0, "p_yes": 0.5072, "fired": false, "src": [], "called": false}
+{"t": 670.0, "p_yes": 0.5428, "fired": false, "src": [], "called": false}
+{"t": 672.0, "p_yes": 0.5717, "fired": false, "src": [], "called": false}
+{"t": 674.0, "p_yes": 0.5948, "fired": false, "src": [], "called": false}
+{"t": 676.0, "p_yes": 0.6027, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 678.0, "p_yes": 0.0104, "fired": false, "src": [], "called": false}
+{"t": 680.0, "p_yes": 0.027, "fired": false, "src": [], "called": false}
+{"t": 682.0, "p_yes": 0.0796, "fired": false, "src": [], "called": false}
+{"t": 684.0, "p_yes": 0.1015, "fired": false, "src": [], "called": false}
+{"t": 686.0, "p_yes": 0.1135, "fired": false, "src": [], "called": false}
+{"t": 688.0, "p_yes": 0.1781, "fired": false, "src": [], "called": false}
+{"t": 690.0, "p_yes": 0.2443, "fired": false, "src": [], "called": false}
+{"t": 692.0, "p_yes": 0.2602, "fired": false, "src": [], "called": false}
+{"t": 694.0, "p_yes": 0.3235, "fired": false, "src": [], "called": false}
+{"t": 696.0, "p_yes": 0.369, "fired": false, "src": [], "called": false}
+{"t": 698.0, "p_yes": 0.3921, "fired": false, "src": [], "called": false}
+{"t": 700.0, "p_yes": 0.395, "fired": false, "src": [], "called": false}
+{"t": 702.0, "p_yes": 0.4045, "fired": false, "src": [], "called": false}
+{"t": 704.0, "p_yes": 0.4585, "fired": false, "src": [], "called": false}
+{"t": 706.0, "p_yes": 0.4877, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 708.0, "p_yes": 0.1096, "fired": false, "src": [], "called": false}
+{"t": 710.0, "p_yes": 0.3328, "fired": false, "src": [], "called": false}
+{"t": 712.0, "p_yes": 0.4618, "fired": false, "src": [], "called": false}
+{"t": 714.0, "p_yes": 0.5804, "fired": false, "src": [], "called": false}
+{"t": 716.0, "p_yes": 0.7455, "fired": true, "src": ["head", "detector"], "called": true, "det": {"other_person": true}, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 718.0, "p_yes": 0.1543, "fired": true, "src": ["detector"], "called": true, "det": {"other_person": false}, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": false, "event": "turning", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": false, \"event\": \"turning\"}"}
+{"t": 720.0, "p_yes": 0.0682, "fired": false, "src": [], "called": false}
+{"t": 722.0, "p_yes": 0.1659, "fired": false, "src": [], "called": false}
+{"t": 724.0, "p_yes": 0.1965, "fired": false, "src": [], "called": false}
+{"t": 726.0, "p_yes": 0.2304, "fired": false, "src": [], "called": false}
+{"t": 728.0, "p_yes": 0.2932, "fired": false, "src": [], "called": false}
+{"t": 730.0, "p_yes": 0.3509, "fired": false, "src": [], "called": false}
+{"t": 732.0, "p_yes": 0.4232, "fired": false, "src": [], "called": false}
+{"t": 734.0, "p_yes": 0.7939, "fired": true, "src": ["head"], "called": true, "patient_state": "sitting", "posture": "unknown", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"sitting\", \"posture\": \"unknown\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 736.0, "p_yes": 0.0681, "fired": false, "src": [], "called": false}
+{"t": 738.0, "p_yes": 0.1335, "fired": false, "src": [], "called": false}
+{"t": 740.0, "p_yes": 0.2621, "fired": false, "src": [], "called": false}
+{"t": 742.0, "p_yes": 0.4141, "fired": false, "src": [], "called": false}
+{"t": 744.0, "p_yes": 0.4898, "fired": true, "src": ["detector"], "called": true, "det": {"other_person": true}, "patient_state": "sitting", "posture": "unknown", "other_person": true, "exercising": false, "event": "sitting_up", "raw": "{\"patient_state\": \"sitting\", \"posture\": \"unknown\", \"other_person\": true, \"exercising\": false, \"event\": \"sitting_up\"}"}
+{"t": 746.0, "p_yes": 0.2925, "fired": true, "src": ["detector"], "called": true, "det": {"patient_state": "off_bed"}, "patient_state": "off_bed", "posture": "unknown", "other_person": true, "exercising": false, "event": "getting_out_of_bed", "raw": "{\"patient_state\": \"off_bed\", \"posture\": \"unknown\", \"other_person\": true, \"exercising\": false, \"event\": \"getting_out_of_bed\"}"}
+{"t": 748.0, "p_yes": 0.0928, "fired": false, "src": [], "called": false}
+{"t": 750.0, "p_yes": 0.23, "fired": false, "src": [], "called": false}
+{"t": 752.0, "p_yes": 0.396, "fired": false, "src": [], "called": false}
+{"t": 754.0, "p_yes": 0.4581, "fired": false, "src": [], "called": false}
+{"t": 756.0, "p_yes": 0.4733, "fired": false, "src": [], "called": false}
+{"t": 758.0, "p_yes": 0.5099, "fired": false, "src": [], "called": false}
+{"t": 760.0, "p_yes": 0.555, "fired": false, "src": [], "called": false}
+{"t": 762.0, "p_yes": 0.5852, "fired": false, "src": [], "called": false}
+{"t": 764.0, "p_yes": 0.5963, "fired": false, "src": [], "called": false}
+{"t": 766.0, "p_yes": 0.6622, "fired": false, "src": [], "called": false}
+{"t": 768.0, "p_yes": 0.6882, "fired": false, "src": [], "called": false}
+{"t": 770.0, "p_yes": 0.7535, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": true, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": true, \"event\": \"none\"}"}
+{"t": 772.0, "p_yes": 0.0439, "fired": false, "src": [], "called": false}
+{"t": 774.0, "p_yes": 0.0756, "fired": false, "src": [], "called": false}
+{"t": 776.0, "p_yes": 0.0994, "fired": false, "src": [], "called": false}
+{"t": 778.0, "p_yes": 0.1442, "fired": false, "src": [], "called": false}
+{"t": 780.0, "p_yes": 0.1596, "fired": false, "src": [], "called": false}
+{"t": 782.0, "p_yes": 0.1717, "fired": false, "src": [], "called": false}
+{"t": 784.0, "p_yes": 0.1978, "fired": false, "src": [], "called": false}
+{"t": 786.0, "p_yes": 0.2191, "fired": false, "src": [], "called": false}
+{"t": 788.0, "p_yes": 0.2318, "fired": false, "src": [], "called": false}
+{"t": 790.0, "p_yes": 0.2674, "fired": false, "src": [], "called": false}
+{"t": 792.0, "p_yes": 0.2859, "fired": false, "src": [], "called": false}
+{"t": 794.0, "p_yes": 0.3089, "fired": false, "src": [], "called": false}
+{"t": 796.0, "p_yes": 0.343, "fired": false, "src": [], "called": false}
+{"t": 798.0, "p_yes": 0.4364, "fired": false, "src": [], "called": false}
+{"t": 800.0, "p_yes": 0.4701, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 802.0, "p_yes": 0.0433, "fired": false, "src": [], "called": false}
+{"t": 804.0, "p_yes": 0.0674, "fired": false, "src": [], "called": false}
+{"t": 806.0, "p_yes": 0.0867, "fired": false, "src": [], "called": false}
+{"t": 808.0, "p_yes": 0.2757, "fired": false, "src": [], "called": false}
+{"t": 810.0, "p_yes": 0.3254, "fired": false, "src": [], "called": false}
+{"t": 812.0, "p_yes": 0.3862, "fired": false, "src": [], "called": false}
+{"t": 814.0, "p_yes": 0.464, "fired": false, "src": [], "called": false}
+{"t": 816.0, "p_yes": 0.5186, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": true, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": true, \"event\": \"none\"}"}
+{"t": 818.0, "p_yes": 0.0905, "fired": false, "src": [], "called": false}
+{"t": 820.0, "p_yes": 0.1212, "fired": false, "src": [], "called": false}
+{"t": 822.0, "p_yes": 0.2141, "fired": false, "src": [], "called": false}
+{"t": 824.0, "p_yes": 0.3334, "fired": false, "src": [], "called": false}
+{"t": 826.0, "p_yes": 0.3574, "fired": false, "src": [], "called": false}
+{"t": 828.0, "p_yes": 0.3851, "fired": false, "src": [], "called": false}
+{"t": 830.0, "p_yes": 0.4259, "fired": false, "src": [], "called": false}
+{"t": 832.0, "p_yes": 0.5577, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": true, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": true, \"event\": \"none\"}"}
+{"t": 834.0, "p_yes": 0.0853, "fired": false, "src": [], "called": false}
+{"t": 836.0, "p_yes": 0.1285, "fired": false, "src": [], "called": false}
+{"t": 838.0, "p_yes": 0.1548, "fired": false, "src": [], "called": false}
+{"t": 840.0, "p_yes": 0.1922, "fired": false, "src": [], "called": false}
+{"t": 842.0, "p_yes": 0.212, "fired": false, "src": [], "called": false}
+{"t": 844.0, "p_yes": 0.3271, "fired": false, "src": [], "called": false}
+{"t": 846.0, "p_yes": 0.4435, "fired": false, "src": [], "called": false}
+{"t": 848.0, "p_yes": 0.4723, "fired": false, "src": [], "called": false}
+{"t": 850.0, "p_yes": 0.5427, "fired": false, "src": [], "called": false}
+{"t": 852.0, "p_yes": 0.5736, "fired": false, "src": [], "called": false}
+{"t": 854.0, "p_yes": 0.6136, "fired": false, "src": [], "called": false}
+{"t": 856.0, "p_yes": 0.6235, "fired": false, "src": [], "called": false}
+{"t": 858.0, "p_yes": 0.6503, "fired": false, "src": [], "called": false}
+{"t": 860.0, "p_yes": 0.6751, "fired": false, "src": [], "called": false}
+{"t": 862.0, "p_yes": 0.7536, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": true, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": true, \"event\": \"none\"}"}
+{"t": 864.0, "p_yes": 0.0765, "fired": false, "src": [], "called": false}
+{"t": 866.0, "p_yes": 0.1043, "fired": false, "src": [], "called": false}
+{"t": 868.0, "p_yes": 0.1503, "fired": false, "src": [], "called": false}
+{"t": 870.0, "p_yes": 0.2257, "fired": false, "src": [], "called": false}
+{"t": 872.0, "p_yes": 0.2655, "fired": false, "src": [], "called": false}
+{"t": 874.0, "p_yes": 0.2997, "fired": false, "src": [], "called": false}
+{"t": 876.0, "p_yes": 0.3318, "fired": false, "src": [], "called": false}
+{"t": 878.0, "p_yes": 0.3762, "fired": false, "src": [], "called": false}
+{"t": 880.0, "p_yes": 0.399, "fired": false, "src": [], "called": false}
+{"t": 882.0, "p_yes": 0.4439, "fired": false, "src": [], "called": false}
+{"t": 884.0, "p_yes": 0.4877, "fired": false, "src": [], "called": false}
+{"t": 886.0, "p_yes": 0.5271, "fired": false, "src": [], "called": false}
+{"t": 888.0, "p_yes": 0.5902, "fired": false, "src": [], "called": false}
+{"t": 890.0, "p_yes": 0.6598, "fired": false, "src": [], "called": false}
+{"t": 892.0, "p_yes": 0.9809, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": true, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": true, \"event\": \"none\"}"}
+{"t": 894.0, "p_yes": 0.1196, "fired": false, "src": [], "called": false}
+{"t": 896.0, "p_yes": 0.196, "fired": false, "src": [], "called": false}
+{"t": 898.0, "p_yes": 0.3484, "fired": false, "src": [], "called": false}
+{"t": 900.0, "p_yes": 0.3969, "fired": false, "src": [], "called": false}
+{"t": 902.0, "p_yes": 0.4181, "fired": false, "src": [], "called": false}
+{"t": 904.0, "p_yes": 0.4569, "fired": false, "src": [], "called": false}
+{"t": 906.0, "p_yes": 0.5452, "fired": false, "src": [], "called": false}
+{"t": 908.0, "p_yes": 0.608, "fired": false, "src": [], "called": false}
+{"t": 910.0, "p_yes": 0.6642, "fired": false, "src": [], "called": false}
+{"t": 912.0, "p_yes": 0.7219, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": true, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": true, \"event\": \"none\"}"}
+{"t": 914.0, "p_yes": 0.0274, "fired": false, "src": [], "called": false}
+{"t": 916.0, "p_yes": 0.2599, "fired": false, "src": [], "called": false}
+{"t": 918.0, "p_yes": 0.5018, "fired": false, "src": [], "called": false}
+{"t": 920.0, "p_yes": 0.5774, "fired": true, "src": ["detector"], "called": true, "det": {"other_person": true}, "patient_state": "off_bed", "posture": "unknown", "other_person": true, "exercising": false, "event": "getting_out_of_bed", "raw": "{\"patient_state\": \"off_bed\", \"posture\": \"unknown\", \"other_person\": true, \"exercising\": false, \"event\": \"getting_out_of_bed\"}"}
+{"t": 922.0, "p_yes": 0.0232, "fired": false, "src": [], "called": false}
+{"t": 924.0, "p_yes": 0.0509, "fired": false, "src": [], "called": false}
+{"t": 926.0, "p_yes": 0.1445, "fired": true, "src": ["detector"], "called": true, "det": {"other_person": false}, "patient_state": "off_bed", "posture": "unknown", "other_person": true, "exercising": false, "event": "getting_out_of_bed", "raw": "{\"patient_state\": \"off_bed\", \"posture\": \"unknown\", \"other_person\": true, \"exercising\": false, \"event\": \"getting_out_of_bed\"}"}
+{"t": 928.0, "p_yes": 0.737, "fired": false, "src": [], "called": false}
+{"t": 930.0, "p_yes": 0.9259, "fired": false, "src": [], "called": false}
+{"t": 932.0, "p_yes": 1.4621, "fired": true, "src": ["head"], "called": true, "patient_state": "off_bed", "posture": "unknown", "other_person": true, "exercising": false, "event": "getting_out_of_bed", "raw": "{\"patient_state\": \"off_bed\", \"posture\": \"unknown\", \"other_person\": true, \"exercising\": false, \"event\": \"getting_out_of_bed\"}"}
+{"t": 934.0, "p_yes": 0.2693, "fired": false, "src": [], "called": false}
+{"t": 936.0, "p_yes": 1.0516, "fired": false, "src": [], "called": false}
+{"t": 938.0, "p_yes": 1.4485, "fired": true, "src": ["head", "detector"], "called": true, "det": {"other_person": true, "patient_state": "lying"}, "patient_state": "lying", "posture": "side", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"side\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 940.0, "p_yes": 0.5862, "fired": false, "src": [], "called": false}
+{"t": 942.0, "p_yes": 0.9686, "fired": true, "src": ["detector"], "called": true, "det": {"patient_state": "off_bed"}, "patient_state": "lying", "posture": "side", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"side\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 944.0, "p_yes": 0.394, "fired": true, "src": ["detector"], "called": true, "det": {"other_person": false}, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 946.0, "p_yes": 0.2704, "fired": true, "src": ["detector"], "called": true, "det": {"other_person": true}, "patient_state": "off_bed", "posture": "unknown", "other_person": true, "exercising": false, "event": "getting_out_of_bed", "raw": "{\"patient_state\": \"off_bed\", \"posture\": \"unknown\", \"other_person\": true, \"exercising\": false, \"event\": \"getting_out_of_bed\"}"}
+{"t": 948.0, "p_yes": 0.1196, "fired": true, "src": ["detector"], "called": true, "det": {"other_person": false}, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": true, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": true, \"event\": \"none\"}"}
+{"t": 950.0, "p_yes": 0.5196, "fired": false, "src": [], "called": false}
+{"t": 952.0, "p_yes": 0.6219, "fired": false, "src": [], "called": false}
+{"t": 954.0, "p_yes": 0.8217, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 956.0, "p_yes": 0.0703, "fired": false, "src": [], "called": false}
+{"t": 958.0, "p_yes": 0.1088, "fired": false, "src": [], "called": false}
+{"t": 960.0, "p_yes": 0.2079, "fired": false, "src": [], "called": false}
+{"t": 962.0, "p_yes": 0.4343, "fired": false, "src": [], "called": false}
+{"t": 964.0, "p_yes": 0.5621, "fired": false, "src": [], "called": false}
+{"t": 966.0, "p_yes": 0.7959, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 968.0, "p_yes": 0.0661, "fired": false, "src": [], "called": false}
+{"t": 970.0, "p_yes": 0.1966, "fired": false, "src": [], "called": false}
+{"t": 972.0, "p_yes": 0.2551, "fired": false, "src": [], "called": false}
+{"t": 974.0, "p_yes": 0.3873, "fired": false, "src": [], "called": false}
+{"t": 976.0, "p_yes": 0.6127, "fired": false, "src": [], "called": false}
+{"t": 978.0, "p_yes": 0.7378, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 980.0, "p_yes": 0.0211, "fired": false, "src": [], "called": false}
+{"t": 982.0, "p_yes": 0.0511, "fired": false, "src": [], "called": false}
+{"t": 984.0, "p_yes": 0.1101, "fired": false, "src": [], "called": false}
+{"t": 986.0, "p_yes": 0.1719, "fired": false, "src": [], "called": false}
+{"t": 988.0, "p_yes": 0.1963, "fired": false, "src": [], "called": false}
+{"t": 990.0, "p_yes": 0.2155, "fired": false, "src": [], "called": false}
+{"t": 992.0, "p_yes": 0.2666, "fired": false, "src": [], "called": false}
+{"t": 994.0, "p_yes": 0.3323, "fired": false, "src": [], "called": false}
+{"t": 996.0, "p_yes": 0.3595, "fired": false, "src": [], "called": false}
+{"t": 998.0, "p_yes": 0.4092, "fired": false, "src": [], "called": false}
+{"t": 1000.0, "p_yes": 0.449, "fired": false, "src": [], "called": false}
+{"t": 1002.0, "p_yes": 0.5299, "fired": false, "src": [], "called": false}
+{"t": 1004.0, "p_yes": 0.574, "fired": false, "src": [], "called": false}
+{"t": 1006.0, "p_yes": 0.6021, "fired": false, "src": [], "called": false}
+{"t": 1008.0, "p_yes": 0.6294, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1010.0, "p_yes": 0.0689, "fired": false, "src": [], "called": false}
+{"t": 1012.0, "p_yes": 0.1401, "fired": false, "src": [], "called": false}
+{"t": 1014.0, "p_yes": 0.1759, "fired": false, "src": [], "called": false}
+{"t": 1016.0, "p_yes": 0.2426, "fired": false, "src": [], "called": false}
+{"t": 1018.0, "p_yes": 0.2635, "fired": false, "src": [], "called": false}
+{"t": 1020.0, "p_yes": 0.2745, "fired": false, "src": [], "called": false}
+{"t": 1022.0, "p_yes": 0.3032, "fired": false, "src": [], "called": false}
+{"t": 1024.0, "p_yes": 0.3169, "fired": false, "src": [], "called": false}
+{"t": 1026.0, "p_yes": 0.3613, "fired": false, "src": [], "called": false}
+{"t": 1028.0, "p_yes": 0.3887, "fired": false, "src": [], "called": false}
+{"t": 1030.0, "p_yes": 0.4071, "fired": false, "src": [], "called": false}
+{"t": 1032.0, "p_yes": 0.4546, "fired": false, "src": [], "called": false}
+{"t": 1034.0, "p_yes": 0.4981, "fired": false, "src": [], "called": false}
+{"t": 1036.0, "p_yes": 0.5478, "fired": false, "src": [], "called": false}
+{"t": 1038.0, "p_yes": 0.5726, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1040.0, "p_yes": 0.0404, "fired": false, "src": [], "called": false}
+{"t": 1042.0, "p_yes": 0.0529, "fired": false, "src": [], "called": false}
+{"t": 1044.0, "p_yes": 0.1067, "fired": false, "src": [], "called": false}
+{"t": 1046.0, "p_yes": 0.145, "fired": false, "src": [], "called": false}
+{"t": 1048.0, "p_yes": 0.1853, "fired": false, "src": [], "called": false}
+{"t": 1050.0, "p_yes": 0.22, "fired": false, "src": [], "called": false}
+{"t": 1052.0, "p_yes": 0.2417, "fired": false, "src": [], "called": false}
+{"t": 1054.0, "p_yes": 0.2641, "fired": false, "src": [], "called": false}
+{"t": 1056.0, "p_yes": 0.2944, "fired": false, "src": [], "called": false}
+{"t": 1058.0, "p_yes": 0.3236, "fired": false, "src": [], "called": false}
+{"t": 1060.0, "p_yes": 0.3861, "fired": false, "src": [], "called": false}
+{"t": 1062.0, "p_yes": 0.5225, "fired": false, "src": [], "called": false}
+{"t": 1064.0, "p_yes": 0.582, "fired": false, "src": [], "called": false}
+{"t": 1066.0, "p_yes": 0.6171, "fired": false, "src": [], "called": false}
+{"t": 1068.0, "p_yes": 0.6968, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": true, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": true, \"event\": \"none\"}"}
+{"t": 1070.0, "p_yes": 0.0666, "fired": false, "src": [], "called": false}
+{"t": 1072.0, "p_yes": 0.1175, "fired": false, "src": [], "called": false}
+{"t": 1074.0, "p_yes": 0.1808, "fired": false, "src": [], "called": false}
+{"t": 1076.0, "p_yes": 0.2442, "fired": false, "src": [], "called": false}
+{"t": 1078.0, "p_yes": 0.3102, "fired": false, "src": [], "called": false}
+{"t": 1080.0, "p_yes": 0.3552, "fired": false, "src": [], "called": false}
+{"t": 1082.0, "p_yes": 0.4083, "fired": false, "src": [], "called": false}
+{"t": 1084.0, "p_yes": 0.4238, "fired": false, "src": [], "called": false}
+{"t": 1086.0, "p_yes": 0.4696, "fired": false, "src": [], "called": false}
+{"t": 1088.0, "p_yes": 0.519, "fired": false, "src": [], "called": false}
+{"t": 1090.0, "p_yes": 0.6575, "fired": false, "src": [], "called": false}
+{"t": 1092.0, "p_yes": 0.6783, "fired": false, "src": [], "called": false}
+{"t": 1094.0, "p_yes": 0.7824, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1096.0, "p_yes": 0.0863, "fired": false, "src": [], "called": false}
+{"t": 1098.0, "p_yes": 0.1794, "fired": false, "src": [], "called": false}
+{"t": 1100.0, "p_yes": 0.2595, "fired": false, "src": [], "called": false}
+{"t": 1102.0, "p_yes": 0.3333, "fired": false, "src": [], "called": false}
+{"t": 1104.0, "p_yes": 0.3789, "fired": false, "src": [], "called": false}
+{"t": 1106.0, "p_yes": 0.4477, "fired": false, "src": [], "called": false}
+{"t": 1108.0, "p_yes": 0.6666, "fired": false, "src": [], "called": false}
+{"t": 1110.0, "p_yes": 0.7675, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1112.0, "p_yes": 0.0543, "fired": false, "src": [], "called": false}
+{"t": 1114.0, "p_yes": 0.1242, "fired": false, "src": [], "called": false}
+{"t": 1116.0, "p_yes": 0.229, "fired": false, "src": [], "called": false}
+{"t": 1118.0, "p_yes": 0.2809, "fired": false, "src": [], "called": false}
+{"t": 1120.0, "p_yes": 0.2958, "fired": false, "src": [], "called": false}
+{"t": 1122.0, "p_yes": 0.3194, "fired": false, "src": [], "called": false}
+{"t": 1124.0, "p_yes": 0.3259, "fired": false, "src": [], "called": false}
+{"t": 1126.0, "p_yes": 0.3523, "fired": false, "src": [], "called": false}
+{"t": 1128.0, "p_yes": 0.5376, "fired": false, "src": [], "called": false}
+{"t": 1130.0, "p_yes": 0.7846, "fired": false, "src": [], "called": false}
+{"t": 1132.0, "p_yes": 0.8177, "fired": false, "src": [], "called": false}
+{"t": 1134.0, "p_yes": 0.8543, "fired": false, "src": [], "called": false}
+{"t": 1136.0, "p_yes": 0.8878, "fired": false, "src": [], "called": false}
+{"t": 1138.0, "p_yes": 1.0148, "fired": false, "src": [], "called": false}
+{"t": 1140.0, "p_yes": 1.0721, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1142.0, "p_yes": 0.0298, "fired": false, "src": [], "called": false}
+{"t": 1144.0, "p_yes": 0.0741, "fired": false, "src": [], "called": false}
+{"t": 1146.0, "p_yes": 0.0886, "fired": false, "src": [], "called": false}
+{"t": 1148.0, "p_yes": 0.2034, "fired": false, "src": [], "called": false}
+{"t": 1150.0, "p_yes": 0.3103, "fired": false, "src": [], "called": false}
+{"t": 1152.0, "p_yes": 0.4852, "fired": false, "src": [], "called": false}
+{"t": 1154.0, "p_yes": 0.565, "fired": false, "src": [], "called": false}
+{"t": 1156.0, "p_yes": 0.5882, "fired": false, "src": [], "called": false}
+{"t": 1158.0, "p_yes": 0.606, "fired": false, "src": [], "called": false}
+{"t": 1160.0, "p_yes": 0.6271, "fired": false, "src": [], "called": false}
+{"t": 1162.0, "p_yes": 0.6618, "fired": false, "src": [], "called": false}
+{"t": 1164.0, "p_yes": 0.6837, "fired": false, "src": [], "called": false}
+{"t": 1166.0, "p_yes": 0.8423, "fired": false, "src": [], "called": false}
+{"t": 1168.0, "p_yes": 1.0046, "fired": false, "src": [], "called": false}
+{"t": 1170.0, "p_yes": 1.0219, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": true, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": true, \"event\": \"none\"}"}
+{"t": 1172.0, "p_yes": 0.0405, "fired": false, "src": [], "called": false}
+{"t": 1174.0, "p_yes": 0.1843, "fired": false, "src": [], "called": false}
+{"t": 1176.0, "p_yes": 0.189, "fired": false, "src": [], "called": false}
+{"t": 1178.0, "p_yes": 0.3065, "fired": false, "src": [], "called": false}
+{"t": 1180.0, "p_yes": 0.6538, "fired": false, "src": [], "called": false}
+{"t": 1182.0, "p_yes": 0.8978, "fired": false, "src": [], "called": false}
+{"t": 1184.0, "p_yes": 0.9341, "fired": false, "src": [], "called": false}
+{"t": 1186.0, "p_yes": 1.0264, "fired": false, "src": [], "called": false}
+{"t": 1188.0, "p_yes": 1.1655, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": true, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": true, \"event\": \"none\"}"}
+{"t": 1190.0, "p_yes": 0.0588, "fired": false, "src": [], "called": false}
+{"t": 1192.0, "p_yes": 0.1474, "fired": false, "src": [], "called": false}
+{"t": 1194.0, "p_yes": 0.2828, "fired": false, "src": [], "called": false}
+{"t": 1196.0, "p_yes": 0.3568, "fired": false, "src": [], "called": false}
+{"t": 1198.0, "p_yes": 0.4085, "fired": false, "src": [], "called": false}
+{"t": 1200.0, "p_yes": 0.4237, "fired": false, "src": [], "called": false}
+{"t": 1202.0, "p_yes": 0.6922, "fired": false, "src": [], "called": false}
+{"t": 1204.0, "p_yes": 0.9172, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1206.0, "p_yes": 0.3104, "fired": false, "src": [], "called": false}
+{"t": 1208.0, "p_yes": 0.5368, "fired": false, "src": [], "called": false}
+{"t": 1210.0, "p_yes": 0.6442, "fired": false, "src": [], "called": false}
+{"t": 1212.0, "p_yes": 0.7407, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1214.0, "p_yes": 0.0222, "fired": false, "src": [], "called": false}
+{"t": 1216.0, "p_yes": 0.0638, "fired": false, "src": [], "called": false}
+{"t": 1218.0, "p_yes": 0.1003, "fired": false, "src": [], "called": false}
+{"t": 1220.0, "p_yes": 0.1248, "fired": false, "src": [], "called": false}
+{"t": 1222.0, "p_yes": 0.1848, "fired": false, "src": [], "called": false}
+{"t": 1224.0, "p_yes": 0.2523, "fired": false, "src": [], "called": false}
+{"t": 1226.0, "p_yes": 0.3083, "fired": false, "src": [], "called": false}
+{"t": 1228.0, "p_yes": 0.3508, "fired": false, "src": [], "called": false}
+{"t": 1230.0, "p_yes": 0.4177, "fired": false, "src": [], "called": false}
+{"t": 1232.0, "p_yes": 0.4817, "fired": false, "src": [], "called": false}
+{"t": 1234.0, "p_yes": 0.548, "fired": true, "src": ["detector"], "called": true, "det": {"other_person": false}, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1236.0, "p_yes": 0.262, "fired": false, "src": [], "called": false}
+{"t": 1238.0, "p_yes": 0.4648, "fired": false, "src": [], "called": false}
+{"t": 1240.0, "p_yes": 0.6565, "fired": false, "src": [], "called": false}
+{"t": 1242.0, "p_yes": 0.8696, "fired": true, "src": ["head", "detector"], "called": true, "det": {"other_person": true}, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1244.0, "p_yes": 0.1016, "fired": false, "src": [], "called": false}
+{"t": 1246.0, "p_yes": 0.166, "fired": false, "src": [], "called": false}
+{"t": 1248.0, "p_yes": 0.3163, "fired": false, "src": [], "called": false}
+{"t": 1250.0, "p_yes": 0.36, "fired": false, "src": [], "called": false}
+{"t": 1252.0, "p_yes": 0.5329, "fired": false, "src": [], "called": false}
+{"t": 1254.0, "p_yes": 0.5905, "fired": false, "src": [], "called": false}
+{"t": 1256.0, "p_yes": 0.6788, "fired": true, "src": ["detector"], "called": true, "det": {"other_person": false}, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1258.0, "p_yes": 0.2652, "fired": true, "src": ["detector"], "called": true, "det": {"other_person": true}, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1260.0, "p_yes": 0.1096, "fired": false, "src": [], "called": false}
+{"t": 1262.0, "p_yes": 0.1936, "fired": false, "src": [], "called": false}
+{"t": 1264.0, "p_yes": 0.2187, "fired": false, "src": [], "called": false}
+{"t": 1266.0, "p_yes": 0.2877, "fired": false, "src": [], "called": false}
+{"t": 1268.0, "p_yes": 0.3429, "fired": false, "src": [], "called": false}
+{"t": 1270.0, "p_yes": 0.4651, "fired": false, "src": [], "called": false}
+{"t": 1272.0, "p_yes": 0.511, "fired": false, "src": [], "called": false}
+{"t": 1274.0, "p_yes": 0.582, "fired": false, "src": [], "called": false}
+{"t": 1276.0, "p_yes": 0.7421, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": true, "event": "turning", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": true, \"event\": \"turning\"}"}
+{"t": 1278.0, "p_yes": 0.1304, "fired": false, "src": [], "called": false}
+{"t": 1280.0, "p_yes": 0.2094, "fired": false, "src": [], "called": false}
+{"t": 1282.0, "p_yes": 0.2792, "fired": true, "src": ["diff"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": true, "event": "turning", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": true, \"event\": \"turning\"}"}
+{"t": 1284.0, "p_yes": 0.0171, "fired": false, "src": [], "called": false}
+{"t": 1286.0, "p_yes": 0.1399, "fired": false, "src": [], "called": false}
+{"t": 1288.0, "p_yes": 0.2935, "fired": false, "src": [], "called": false}
+{"t": 1290.0, "p_yes": 0.3444, "fired": false, "src": [], "called": false}
+{"t": 1292.0, "p_yes": 0.4038, "fired": true, "src": ["detector"], "called": true, "det": {"other_person": false}, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1294.0, "p_yes": 0.1947, "fired": false, "src": [], "called": false}
+{"t": 1296.0, "p_yes": 0.4423, "fired": false, "src": [], "called": false}
+{"t": 1298.0, "p_yes": 0.6928, "fired": true, "src": ["head", "detector"], "called": true, "det": {"patient_state": "off_bed"}, "patient_state": "off_bed", "posture": "unknown", "other_person": true, "exercising": false, "event": "getting_out_of_bed", "raw": "{\"patient_state\": \"off_bed\", \"posture\": \"unknown\", \"other_person\": true, \"exercising\": false, \"event\": \"getting_out_of_bed\"}"}
+{"t": 1300.0, "p_yes": 0.043, "fired": false, "src": [], "called": false}
+{"t": 1302.0, "p_yes": 0.1351, "fired": false, "src": [], "called": false}
+{"t": 1304.0, "p_yes": 0.2895, "fired": false, "src": [], "called": false}
+{"t": 1306.0, "p_yes": 0.4591, "fired": false, "src": [], "called": false}
+{"t": 1308.0, "p_yes": 0.5212, "fired": false, "src": [], "called": false}
+{"t": 1310.0, "p_yes": 0.553, "fired": false, "src": [], "called": false}
+{"t": 1312.0, "p_yes": 0.6599, "fired": false, "src": [], "called": false}
+{"t": 1314.0, "p_yes": 0.6903, "fired": false, "src": [], "called": false}
+{"t": 1316.0, "p_yes": 0.7352, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1318.0, "p_yes": 0.0185, "fired": false, "src": [], "called": false}
+{"t": 1320.0, "p_yes": 0.0543, "fired": false, "src": [], "called": false}
+{"t": 1322.0, "p_yes": 0.2559, "fired": false, "src": [], "called": false}
+{"t": 1324.0, "p_yes": 0.3175, "fired": false, "src": [], "called": false}
+{"t": 1326.0, "p_yes": 0.3647, "fired": false, "src": [], "called": false}
+{"t": 1328.0, "p_yes": 0.4486, "fired": false, "src": [], "called": false}
+{"t": 1330.0, "p_yes": 0.4884, "fired": false, "src": [], "called": false}
+{"t": 1332.0, "p_yes": 0.5403, "fired": false, "src": [], "called": false}
+{"t": 1334.0, "p_yes": 0.621, "fired": false, "src": [], "called": false}
+{"t": 1336.0, "p_yes": 0.6747, "fired": false, "src": [], "called": false}
+{"t": 1338.0, "p_yes": 0.7164, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1340.0, "p_yes": 0.0819, "fired": false, "src": [], "called": false}
+{"t": 1342.0, "p_yes": 0.1835, "fired": false, "src": [], "called": false}
+{"t": 1344.0, "p_yes": 0.2422, "fired": false, "src": [], "called": false}
+{"t": 1346.0, "p_yes": 0.2834, "fired": false, "src": [], "called": false}
+{"t": 1348.0, "p_yes": 0.3539, "fired": false, "src": [], "called": false}
+{"t": 1350.0, "p_yes": 0.5081, "fired": false, "src": [], "called": false}
+{"t": 1352.0, "p_yes": 0.5801, "fired": false, "src": [], "called": false}
+{"t": 1354.0, "p_yes": 0.6139, "fired": false, "src": [], "called": false}
+{"t": 1356.0, "p_yes": 0.6517, "fired": false, "src": [], "called": false}
+{"t": 1358.0, "p_yes": 0.7877, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1360.0, "p_yes": 0.1171, "fired": false, "src": [], "called": false}
+{"t": 1362.0, "p_yes": 0.1529, "fired": false, "src": [], "called": false}
+{"t": 1364.0, "p_yes": 0.1715, "fired": false, "src": [], "called": false}
+{"t": 1366.0, "p_yes": 0.2253, "fired": false, "src": [], "called": false}
+{"t": 1368.0, "p_yes": 0.3287, "fired": false, "src": [], "called": false}
+{"t": 1370.0, "p_yes": 0.3776, "fired": false, "src": [], "called": false}
+{"t": 1372.0, "p_yes": 0.4165, "fired": false, "src": [], "called": false}
+{"t": 1374.0, "p_yes": 0.5028, "fired": false, "src": [], "called": false}
+{"t": 1376.0, "p_yes": 0.5189, "fired": false, "src": [], "called": false}
+{"t": 1378.0, "p_yes": 0.5525, "fired": false, "src": [], "called": false}
+{"t": 1380.0, "p_yes": 0.5725, "fired": false, "src": [], "called": false}
+{"t": 1382.0, "p_yes": 0.6116, "fired": false, "src": [], "called": false}
+{"t": 1384.0, "p_yes": 0.638, "fired": false, "src": [], "called": false}
+{"t": 1386.0, "p_yes": 0.6689, "fired": false, "src": [], "called": false}
+{"t": 1388.0, "p_yes": 0.7082, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": true, "event": "getting_out_of_bed", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": true, \"event\": \"getting_out_of_bed\"}"}
+{"t": 1390.0, "p_yes": 0.0279, "fired": false, "src": [], "called": false}
+{"t": 1392.0, "p_yes": 0.0699, "fired": false, "src": [], "called": false}
+{"t": 1394.0, "p_yes": 0.0926, "fired": false, "src": [], "called": false}
+{"t": 1396.0, "p_yes": 0.1268, "fired": false, "src": [], "called": false}
+{"t": 1398.0, "p_yes": 0.1641, "fired": false, "src": [], "called": false}
+{"t": 1400.0, "p_yes": 0.1813, "fired": false, "src": [], "called": false}
+{"t": 1402.0, "p_yes": 0.2103, "fired": false, "src": [], "called": false}
+{"t": 1404.0, "p_yes": 0.2643, "fired": false, "src": [], "called": false}
+{"t": 1406.0, "p_yes": 0.3588, "fired": false, "src": [], "called": false}
+{"t": 1408.0, "p_yes": 0.3896, "fired": false, "src": [], "called": false}
+{"t": 1410.0, "p_yes": 0.402, "fired": false, "src": [], "called": false}
+{"t": 1412.0, "p_yes": 0.5003, "fired": false, "src": [], "called": false}
+{"t": 1414.0, "p_yes": 0.5757, "fired": false, "src": [], "called": false}
+{"t": 1416.0, "p_yes": 0.6556, "fired": false, "src": [], "called": false}
+{"t": 1418.0, "p_yes": 0.7085, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1420.0, "p_yes": 0.1428, "fired": false, "src": [], "called": false}
+{"t": 1422.0, "p_yes": 0.1973, "fired": false, "src": [], "called": false}
+{"t": 1424.0, "p_yes": 0.233, "fired": false, "src": [], "called": false}
+{"t": 1426.0, "p_yes": 0.258, "fired": false, "src": [], "called": false}
+{"t": 1428.0, "p_yes": 0.2851, "fired": false, "src": [], "called": false}
+{"t": 1430.0, "p_yes": 0.3384, "fired": false, "src": [], "called": false}
+{"t": 1432.0, "p_yes": 0.3965, "fired": false, "src": [], "called": false}
+{"t": 1434.0, "p_yes": 0.5083, "fired": false, "src": [], "called": false}
+{"t": 1436.0, "p_yes": 0.5337, "fired": false, "src": [], "called": false}
+{"t": 1438.0, "p_yes": 0.6589, "fired": false, "src": [], "called": false}
+{"t": 1440.0, "p_yes": 0.7283, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1442.0, "p_yes": 0.1879, "fired": false, "src": [], "called": false}
+{"t": 1444.0, "p_yes": 0.2084, "fired": false, "src": [], "called": false}
+{"t": 1446.0, "p_yes": 0.2761, "fired": false, "src": [], "called": false}
+{"t": 1448.0, "p_yes": 0.3211, "fired": false, "src": [], "called": false}
+{"t": 1450.0, "p_yes": 0.3581, "fired": false, "src": [], "called": false}
+{"t": 1452.0, "p_yes": 0.407, "fired": false, "src": [], "called": false}
+{"t": 1454.0, "p_yes": 0.4837, "fired": false, "src": [], "called": false}
+{"t": 1456.0, "p_yes": 0.5538, "fired": false, "src": [], "called": false}
+{"t": 1458.0, "p_yes": 0.622, "fired": false, "src": [], "called": false}
+{"t": 1460.0, "p_yes": 0.6977, "fired": false, "src": [], "called": false}
+{"t": 1462.0, "p_yes": 0.7217, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1464.0, "p_yes": 0.0394, "fired": false, "src": [], "called": false}
+{"t": 1466.0, "p_yes": 0.0886, "fired": false, "src": [], "called": false}
+{"t": 1468.0, "p_yes": 0.1521, "fired": false, "src": [], "called": false}
+{"t": 1470.0, "p_yes": 0.1766, "fired": false, "src": [], "called": false}
+{"t": 1472.0, "p_yes": 0.1983, "fired": false, "src": [], "called": false}
+{"t": 1474.0, "p_yes": 0.2366, "fired": false, "src": [], "called": false}
+{"t": 1476.0, "p_yes": 0.2666, "fired": false, "src": [], "called": false}
+{"t": 1478.0, "p_yes": 0.3123, "fired": false, "src": [], "called": false}
+{"t": 1480.0, "p_yes": 0.3346, "fired": false, "src": [], "called": false}
+{"t": 1482.0, "p_yes": 0.3822, "fired": false, "src": [], "called": false}
+{"t": 1484.0, "p_yes": 0.3966, "fired": false, "src": [], "called": false}
+{"t": 1486.0, "p_yes": 0.4288, "fired": false, "src": [], "called": false}
+{"t": 1488.0, "p_yes": 0.4399, "fired": false, "src": [], "called": false}
+{"t": 1490.0, "p_yes": 0.4528, "fired": false, "src": [], "called": false}
+{"t": 1492.0, "p_yes": 0.5186, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1494.0, "p_yes": 0.0247, "fired": false, "src": [], "called": false}
+{"t": 1496.0, "p_yes": 0.0435, "fired": false, "src": [], "called": false}
+{"t": 1498.0, "p_yes": 0.0626, "fired": false, "src": [], "called": false}
+{"t": 1500.0, "p_yes": 0.1109, "fired": false, "src": [], "called": false}
+{"t": 1502.0, "p_yes": 0.1163, "fired": false, "src": [], "called": false}
+{"t": 1504.0, "p_yes": 0.1614, "fired": false, "src": [], "called": false}
+{"t": 1506.0, "p_yes": 0.1839, "fired": false, "src": [], "called": false}
+{"t": 1508.0, "p_yes": 0.2116, "fired": false, "src": [], "called": false}
+{"t": 1510.0, "p_yes": 0.2481, "fired": false, "src": [], "called": false}
+{"t": 1512.0, "p_yes": 0.2721, "fired": false, "src": [], "called": false}
+{"t": 1514.0, "p_yes": 0.2983, "fired": false, "src": [], "called": false}
+{"t": 1516.0, "p_yes": 0.4549, "fired": false, "src": [], "called": false}
+{"t": 1518.0, "p_yes": 0.5404, "fired": false, "src": [], "called": false}
+{"t": 1520.0, "p_yes": 0.6538, "fired": false, "src": [], "called": false}
+{"t": 1522.0, "p_yes": 0.7936, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": true, "event": "turning", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": true, \"event\": \"turning\"}"}
+{"t": 1524.0, "p_yes": 0.053, "fired": false, "src": [], "called": false}
+{"t": 1526.0, "p_yes": 0.0735, "fired": false, "src": [], "called": false}
+{"t": 1528.0, "p_yes": 0.1592, "fired": false, "src": [], "called": false}
+{"t": 1530.0, "p_yes": 0.2105, "fired": false, "src": [], "called": false}
+{"t": 1532.0, "p_yes": 0.2399, "fired": false, "src": [], "called": false}
+{"t": 1534.0, "p_yes": 0.2547, "fired": false, "src": [], "called": false}
+{"t": 1536.0, "p_yes": 0.2935, "fired": false, "src": [], "called": false}
+{"t": 1538.0, "p_yes": 0.3453, "fired": false, "src": [], "called": false}
+{"t": 1540.0, "p_yes": 0.3908, "fired": false, "src": [], "called": false}
+{"t": 1542.0, "p_yes": 0.4176, "fired": false, "src": [], "called": false}
+{"t": 1544.0, "p_yes": 0.4509, "fired": false, "src": [], "called": false}
+{"t": 1546.0, "p_yes": 0.473, "fired": false, "src": [], "called": false}
+{"t": 1548.0, "p_yes": 0.4983, "fired": false, "src": [], "called": false}
+{"t": 1550.0, "p_yes": 0.5639, "fired": false, "src": [], "called": false}
+{"t": 1552.0, "p_yes": 0.5845, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1554.0, "p_yes": 0.0229, "fired": false, "src": [], "called": false}
+{"t": 1556.0, "p_yes": 0.0339, "fired": false, "src": [], "called": false}
+{"t": 1558.0, "p_yes": 0.0841, "fired": false, "src": [], "called": false}
+{"t": 1560.0, "p_yes": 0.1153, "fired": false, "src": [], "called": false}
+{"t": 1562.0, "p_yes": 0.1655, "fired": false, "src": [], "called": false}
+{"t": 1564.0, "p_yes": 0.3751, "fired": false, "src": [], "called": false}
+{"t": 1566.0, "p_yes": 0.4845, "fired": false, "src": [], "called": false}
+{"t": 1568.0, "p_yes": 0.5431, "fired": false, "src": [], "called": false}
+{"t": 1570.0, "p_yes": 0.6607, "fired": false, "src": [], "called": false}
+{"t": 1574.0, "p_yes": 0.8744, "fired": false, "src": [], "called": false}
+{"t": 1576.0, "p_yes": 0.9743, "fired": false, "src": [], "called": false}
+{"t": 1578.0, "p_yes": 1.0105, "fired": false, "src": [], "called": false}
+{"t": 1580.0, "p_yes": 1.0434, "fired": false, "src": [], "called": false}
+{"t": 1582.0, "p_yes": 1.0952, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": true, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": true, \"event\": \"none\"}"}
+{"t": 1584.0, "p_yes": 0.0325, "fired": false, "src": [], "called": false}
+{"t": 1586.0, "p_yes": 0.106, "fired": false, "src": [], "called": false}
+{"t": 1588.0, "p_yes": 0.1625, "fired": false, "src": [], "called": false}
+{"t": 1590.0, "p_yes": 0.1843, "fired": false, "src": [], "called": false}
+{"t": 1592.0, "p_yes": 0.1964, "fired": false, "src": [], "called": false}
+{"t": 1594.0, "p_yes": 0.2305, "fired": false, "src": [], "called": false}
+{"t": 1596.0, "p_yes": 0.2701, "fired": false, "src": [], "called": false}
+{"t": 1598.0, "p_yes": 0.3393, "fired": false, "src": [], "called": false}
+{"t": 1600.0, "p_yes": 0.5765, "fired": false, "src": [], "called": false}
+{"t": 1602.0, "p_yes": 0.664, "fired": false, "src": [], "called": false}
+{"t": 1604.0, "p_yes": 0.7298, "fired": false, "src": [], "called": false}
+{"t": 1606.0, "p_yes": 0.7474, "fired": false, "src": [], "called": false}
+{"t": 1608.0, "p_yes": 0.7781, "fired": false, "src": [], "called": false}
+{"t": 1610.0, "p_yes": 0.8188, "fired": false, "src": [], "called": false}
+{"t": 1612.0, "p_yes": 0.8459, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": true, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": true, \"event\": \"none\"}"}
+{"t": 1614.0, "p_yes": 0.0956, "fired": false, "src": [], "called": false}
+{"t": 1616.0, "p_yes": 0.1013, "fired": false, "src": [], "called": false}
+{"t": 1618.0, "p_yes": 0.1345, "fired": false, "src": [], "called": false}
+{"t": 1620.0, "p_yes": 0.1414, "fired": false, "src": [], "called": false}
+{"t": 1622.0, "p_yes": 0.2724, "fired": false, "src": [], "called": false}
+{"t": 1624.0, "p_yes": 0.3373, "fired": false, "src": [], "called": false}
+{"t": 1626.0, "p_yes": 0.35, "fired": false, "src": [], "called": false}
+{"t": 1628.0, "p_yes": 0.379, "fired": false, "src": [], "called": false}
+{"t": 1630.0, "p_yes": 0.3859, "fired": false, "src": [], "called": false}
+{"t": 1632.0, "p_yes": 0.396, "fired": false, "src": [], "called": false}
+{"t": 1634.0, "p_yes": 0.4181, "fired": false, "src": [], "called": false}
+{"t": 1636.0, "p_yes": 0.4403, "fired": false, "src": [], "called": false}
+{"t": 1638.0, "p_yes": 0.4625, "fired": false, "src": [], "called": false}
+{"t": 1640.0, "p_yes": 0.5447, "fired": false, "src": [], "called": false}
+{"t": 1642.0, "p_yes": 0.561, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1644.0, "p_yes": 0.0082, "fired": false, "src": [], "called": false}
+{"t": 1646.0, "p_yes": 0.018, "fired": false, "src": [], "called": false}
+{"t": 1648.0, "p_yes": 0.0364, "fired": false, "src": [], "called": false}
+{"t": 1650.0, "p_yes": 0.054, "fired": false, "src": [], "called": false}
+{"t": 1652.0, "p_yes": 0.0883, "fired": false, "src": [], "called": false}
+{"t": 1654.0, "p_yes": 0.1025, "fired": false, "src": [], "called": false}
+{"t": 1656.0, "p_yes": 0.1122, "fired": false, "src": [], "called": false}
+{"t": 1658.0, "p_yes": 0.119, "fired": false, "src": [], "called": false}
+{"t": 1660.0, "p_yes": 0.1574, "fired": false, "src": [], "called": false}
+{"t": 1662.0, "p_yes": 0.1653, "fired": false, "src": [], "called": false}
+{"t": 1664.0, "p_yes": 0.1825, "fired": false, "src": [], "called": false}
+{"t": 1666.0, "p_yes": 0.1898, "fired": false, "src": [], "called": false}
+{"t": 1668.0, "p_yes": 0.2029, "fired": false, "src": [], "called": false}
+{"t": 1670.0, "p_yes": 0.2188, "fired": false, "src": [], "called": false}
+{"t": 1672.0, "p_yes": 0.2345, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1674.0, "p_yes": 0.0931, "fired": false, "src": [], "called": false}
+{"t": 1676.0, "p_yes": 0.1106, "fired": false, "src": [], "called": false}
+{"t": 1678.0, "p_yes": 0.1368, "fired": false, "src": [], "called": false}
+{"t": 1680.0, "p_yes": 0.1505, "fired": false, "src": [], "called": false}
+{"t": 1682.0, "p_yes": 0.1664, "fired": false, "src": [], "called": false}
+{"t": 1684.0, "p_yes": 0.2786, "fired": false, "src": [], "called": false}
+{"t": 1686.0, "p_yes": 0.3042, "fired": false, "src": [], "called": false}
+{"t": 1688.0, "p_yes": 0.3153, "fired": false, "src": [], "called": false}
+{"t": 1690.0, "p_yes": 0.3374, "fired": false, "src": [], "called": false}
+{"t": 1692.0, "p_yes": 0.4339, "fired": false, "src": [], "called": false}
+{"t": 1694.0, "p_yes": 0.6746, "fired": false, "src": [], "called": false}
+{"t": 1696.0, "p_yes": 0.7237, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": true, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": true, \"event\": \"none\"}"}
+{"t": 1698.0, "p_yes": 0.0155, "fired": false, "src": [], "called": false}
+{"t": 1700.0, "p_yes": 0.0395, "fired": false, "src": [], "called": false}
+{"t": 1702.0, "p_yes": 0.0508, "fired": false, "src": [], "called": false}
+{"t": 1704.0, "p_yes": 0.0652, "fired": false, "src": [], "called": false}
+{"t": 1706.0, "p_yes": 0.1591, "fired": false, "src": [], "called": false}
+{"t": 1708.0, "p_yes": 0.1883, "fired": false, "src": [], "called": false}
+{"t": 1710.0, "p_yes": 0.4108, "fired": true, "src": ["detector"], "called": true, "det": {"other_person": true}, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": false, "event": "turning", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": false, \"event\": \"turning\"}"}
+{"t": 1712.0, "p_yes": 0.3057, "fired": false, "src": [], "called": false}
+{"t": 1714.0, "p_yes": 0.4408, "fired": true, "src": ["detector"], "called": true, "det": {"patient_state": "sitting"}, "patient_state": "sitting", "posture": "unknown", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"sitting\", \"posture\": \"unknown\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1716.0, "p_yes": 0.1246, "fired": false, "src": [], "called": false}
+{"t": 1718.0, "p_yes": 0.4236, "fired": false, "src": [], "called": false}
+{"t": 1720.0, "p_yes": 0.556, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1722.0, "p_yes": 0.0376, "fired": false, "src": [], "called": false}
+{"t": 1724.0, "p_yes": 0.2038, "fired": false, "src": [], "called": false}
+{"t": 1726.0, "p_yes": 0.2475, "fired": false, "src": [], "called": false}
+{"t": 1728.0, "p_yes": 0.2731, "fired": false, "src": [], "called": false}
+{"t": 1730.0, "p_yes": 0.3168, "fired": false, "src": [], "called": false}
+{"t": 1732.0, "p_yes": 0.3509, "fired": false, "src": [], "called": false}
+{"t": 1734.0, "p_yes": 0.3799, "fired": false, "src": [], "called": false}
+{"t": 1736.0, "p_yes": 0.4096, "fired": false, "src": [], "called": false}
+{"t": 1738.0, "p_yes": 0.466, "fired": false, "src": [], "called": false}
+{"t": 1740.0, "p_yes": 0.49, "fired": false, "src": [], "called": false}
+{"t": 1742.0, "p_yes": 0.5258, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1744.0, "p_yes": 0.0231, "fired": false, "src": [], "called": false}
+{"t": 1746.0, "p_yes": 0.0634, "fired": false, "src": [], "called": false}
+{"t": 1748.0, "p_yes": 0.0823, "fired": false, "src": [], "called": false}
+{"t": 1750.0, "p_yes": 0.0991, "fired": false, "src": [], "called": false}
+{"t": 1752.0, "p_yes": 0.1411, "fired": false, "src": [], "called": false}
+{"t": 1754.0, "p_yes": 0.2346, "fired": false, "src": [], "called": false}
+{"t": 1756.0, "p_yes": 0.2728, "fired": false, "src": [], "called": false}
+{"t": 1758.0, "p_yes": 0.3225, "fired": false, "src": [], "called": false}
+{"t": 1760.0, "p_yes": 0.3868, "fired": false, "src": [], "called": false}
+{"t": 1762.0, "p_yes": 0.4062, "fired": false, "src": [], "called": false}
+{"t": 1764.0, "p_yes": 0.4275, "fired": false, "src": [], "called": false}
+{"t": 1766.0, "p_yes": 0.4504, "fired": false, "src": [], "called": false}
+{"t": 1768.0, "p_yes": 0.4807, "fired": false, "src": [], "called": false}
+{"t": 1770.0, "p_yes": 0.5252, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": true, "event": "turning", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": true, \"event\": \"turning\"}"}
+{"t": 1772.0, "p_yes": 0.0414, "fired": false, "src": [], "called": false}
+{"t": 1774.0, "p_yes": 0.086, "fired": false, "src": [], "called": false}
+{"t": 1776.0, "p_yes": 0.0944, "fired": false, "src": [], "called": false}
+{"t": 1778.0, "p_yes": 0.1455, "fired": false, "src": [], "called": false}
+{"t": 1780.0, "p_yes": 0.1654, "fired": false, "src": [], "called": false}
+{"t": 1782.0, "p_yes": 0.1998, "fired": false, "src": [], "called": false}
+{"t": 1784.0, "p_yes": 0.236, "fired": false, "src": [], "called": false}
+{"t": 1786.0, "p_yes": 0.2802, "fired": false, "src": [], "called": false}
+{"t": 1788.0, "p_yes": 0.2994, "fired": false, "src": [], "called": false}
+{"t": 1790.0, "p_yes": 0.3201, "fired": false, "src": [], "called": false}
+{"t": 1792.0, "p_yes": 0.3487, "fired": false, "src": [], "called": false}
+{"t": 1794.0, "p_yes": 0.3722, "fired": false, "src": [], "called": false}
+{"t": 1796.0, "p_yes": 0.4152, "fired": false, "src": [], "called": false}
+{"t": 1798.0, "p_yes": 0.4861, "fired": false, "src": [], "called": false}
+{"t": 1800.0, "p_yes": 0.6295, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1802.0, "p_yes": 0.0332, "fired": false, "src": [], "called": false}
+{"t": 1804.0, "p_yes": 0.0922, "fired": false, "src": [], "called": false}
+{"t": 1806.0, "p_yes": 0.119, "fired": false, "src": [], "called": false}
+{"t": 1808.0, "p_yes": 0.1363, "fired": false, "src": [], "called": false}
+{"t": 1810.0, "p_yes": 0.1425, "fired": false, "src": [], "called": false}
+{"t": 1812.0, "p_yes": 0.1831, "fired": false, "src": [], "called": false}
+{"t": 1814.0, "p_yes": 0.2127, "fired": false, "src": [], "called": false}
+{"t": 1816.0, "p_yes": 0.2939, "fired": false, "src": [], "called": false}
+{"t": 1818.0, "p_yes": 0.4723, "fired": true, "src": ["detector"], "called": true, "det": {"other_person": true}, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": false, "event": "none", "raw": "{\n  \"patient_state\": \"lying\",\n  \"posture\": \"supine\",\n  \"other_person\": true,\n  \"exercising\": false,\n  \"event\": \"none\"\n}"}
+{"t": 1820.0, "p_yes": 0.1019, "fired": false, "src": [], "called": false}
+{"t": 1822.0, "p_yes": 0.1292, "fired": false, "src": [], "called": false}
+{"t": 1824.0, "p_yes": 0.1395, "fired": false, "src": [], "called": false}
+{"t": 1826.0, "p_yes": 0.1503, "fired": false, "src": [], "called": false}
+{"t": 1828.0, "p_yes": 0.1718, "fired": false, "src": [], "called": false}
+{"t": 1830.0, "p_yes": 0.2294, "fired": false, "src": [], "called": false}
+{"t": 1832.0, "p_yes": 0.2723, "fired": false, "src": [], "called": false}
+{"t": 1834.0, "p_yes": 0.4194, "fired": false, "src": [], "called": false}
+{"t": 1836.0, "p_yes": 0.4485, "fired": false, "src": [], "called": false}
+{"t": 1838.0, "p_yes": 0.4704, "fired": false, "src": [], "called": false}
+{"t": 1840.0, "p_yes": 0.4895, "fired": false, "src": [], "called": false}
+{"t": 1842.0, "p_yes": 0.5215, "fired": true, "src": ["detector"], "called": true, "det": {"other_person": false}, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1844.0, "p_yes": 0.1258, "fired": false, "src": [], "called": false}
+{"t": 1846.0, "p_yes": 0.2189, "fired": false, "src": [], "called": false}
+{"t": 1848.0, "p_yes": 0.2589, "fired": false, "src": [], "called": false}
+{"t": 1850.0, "p_yes": 0.3, "fired": false, "src": [], "called": false}
+{"t": 1852.0, "p_yes": 0.4129, "fired": false, "src": [], "called": false}
+{"t": 1854.0, "p_yes": 0.4473, "fired": false, "src": [], "called": false}
+{"t": 1856.0, "p_yes": 0.5154, "fired": false, "src": [], "called": false}
+{"t": 1858.0, "p_yes": 0.5933, "fired": false, "src": [], "called": false}
+{"t": 1860.0, "p_yes": 0.614, "fired": false, "src": [], "called": false}
+{"t": 1862.0, "p_yes": 0.6914, "fired": false, "src": [], "called": false}
+{"t": 1864.0, "p_yes": 0.7245, "fired": false, "src": [], "called": false}
+{"t": 1866.0, "p_yes": 0.7517, "fired": false, "src": [], "called": false}
+{"t": 1868.0, "p_yes": 0.794, "fired": false, "src": [], "called": false}
+{"t": 1870.0, "p_yes": 0.8436, "fired": false, "src": [], "called": false}
+{"t": 1872.0, "p_yes": 0.8794, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1874.0, "p_yes": 0.0255, "fired": false, "src": [], "called": false}
+{"t": 1876.0, "p_yes": 0.0456, "fired": false, "src": [], "called": false}
+{"t": 1878.0, "p_yes": 0.0725, "fired": false, "src": [], "called": false}
+{"t": 1880.0, "p_yes": 0.1075, "fired": false, "src": [], "called": false}
+{"t": 1882.0, "p_yes": 0.1139, "fired": false, "src": [], "called": false}
+{"t": 1884.0, "p_yes": 0.1498, "fired": false, "src": [], "called": false}
+{"t": 1886.0, "p_yes": 0.1926, "fired": false, "src": [], "called": false}
+{"t": 1888.0, "p_yes": 0.221, "fired": false, "src": [], "called": false}
+{"t": 1890.0, "p_yes": 0.2707, "fired": false, "src": [], "called": false}
+{"t": 1892.0, "p_yes": 0.3192, "fired": false, "src": [], "called": false}
+{"t": 1894.0, "p_yes": 0.3932, "fired": false, "src": [], "called": false}
+{"t": 1896.0, "p_yes": 0.4111, "fired": false, "src": [], "called": false}
+{"t": 1898.0, "p_yes": 0.4436, "fired": false, "src": [], "called": false}
+{"t": 1900.0, "p_yes": 0.4638, "fired": false, "src": [], "called": false}
+{"t": 1902.0, "p_yes": 0.5223, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1904.0, "p_yes": 0.0146, "fired": false, "src": [], "called": false}
+{"t": 1906.0, "p_yes": 0.024, "fired": false, "src": [], "called": false}
+{"t": 1908.0, "p_yes": 0.0358, "fired": false, "src": [], "called": false}
+{"t": 1910.0, "p_yes": 0.0429, "fired": false, "src": [], "called": false}
+{"t": 1912.0, "p_yes": 0.0861, "fired": false, "src": [], "called": false}
+{"t": 1914.0, "p_yes": 0.1025, "fired": false, "src": [], "called": false}
+{"t": 1916.0, "p_yes": 0.2278, "fired": false, "src": [], "called": false}
+{"t": 1918.0, "p_yes": 0.2478, "fired": false, "src": [], "called": false}
+{"t": 1920.0, "p_yes": 0.2603, "fired": false, "src": [], "called": false}
+{"t": 1922.0, "p_yes": 0.2733, "fired": false, "src": [], "called": false}
+{"t": 1924.0, "p_yes": 0.2859, "fired": false, "src": [], "called": false}
+{"t": 1926.0, "p_yes": 0.311, "fired": false, "src": [], "called": false}
+{"t": 1928.0, "p_yes": 0.3686, "fired": false, "src": [], "called": false}
+{"t": 1930.0, "p_yes": 0.3985, "fired": false, "src": [], "called": false}
+{"t": 1932.0, "p_yes": 0.405, "fired": false, "src": [], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1934.0, "p_yes": 0.0331, "fired": false, "src": [], "called": false}
+{"t": 1936.0, "p_yes": 0.051, "fired": false, "src": [], "called": false}
+{"t": 1938.0, "p_yes": 0.1772, "fired": false, "src": [], "called": false}
+{"t": 1940.0, "p_yes": 0.2258, "fired": false, "src": [], "called": false}
+{"t": 1942.0, "p_yes": 0.2825, "fired": false, "src": [], "called": false}
+{"t": 1944.0, "p_yes": 0.2967, "fired": false, "src": [], "called": false}
+{"t": 1946.0, "p_yes": 0.317, "fired": false, "src": [], "called": false}
+{"t": 1948.0, "p_yes": 0.3256, "fired": false, "src": [], "called": false}
+{"t": 1950.0, "p_yes": 0.3386, "fired": false, "src": [], "called": false}
+{"t": 1952.0, "p_yes": 0.3479, "fired": false, "src": [], "called": false}
+{"t": 1954.0, "p_yes": 0.4468, "fired": false, "src": [], "called": false}
+{"t": 1956.0, "p_yes": 0.5815, "fired": false, "src": [], "called": false}
+{"t": 1958.0, "p_yes": 0.7083, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "side", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"side\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1960.0, "p_yes": 0.0717, "fired": true, "src": ["detector"], "called": true, "det": {"other_person": true}, "patient_state": "lying", "posture": "side", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"side\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 1962.0, "p_yes": 0.0643, "fired": false, "src": [], "called": false}
+{"t": 1964.0, "p_yes": 0.0951, "fired": false, "src": [], "called": false}
+{"t": 1966.0, "p_yes": 0.2185, "fired": true, "src": ["detector"], "called": true, "det": {"patient_state": "off_bed"}, "patient_state": "sitting", "posture": "unknown", "other_person": true, "exercising": false, "event": "sitting_up", "raw": "{\n  \"patient_state\": \"sitting\",\n  \"posture\": \"unknown\",\n  \"other_person\": true,\n  \"exercising\": false,\n  \"event\": \"sitting_up\"\n}"}
+{"t": 1968.0, "p_yes": 0.2311, "fired": false, "src": [], "called": false}
+{"t": 1970.0, "p_yes": 0.2913, "fired": false, "src": [], "called": false}
+{"t": 1972.0, "p_yes": 0.5367, "fired": true, "src": ["detector"], "called": true, "det": {"patient_state": "sitting"}, "patient_state": "sitting", "posture": "unknown", "other_person": true, "exercising": false, "event": "none", "raw": "{\n  \"patient_state\": \"sitting\",\n  \"posture\": \"unknown\",\n  \"other_person\": true,\n  \"exercising\": false,\n  \"event\": \"none\"\n}"}
+{"t": 1974.0, "p_yes": 0.0783, "fired": false, "src": [], "called": false}
+{"t": 1976.0, "p_yes": 0.1639, "fired": false, "src": [], "called": false}
+{"t": 1978.0, "p_yes": 0.1831, "fired": false, "src": [], "called": false}
+{"t": 1980.0, "p_yes": 0.2298, "fired": false, "src": [], "called": false}
+{"t": 1982.0, "p_yes": 0.2762, "fired": false, "src": [], "called": false}
+{"t": 1984.0, "p_yes": 0.3155, "fired": false, "src": [], "called": false}
+{"t": 1986.0, "p_yes": 0.4013, "fired": false, "src": [], "called": false}
+{"t": 1988.0, "p_yes": 0.5626, "fired": true, "src": ["detector"], "called": true, "det": {"patient_state": "off_bed"}, "patient_state": "sitting", "posture": "unknown", "other_person": true, "exercising": false, "event": "sitting_up", "raw": "{\n  \"patient_state\": \"sitting\",\n  \"posture\": \"unknown\",\n  \"other_person\": true,\n  \"exercising\": false,\n  \"event\": \"sitting_up\"\n}"}
+{"t": 1990.0, "p_yes": 0.1741, "fired": true, "src": ["detector", "diff"], "called": true, "det": {"patient_state": "sitting"}, "patient_state": "sitting", "posture": "unknown", "other_person": true, "exercising": false, "event": "none", "raw": "{\n  \"patient_state\": \"sitting\",\n  \"posture\": \"unknown\",\n  \"other_person\": true,\n  \"exercising\": false,\n  \"event\": \"none\"\n}"}
+{"t": 1992.0, "p_yes": 0.1257, "fired": false, "src": [], "called": false}
+{"t": 1994.0, "p_yes": 0.1813, "fired": true, "src": ["detector"], "called": true, "det": {"patient_state": "off_bed"}, "patient_state": "sitting", "posture": "unknown", "other_person": true, "exercising": false, "event": "getting_out_of_bed", "raw": "{\n  \"patient_state\": \"sitting\",\n  \"posture\": \"unknown\",\n  \"other_person\": true,\n  \"exercising\": false,\n  \"event\": \"getting_out_of_bed\"\n}"}
+{"t": 1996.0, "p_yes": 0.0646, "fired": false, "src": [], "called": false}
+{"t": 1998.0, "p_yes": 0.2026, "fired": false, "src": [], "called": false}
+{"t": 2000.0, "p_yes": 0.3742, "fired": false, "src": [], "called": false}
+{"t": 2002.0, "p_yes": 0.4781, "fired": true, "src": ["detector"], "called": true, "det": {"patient_state": "sitting"}, "patient_state": "sitting", "posture": "unknown", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"sitting\", \"posture\": \"unknown\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 2004.0, "p_yes": 0.2235, "fired": false, "src": [], "called": false}
+{"t": 2006.0, "p_yes": 0.3992, "fired": false, "src": [], "called": false}
+{"t": 2008.0, "p_yes": 0.5369, "fired": true, "src": ["detector"], "called": true, "det": {"patient_state": "off_bed"}, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": false, "event": "none", "raw": "{\n  \"patient_state\": \"lying\",\n  \"posture\": \"supine\",\n  \"other_person\": true,\n  \"exercising\": false,\n  \"event\": \"none\"\n}"}
+{"t": 2010.0, "p_yes": 0.1011, "fired": false, "src": [], "called": false}
+{"t": 2012.0, "p_yes": 0.2688, "fired": false, "src": [], "called": false}
+{"t": 2014.0, "p_yes": 0.3533, "fired": true, "src": ["detector"], "called": true, "det": {"patient_state": "sitting"}, "patient_state": "sitting", "posture": "unknown", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"sitting\", \"posture\": \"unknown\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 2016.0, "p_yes": 0.0998, "fired": false, "src": [], "called": false}
+{"t": 2018.0, "p_yes": 0.2138, "fired": true, "src": ["diff"], "called": true, "patient_state": "sitting", "posture": "unknown", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"sitting\", \"posture\": \"unknown\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 2020.0, "p_yes": 0.2394, "fired": true, "src": ["detector"], "called": true, "det": {"patient_state": "off_bed"}, "patient_state": "off_bed", "posture": "unknown", "other_person": true, "exercising": false, "event": "getting_out_of_bed", "raw": "{\n  \"patient_state\": \"off_bed\",\n  \"posture\": \"unknown\",\n  \"other_person\": true,\n  \"exercising\": false,\n  \"event\": \"getting_out_of_bed\"\n}"}
+{"t": 2022.0, "p_yes": 0.0912, "fired": true, "src": ["detector"], "called": true, "det": {"patient_state": "sitting"}, "patient_state": "off_bed", "posture": "unknown", "other_person": true, "exercising": false, "event": "getting_out_of_bed", "raw": "{\n  \"patient_state\": \"off_bed\",\n  \"posture\": \"unknown\",\n  \"other_person\": true,\n  \"exercising\": false,\n  \"event\": \"getting_out_of_bed\"\n}"}
+{"t": 2024.0, "p_yes": 0.118, "fired": false, "src": [], "called": false}
+{"t": 2026.0, "p_yes": 0.3684, "fired": false, "src": [], "called": false}
+{"t": 2028.0, "p_yes": 0.5343, "fired": false, "src": [], "called": false}
+{"t": 2030.0, "p_yes": 0.9362, "fired": true, "src": ["head"], "called": true, "patient_state": "sitting", "posture": "unknown", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"sitting\", \"posture\": \"unknown\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 2032.0, "p_yes": 0.1529, "fired": false, "src": [], "called": false}
+{"t": 2034.0, "p_yes": 0.2556, "fired": false, "src": [], "called": false}
+{"t": 2036.0, "p_yes": 0.4417, "fired": false, "src": [], "called": false}
+{"t": 2038.0, "p_yes": 0.5652, "fired": false, "src": [], "called": false}
+{"t": 2040.0, "p_yes": 0.7328, "fired": true, "src": ["head"], "called": true, "patient_state": "sitting", "posture": "unknown", "other_person": true, "exercising": false, "event": "sitting_up", "raw": "{\n  \"patient_state\": \"sitting\",\n  \"posture\": \"unknown\",\n  \"other_person\": true,\n  \"exercising\": false,\n  \"event\": \"sitting_up\"\n}"}
+{"t": 2042.0, "p_yes": 0.0656, "fired": false, "src": [], "called": false}
+{"t": 2044.0, "p_yes": 0.103, "fired": false, "src": [], "called": false}
+{"t": 2046.0, "p_yes": 0.1966, "fired": false, "src": [], "called": false}
+{"t": 2048.0, "p_yes": 0.2185, "fired": false, "src": [], "called": false}
+{"t": 2050.0, "p_yes": 0.2657, "fired": false, "src": [], "called": false}
+{"t": 2052.0, "p_yes": 0.3214, "fired": false, "src": [], "called": false}
+{"t": 2054.0, "p_yes": 0.4521, "fired": false, "src": [], "called": false}
+{"t": 2056.0, "p_yes": 0.5624, "fired": false, "src": [], "called": false}
+{"t": 2058.0, "p_yes": 0.6934, "fired": false, "src": [], "called": false}
+{"t": 2060.0, "p_yes": 0.8421, "fired": true, "src": ["head"], "called": true, "patient_state": "sitting", "posture": "unknown", "other_person": true, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"sitting\", \"posture\": \"unknown\", \"other_person\": true, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 2062.0, "p_yes": 0.1196, "fired": false, "src": [], "called": false}
+{"t": 2064.0, "p_yes": 0.1825, "fired": false, "src": [], "called": false}
+{"t": 2066.0, "p_yes": 0.1947, "fired": false, "src": [], "called": false}
+{"t": 2068.0, "p_yes": 0.3254, "fired": false, "src": [], "called": false}
+{"t": 2070.0, "p_yes": 0.4371, "fired": false, "src": [], "called": false}
+{"t": 2072.0, "p_yes": 0.5043, "fired": false, "src": [], "called": false}
+{"t": 2074.0, "p_yes": 0.576, "fired": false, "src": [], "called": false}
+{"t": 2076.0, "p_yes": 0.6872, "fired": false, "src": [], "called": false}
+{"t": 2078.0, "p_yes": 0.7942, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": false, "event": "turning", "raw": "{\n  \"patient_state\": \"lying\",\n  \"posture\": \"supine\",\n  \"other_person\": true,\n  \"exercising\": false,\n  \"event\": \"turning\"\n}"}
+{"t": 2080.0, "p_yes": 0.171, "fired": true, "src": ["detector"], "called": true, "det": {"patient_state": "off_bed"}, "patient_state": "sitting", "posture": "unknown", "other_person": true, "exercising": false, "event": "getting_out_of_bed", "raw": "{\n  \"patient_state\": \"sitting\",\n  \"posture\": \"unknown\",\n  \"other_person\": true,\n  \"exercising\": false,\n  \"event\": \"getting_out_of_bed\"\n}"}
+{"t": 2082.0, "p_yes": 0.11, "fired": false, "src": [], "called": false}
+{"t": 2084.0, "p_yes": 0.1996, "fired": false, "src": [], "called": false}
+{"t": 2086.0, "p_yes": 0.3594, "fired": false, "src": [], "called": false}
+{"t": 2088.0, "p_yes": 0.4602, "fired": true, "src": ["detector"], "called": true, "det": {"patient_state": "sitting"}, "patient_state": "sitting", "posture": "unknown", "other_person": true, "exercising": false, "event": "turning", "raw": "{\n  \"patient_state\": \"sitting\",\n  \"posture\": \"unknown\",\n  \"other_person\": true,\n  \"exercising\": false,\n  \"event\": \"turning\"\n}"}
+{"t": 2090.0, "p_yes": 0.0993, "fired": false, "src": [], "called": false}
+{"t": 2092.0, "p_yes": 0.1791, "fired": false, "src": [], "called": false}
+{"t": 2094.0, "p_yes": 0.2282, "fired": false, "src": [], "called": false}
+{"t": 2096.0, "p_yes": 0.3045, "fired": false, "src": [], "called": false}
+{"t": 2098.0, "p_yes": 0.3691, "fired": false, "src": [], "called": false}
+{"t": 2100.0, "p_yes": 0.4984, "fired": false, "src": [], "called": false}
+{"t": 2102.0, "p_yes": 0.5614, "fired": false, "src": [], "called": false}
+{"t": 2104.0, "p_yes": 0.5998, "fired": false, "src": [], "called": false}
+{"t": 2106.0, "p_yes": 0.6847, "fired": false, "src": [], "called": false}
+{"t": 2108.0, "p_yes": 0.7703, "fired": true, "src": ["head"], "called": true, "patient_state": "sitting", "posture": "unknown", "other_person": true, "exercising": true, "event": "sitting_up", "raw": "{\n  \"patient_state\": \"sitting\",\n  \"posture\": \"unknown\",\n  \"other_person\": true,\n  \"exercising\": true,\n  \"event\": \"sitting_up\"\n}"}
+{"t": 2110.0, "p_yes": 0.0923, "fired": false, "src": [], "called": false}
+{"t": 2112.0, "p_yes": 0.1268, "fired": false, "src": [], "called": false}
+{"t": 2114.0, "p_yes": 0.1742, "fired": false, "src": [], "called": false}
+{"t": 2116.0, "p_yes": 0.28, "fired": false, "src": [], "called": false}
+{"t": 2118.0, "p_yes": 0.328, "fired": false, "src": [], "called": false}
+{"t": 2120.0, "p_yes": 0.3754, "fired": false, "src": [], "called": false}
+{"t": 2122.0, "p_yes": 0.49, "fired": false, "src": [], "called": false}
+{"t": 2124.0, "p_yes": 0.8064, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": true, "exercising": true, "event": "turning", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": true, \"exercising\": true, \"event\": \"turning\"}"}
+{"t": 2126.0, "p_yes": 0.0648, "fired": false, "src": [], "called": false}
+{"t": 2128.0, "p_yes": 0.1035, "fired": false, "src": [], "called": false}
+{"t": 2130.0, "p_yes": 0.1707, "fired": false, "src": [], "called": false}
+{"t": 2132.0, "p_yes": 0.233, "fired": false, "src": [], "called": false}
+{"t": 2134.0, "p_yes": 0.3141, "fired": false, "src": [], "called": false}
+{"t": 2136.0, "p_yes": 0.3862, "fired": false, "src": [], "called": false}
+{"t": 2138.0, "p_yes": 0.4166, "fired": false, "src": [], "called": false}
+{"t": 2140.0, "p_yes": 0.4931, "fired": false, "src": [], "called": false}
+{"t": 2142.0, "p_yes": 0.6136, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\"patient_state\": \"lying\", \"posture\": \"supine\", \"other_person\": false, \"exercising\": false, \"event\": \"none\"}"}
+{"t": 2144.0, "p_yes": 0.0902, "fired": false, "src": [], "called": false}
+{"t": 2146.0, "p_yes": 0.1816, "fired": false, "src": [], "called": false}
+{"t": 2148.0, "p_yes": 0.2078, "fired": false, "src": [], "called": false}
+{"t": 2150.0, "p_yes": 0.2262, "fired": false, "src": [], "called": false}
+{"t": 2152.0, "p_yes": 0.2488, "fired": false, "src": [], "called": false}
+{"t": 2154.0, "p_yes": 0.2613, "fired": false, "src": [], "called": false}
+{"t": 2156.0, "p_yes": 0.359, "fired": false, "src": [], "called": false}
+{"t": 2158.0, "p_yes": 0.3764, "fired": false, "src": [], "called": false}
+{"t": 2160.0, "p_yes": 0.3893, "fired": false, "src": [], "called": false}
+{"t": 2162.0, "p_yes": 0.4048, "fired": false, "src": [], "called": false}
+{"t": 2164.0, "p_yes": 0.4259, "fired": false, "src": [], "called": false}
+{"t": 2166.0, "p_yes": 0.4666, "fired": false, "src": [], "called": false}
+{"t": 2168.0, "p_yes": 0.5126, "fired": true, "src": ["head"], "called": true, "patient_state": "lying", "posture": "supine", "other_person": false, "exercising": false, "event": "none", "raw": "{\n  \"patient_state\": \"lying\",\n  \"posture\": \"supine\",\n  \"other_person\": false,\n  \"exercising\": false,\n  \"event\": \"none\"\n}"}
+{"t": 2170.0, "p_yes": 0.0396, "fired": false, "src": [], "called": false}
+{"t": 2172.0, "p_yes": 0.0603, "fired": false, "src": [], "called": false}
+{"t": 2174.0, "p_yes": 0.0869, "fired": false, "src": [], "called": false}
+{"t": 2176.0, "p_yes": 0.1023, "fired": false, "src": [], "called": false}

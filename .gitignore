@@ -1,0 +1,13 @@
+# patient footage and per-frame data derived from it: regenerate with make_demo.py, never commit
+demo/frames/
+demo/data_*.js
+# raw clips, model weights, features
+*.mp4
+*.webm
+*.avi
+*.npy
+*.pt
+*.safetensors
+__pycache__/
+*.pyc
+.DS_Store

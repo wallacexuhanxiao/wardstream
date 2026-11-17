@@ -1,0 +1,27 @@
+#!/bin/bash
+#PBS -P CFP04-CF-057
+#PBS -N wskv
+#PBS -j oe
+#PBS -k oed
+#PBS -l select=1:ncpus=12:mem=128gb:ngpus=1
+# Same plan format as job.pbs but runs stream_kv.py:  name | python | model | extra args
+set -uo pipefail
+W=/scratch/e0985859/wardstream
+IMAGE=/app1/common/singularity-img/hopper/pytorch/pytorch_2.7.0_cuda_12.8.sif
+PLAN=${WS_PLAN:?set WS_PLAN}
+module load singularity
+echo "host $(hostname) job ${PBS_JOBID:-?} start $(date -Is)"
+nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
+while IFS='|' read -r name py model extra; do
+  name=$(echo $name); py=$(echo $py); model=$(echo $model)
+  [[ -z "$name" || "$name" == \#* ]] && continue
+  out=$W/runs/$name
+  if [[ -s $out/stats.json ]]; then echo "skip $name (done)"; continue; fi
+  mkdir -p $out; t0=$(date +%s)
+  singularity exec --nv -e --env HF_HUB_OFFLINE=1 --env TRANSFORMERS_OFFLINE=1 --env PYTHONNOUSERSITE=1 \
+    --env XDG_CACHE_HOME=$W/cache --env PYTHONPATH=$W/code \
+    "$IMAGE" $py -u $W/code/stream_kv.py --manifest $W/clips_manifest.json --clips $W/clips \
+    --model $model --out $out $extra > $out/run.log 2>&1 < /dev/null
+  echo "$name rc=$? sec=$(( $(date +%s) - t0 ))"
+done < "$PLAN"
+echo "end $(date -Is)"

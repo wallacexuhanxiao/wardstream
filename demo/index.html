@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WardStream 回放</title>
+<style>
+:root{
+  --bg:#0d1117; --panel:#151a21; --panel2:#1c222b; --line:#29313c; --text:#e6edf3; --muted:#8b949e; --faint:#59626d;
+  --lying:#4c8dff; --sitting:#e3a62b; --off:#f0506e; --nolab:#262d36;
+  --head:#a78bfa; --det:#2dd4bf; --diff:#fb923c;
+  --hit:#3fb950; --late:#8fb8de; --wrong:#f85149; --nolabel:#6e7681;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text)}
+body{font:14px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",sans-serif;padding:20px 24px 40px;max-width:1440px;margin:0 auto}
+code,.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.num{font-variant-numeric:tabular-nums}
+h1{font-size:22px;margin:0;letter-spacing:.01em}
+h3{font-size:13px;margin:0 0 8px;color:var(--muted);font-weight:600;letter-spacing:.02em}
+header{display:flex;gap:16px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap}
+header p{margin:4px 0 0;color:var(--muted);max-width:760px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tabs button,.seg button,.ctl button{font:inherit;color:var(--text);background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer}
+.tabs button[aria-pressed=true],.seg button[aria-pressed=true]{background:#e6edf3;color:#0d1117;border-color:#e6edf3}
+.tabs button small{display:block;font-size:11px;opacity:.7}
+.summary{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.summary div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 12px;min-width:120px}
+.summary b{display:block;font-size:18px;font-variant-numeric:tabular-nums}
+.summary span{color:var(--muted);font-size:12px}
+.grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;align-items:start}
+@media (max-width:860px){.grid{grid-template-columns:1fr}}
+.stage{position:relative;background:#000;border-radius:12px;overflow:hidden;aspect-ratio:4/3;border:1px solid var(--line)}
+.stage img,.stage canvas{position:absolute;inset:0;width:100%;height:100%}
+.stage img{object-fit:contain}
+.badge{position:absolute;background:rgba(13,17,23,.78);backdrop-filter:blur(4px);border-radius:8px;padding:4px 10px;font-size:13px}
+.badge.tl{top:10px;left:10px;display:flex;gap:10px;align-items:baseline}
+.badge.tl #clock{font-size:18px;font-weight:600}
+.badge.tl #clipinfo{color:var(--muted)}
+.badge.tr{top:10px;right:10px;display:flex;align-items:center;gap:6px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--faint);display:inline-block}
+.badge.tr.on .dot{background:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.25)}
+.toast{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(13,17,23,.92);border:1px solid var(--line);border-left:4px solid var(--hit);border-radius:10px;padding:10px 14px;animation:pop .25s ease-out}
+.toast .tt{display:flex;gap:8px;align-items:center;font-size:12px;color:var(--muted)}
+.toast .tt svg{width:16px;height:16px}
+.toast p{margin:4px 0 0;font-size:16px}
+@keyframes pop{from{transform:translateY(8px)}to{transform:none}}
+.detline{margin-top:8px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 12px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.detline .k{color:var(--muted);font-size:12px;white-space:nowrap}
+.detline code{font-size:12.5px;color:#c9d1d9;word-break:break-word}
+.ctl{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.ctl .play{min-width:76px;font-weight:600}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;border-radius:0;padding:6px 10px}
+.ctl label{color:var(--muted);display:flex;gap:6px;align-items:center;cursor:pointer;margin-left:auto}
+.kbd{color:var(--faint);font-size:12px;margin-top:6px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:12px}
+.now{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.now div{background:var(--panel2);border-radius:8px;padding:6px 8px}
+.now span{display:block;font-size:11.5px;color:var(--muted)}
+.now b{font-size:17px}
+.now small{color:var(--muted);font-weight:400;font-size:11px;margin-left:4px}
+.st{display:inline-flex;align-items:center;gap:6px}
+.st::before{content:"";width:9px;height:9px;border-radius:3px;background:var(--c,var(--faint))}
+.s-lying{--c:var(--lying)} .s-sitting{--c:var(--sitting)} .s-off_bed{--c:var(--off)}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+@media (min-width:1280px){.flow{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.node{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:6px 6px;text-align:center;font-size:12px;color:var(--faint);transition:all .15s}
+.node b{display:block;font-size:12.5px;font-weight:600}
+.node.on{color:var(--text);border-color:#8b949e;background:#262e39}
+.node.pass{color:var(--text);border-color:var(--hit);background:rgba(63,185,80,.14)}
+.node.fail{color:var(--text);border-color:var(--wrong);background:rgba(248,81,73,.14)}
+.node.say{color:#0d1117;background:#e6edf3;border-color:#e6edf3}
+.caption{margin:8px 0 0;color:#c9d1d9;font-size:13px;min-height:2.6em}
+.calls{color:var(--muted);font-size:12px;margin-top:4px}
+.chip{display:inline-block;border-radius:6px;padding:0 6px;font-size:11.5px;margin:1px 2px;background:var(--panel)}
+.chip.head{color:var(--head);border:1px solid var(--head)} .chip.detector{color:var(--det);border:1px solid var(--det)} .chip.diff{color:var(--diff);border:1px solid var(--diff)}
+ol{list-style:none;margin:0;padding:0}
+.checks li{border-top:1px solid var(--line);padding:7px 0;font-size:12.5px}
+.checks li:first-child{border-top:0}
+.checks .q{color:var(--muted);font-size:12px;margin:2px 0}
+.bar{height:5px;background:var(--panel2);border-radius:3px;position:relative;margin:4px 0 2px}
+.bar i{position:absolute;left:0;top:0;bottom:0;border-radius:3px;background:var(--muted)}
+.bar::after{content:"";position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:var(--text);opacity:.5}
+.ok b.res{color:var(--hit)} .no b.res{color:var(--wrong)}
+.empty{color:var(--faint);font-size:12.5px}
+.feed{max-height:340px;overflow:auto;margin-right:-6px;padding-right:6px}
+.feed li{border-left:3px solid var(--lc);padding:6px 10px;margin-bottom:8px;background:var(--panel2);border-radius:0 8px 8px 0;cursor:pointer}
+.feed li.fresh{animation:flash 1.2s ease-out}
+@keyframes flash{from{background:#33404f}to{background:var(--panel2)}}
+.feed .r1{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12.5px}
+.feed p{margin:3px 0;font-size:13.5px}
+.feed .meta{color:var(--muted);font-size:11.5px}
+.lab{font-size:11px;border-radius:6px;padding:0 6px;color:#0d1117;background:var(--lc)}
+.l-hit{--lc:var(--hit)} .l-late{--lc:var(--late)} .l-wrong{--lc:var(--wrong)} .l-nolabel,.l-cut{--lc:var(--nolabel)}
+.tlwrap{margin-top:4px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.tlhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;gap:8px;flex-wrap:wrap}
+.tlhead h3{margin:0}
+#tl{width:100%;display:block;cursor:pointer;touch-action:none}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;color:var(--muted);font-size:12px;margin-top:8px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.legend i.d{transform:rotate(45deg) scale(.85);border-radius:1px}
+footer{margin-top:18px;color:var(--muted);font-size:12.5px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+footer div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+footer b{color:var(--text)}
+footer ul{margin:4px 0 0;padding-left:18px}
+@media (max-width:520px){body{padding:16px}.now{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>WardStream 回放</h1>
+    <p>一个 Qwen3-VL-8B 不停地看热成像床位摄像头。平时只把画面编码进缓存；检测器读数变了、画面突变或信息头觉得有事时才唤醒；状态变了先核对，通过了才告诉护士。只推送 <span class="st s-lying">躺</span> / <span class="st s-sitting">坐</span> / <span class="st s-off_bed">离床</span>。</p>
+  </div>
+  <nav class="tabs" id="tabs"></nav>
+</header>
+<section class="summary" id="summary"></section>
+
+<main class="grid">
+  <div>
+    <div class="stage" id="stage">
+      <img id="frame" alt="当前热成像帧">
+      <canvas id="overlay"></canvas>
+      <div class="badge tl"><span id="clock" class="num">00:00</span><span id="clipinfo" class="num"></span></div>
+      <div class="badge tr" id="vlmbadge"><span class="dot"></span><span id="vlmtxt"></span></div>
+      <div class="toast" id="toast" hidden></div>
+    </div>
+    <div class="detline"><span class="k">检测器文字（每帧前都塞给 VLM）</span><code id="dettxt"></code></div>
+    <div class="ctl">
+      <button id="prevA" title="上一条提醒 (P)">⏮ 上一条</button>
+      <button id="play" class="play" title="播放 / 暂停 (空格)">▶ 播放</button>
+      <button id="nextA" title="下一条提醒 (N)">下一条 ⏭</button>
+      <button id="nextX" title="下一次下床（参考答案） (X)">下一次下床</button>
+      <div class="seg" id="speed"></div>
+      <label><input type="checkbox" id="ov" checked> 检测器框</label>
+    </div>
+    <div class="kbd">空格 播放/暂停 · ←/→ 1 秒（加 Shift 10 秒）· N/P 下/上一条提醒 · X 下一次下床 · 1–4 切换速度 · 点时间轴跳转</div>
+  </div>
+
+  <aside>
+    <div class="card"><h3>此刻</h3>
+      <div class="now">
+        <div><span>参考答案</span><b id="nGt"></b></div>
+        <div><span>检测器读数</span><b id="nDet"></b></div>
+        <div><span>VLM 上次回答</span><b id="nVlm"></b></div>
+        <div><span>已告诉护士</span><b id="nAnn"></b></div>
+      </div>
+    </div>
+    <div class="card"><h3>这一步（每 2 秒决定一次）</h3>
+      <div class="flow" id="flow"></div>
+      <p class="caption" id="caption"></p>
+      <div class="calls num" id="calls"></div>
+    </div>
+    <div class="card"><h3>开口前核对（最近 3 次）</h3><ol class="checks" id="checks"></ol></div>
+    <div class="card"><h3>推送给护士 <span id="acount" class="num"></span></h3><ol class="feed" id="feed"></ol></div>
+  </aside>
+</main>
+
+<section class="tlwrap">
+  <div class="tlhead"><h3>时间轴</h3><div class="seg" id="viewseg"></div></div>
+  <canvas id="tl"></canvas>
+  <div class="legend" id="legend"></div>
+</section>
+
+<footer>
+  <div><b>两条流合计（推荐配置 wspf）</b>
+    <ul>
+      <li>约 1 小时，31 段热成像，0.61 条提醒/分钟</li>
+      <li>20 次真实状态变化抓到 13 次（召回 0.65），提醒精确率 0.39</li>
+      <li>参考答案里的 8 次下床全部有提醒</li>
+      <li>VLM 只在 17% 的步被调用，其余只编码画面</li>
+    </ul>
+  </div>
+  <div><b>提醒标签怎么来的</b>
+    <ul>
+      <li><span style="color:var(--hit)">命中</span>：±6 秒内有一次真实的躺/坐/离床变化（和评分脚本同口径）</li>
+      <li><span style="color:var(--late)">状态对</span>：报的状态和参考答案一致，但附近没有变化（报晚了、拼接后补报、纠正前一条）</li>
+      <li><span style="color:var(--wrong)">报错</span>：报的状态和参考答案不一致；<span style="color:var(--nolabel)">无标签</span>：那几秒没有参考答案</li>
+    </ul>
+  </div>
+  <div><b>注意</b>
+    <ul>
+      <li>参考答案是 Claude 看缩略图标的，还没有人工复核</li>
+      <li>S2 是 24 段不同视频首尾相接；拼接后 3 秒不计分</li>
+      <li>实时倍数是两路进程共用一张 H200 时测的</li>
+      <li>画面是病人的热成像，只在本地看，不要上传</li>
+    </ul>
+  </div>
+</footer>
+
+<script src="data_index.js"></script>
+<script src="data_wspf_s1.js"></script>
+<script src="data_wspf_s2.js"></script>
+<script>
+(() => {
+"use strict";
+const $ = id => document.getElementById(id);
+const ST = {lying: "躺", sitting: "坐", off_bed: "离床"};
+const SRC = {head: "信息头", detector: "检测器变化", diff: "画面突变"};
+const ORIG = {vlm: "VLM 提出", detector: "检测器提出"};
+const LAB = {hit: "命中", late: "状态对", wrong: "报错", nolabel: "无标签", cut: "拼接处"};
+const LABLONG = {hit: "±6 s 内有真实变化", late: "状态对，附近没有变化", wrong: "状态报错", nolabel: "此处无标签", cut: "拼接后 3 s，不计分"};
+const STREAMS = {wspf_s1: ["S1 · Bed1 摄像头", "7 段连续录像"], wspf_s2: ["S2 · 其它病床", "24 段首尾相接"]};
+const SPEEDS = [1, 4, 10, 30];
+const SKEL = [[5,6],[5,7],[7,9],[6,8],[8,10],[5,11],[6,12],[11,12],[11,13],[13,15],[12,14],[14,16],[0,5],[0,6]];
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const COL = {lying: css("--lying"), sitting: css("--sitting"), off_bed: css("--off"), nolab: css("--nolab"),
+  head: css("--head"), detector: css("--det"), diff: css("--diff"), hit: css("--hit"), late: css("--late"),
+  wrong: css("--wrong"), nolabel: css("--nolabel"), cut: css("--nolabel"), text: css("--text"), muted: css("--muted"),
+  faint: css("--faint"), line: css("--line")};
+const mmss = t => { t = Math.max(0, Math.floor(t)); const h = Math.floor(t / 3600), m = Math.floor(t / 60) % 60, s = t % 60;
+  return (h ? h + ":" + String(m).padStart(2, "0") : String(m).padStart(2, "0")) + ":" + String(s).padStart(2, "0"); };
+const stTag = v => v ? `<span class="st s-${v}">${ST[v]}</span>` : `<span style="color:var(--faint)">—</span>`;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+
+let D, P, t = 0, playing = false, speed = 4, view = "clip", lastT = -1, toastTimer = 0;
+
+function prepare(d) {
+  const N = d.N, p = {stepAt: new Int32Array(N), callAt: new Int32Array(N), calls: new Int32Array(N),
+    nsteps: new Int32Array(N), ann: new Array(N), verByT: new Map(), alertByT: new Map(), frameT: new Int32Array(N)};
+  let si = -1, ci = -1, nc = 0, ai = 0, cur = d.steps.length ? d.steps[0].patient_state : null, ft = 0;
+  for (let s = 0; s < N; s++) {
+    while (si + 1 < d.steps.length && d.steps[si + 1].t <= s) { si++; if (d.steps[si].called) { ci = si; nc++; } }
+    p.stepAt[s] = si; p.callAt[s] = ci; p.calls[s] = nc; p.nsteps[s] = si + 1;
+    while (ai < d.alerts.length && d.alerts[ai].t <= s) { cur = d.alerts[ai].after.patient_state; ai++; }
+    p.ann[s] = cur;
+    if (d.sec[s]) ft = s;
+    p.frameT[s] = ft;
+  }
+  d.verify.forEach(v => { const k = Math.round(v.t); (p.verByT.get(k) || p.verByT.set(k, []).get(k)).push(v); });
+  d.alerts.forEach((a, i) => { a.i = i; p.alertByT.set(Math.round(a.t), a);
+    const v = (p.verByT.get(Math.round(a.t)) || []).find(x => x.ok); a.py = v ? v.p_yes : null; });
+  const scored = d.alerts.filter(a => a.label !== "cut");
+  p.hits = scored.filter(a => a.label === "hit").length;
+  p.scored = scored.length;
+  p.chHit = d.gt_changes.filter(c => scored.some(a => Math.abs(a.t - c.t) <= 6)).length;
+  p.exHit = d.exits.filter(x => scored.some(a => Math.abs(a.t - x) <= 6)).length;
+  return p;
+}
+
+function clipAt(s) { let c = D.clips[0]; for (const k of D.clips) if (k.offset <= s) c = k; return c; }
+
+// ---------- header, summary, controls
+function buildTabs() {
+  $("tabs").innerHTML = (window.WS_RUNS || []).filter(n => window.WS_DATA[n]).map(n => {
+    const d = window.WS_DATA[n], [a, b] = STREAMS[n] || [n, ""];
+    return `<button data-n="${n}"><b>${a}</b><small>${b} · ${Math.round(d.N / 60)} 分钟</small></button>`; }).join("");
+  $("tabs").onclick = e => { const b = e.target.closest("button"); if (b) load(b.dataset.n); };
+}
+function buildSummary() {
+  const s = D.stats, p = P, mins = D.N / 60;
+  const items = [
+    [`${mmss(D.N)}`, `流长度 · ${D.clips.length} 段`],
+    [`${Math.round(100 * s.called / s.steps)}%`, `VLM 被调用的步（${s.called}/${s.steps}）`],
+    [`${s.alerts} 条`, `提醒（${(s.alerts / mins).toFixed(2)} 条/分钟）`],
+    [`${p.hits}/${p.scored}`, `提醒落在真实变化 ±6 s 内`],
+    [`${p.chHit}/${D.gt_changes.length}`, `真实状态变化有提醒`],
+    [`${p.exHit}/${D.exits.length}`, `下床有提醒`],
+    [`${s.realtime}×`, `实时倍数 · GPU ${s.gpu} GB`],
+  ];
+  $("summary").innerHTML = items.map(([b, l]) => `<div><b>${b}</b><span>${l}</span></div>`).join("");
+}
+function buildControls() {
+  $("speed").innerHTML = SPEEDS.map(v => `<button data-v="${v}">${v}×</button>`).join("");
+  $("speed").onclick = e => { const b = e.target.closest("button"); if (b) setSpeed(+b.dataset.v); };
+  $("viewseg").innerHTML = `<button data-v="clip">当前片段</button><button data-v="all">全程</button>`;
+  $("viewseg").onclick = e => { const b = e.target.closest("button"); if (b) { view = b.dataset.v; marks(); drawTL(); } };
+  $("play").onclick = toggle;
+  $("prevA").onclick = () => jumpAlert(-1);
+  $("nextA").onclick = () => jumpAlert(1);
+  $("nextX").onclick = jumpExit;
+  $("ov").onchange = drawOverlay;
+  $("feed").onclick = e => { const li = e.target.closest("li"); if (li) seek(+li.dataset.t); };
+  document.addEventListener("keydown", e => {
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    const k = e.key;
+    if (k === " ") { e.preventDefault(); toggle(); }
+    else if (k === "ArrowRight") { e.preventDefault(); step(e.shiftKey ? 10 : 1); }
+    else if (k === "ArrowLeft") { e.preventDefault(); seek(t - (e.shiftKey ? 10 : 1)); }
+    else if (k === "n" || k === "N") jumpAlert(1);
+    else if (k === "p" || k === "P") jumpAlert(-1);
+    else if (k === "x" || k === "X") jumpExit();
+    else if ("1234".includes(k)) setSpeed(SPEEDS[+k - 1]);
+  });
+}
+function marks() {
+  [...$("speed").children].forEach(b => b.setAttribute("aria-pressed", +b.dataset.v === speed));
+  [...$("viewseg").children].forEach(b => b.setAttribute("aria-pressed", b.dataset.v === view));
+  [...$("tabs").children].forEach(b => b.setAttribute("aria-pressed", b.dataset.n === D.name));
+  $("play").textContent = playing ? "⏸ 暂停" : "▶ 播放";
+}
+function setSpeed(v) { speed = v; marks(); }
+function toggle() { if (!playing && t >= D.N - 1) seek(0); playing = !playing; marks(); }
+function seek(x) { t = Math.min(D.N - 1, Math.max(0, x)); lastT = -1; hideToast(); render(true); }
+function step(dx) { const a = Math.floor(t); t = Math.min(D.N - 1, a + dx); render(false, a); }
+const LEAD = 8;   // jumps land a few seconds before the moment, so playing shows it happen
+function jumpAlert(dir) {
+  const cur = Math.floor(t), at = a => Math.max(0, a.t - LEAD);
+  const a = dir > 0 ? D.alerts.find(x => at(x) > cur) : [...D.alerts].reverse().find(x => at(x) < cur);
+  if (a) { playing = false; marks(); seek(at(a)); }
+}
+function jumpExit() {
+  const cur = Math.floor(t), x = D.exits.find(v => Math.max(0, v - 2 * LEAD) > cur);
+  if (x !== undefined) { playing = false; marks(); seek(Math.max(0, x - 2 * LEAD)); }
+}
+
+// ---------- frame + overlay
+const img = $("frame"), ov = $("overlay");
+const preload = new Map();
+function frameSrc(s) { return `frames/${D.name}/${String(P.frameT[s]).padStart(5, "0")}.jpg`; }
+function warm(s) {
+  const ahead = Math.max(3, Math.ceil(speed * 1.5));
+  for (let k = 1; k <= ahead; k++) { const u = s + k; if (u >= D.N) break; const src = frameSrc(u);
+    if (!preload.has(src)) { const im = new Image(); im.src = src; preload.set(src, im); } }
+  if (preload.size > 400) { const it = preload.keys(); for (let k = 0; k < 200; k++) preload.delete(it.next().value); }
+}
+function drawOverlay() {
+  const s = Math.floor(t), r = D.sec[P.frameT[s]], w = ov.clientWidth, h = ov.clientHeight, dpr = devicePixelRatio || 1;
+  ov.width = w * dpr; ov.height = h * dpr;
+  const g = ov.getContext("2d"); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, w, h);
+  if (!$("ov").checked || !r) return;
+  const c = D.clips[r.c], sc = Math.min(w / c.w, h / c.h), ox = (w - c.w * sc) / 2, oy = (h - c.h * sc) / 2;
+  const X = x => ox + x * sc, Y = y => oy + y * sc;
+  if (c.bed && c.bed.length) {
+    g.setLineDash([5, 4]); g.strokeStyle = "rgba(230,237,243,.35)"; g.lineWidth = 1; g.beginPath();
+    c.bed.forEach(([x, y], i) => i ? g.lineTo(X(x), Y(y)) : g.moveTo(X(x), Y(y))); g.closePath(); g.stroke(); g.setLineDash([]);
+  }
+  g.font = "600 12px -apple-system,PingFang SC,sans-serif";
+  const tag = (x, y, txt, col) => { const tw = g.measureText(txt).width + 10; g.fillStyle = col; g.fillRect(x, y - 18, tw, 17);
+    g.fillStyle = "#0d1117"; g.fillText(txt, x + 5, y - 5); };
+  (r.ob || []).forEach(b => { g.strokeStyle = "#e6edf3"; g.lineWidth = 1.5; g.setLineDash([4, 3]);
+    g.strokeRect(X(b[0]), Y(b[1]), (b[2] - b[0]) * sc, (b[3] - b[1]) * sc); g.setLineDash([]); tag(X(b[0]), Y(b[1]), "他人", "#e6edf3"); });
+  if (r.pb) {
+    const col = COL[r.ds] || "#c9d1d9";
+    if (r.kp) { g.strokeStyle = col; g.lineWidth = 2; g.globalAlpha = .85;
+      SKEL.forEach(([a, b]) => { const p = r.kp[a], q = r.kp[b]; if (p && q) { g.beginPath(); g.moveTo(X(p[0]), Y(p[1])); g.lineTo(X(q[0]), Y(q[1])); g.stroke(); } });
+      g.fillStyle = col; r.kp.forEach(p => { if (p) { g.beginPath(); g.arc(X(p[0]), Y(p[1]), 2.2, 0, 7); g.fill(); } }); g.globalAlpha = 1; }
+    g.strokeStyle = col; g.lineWidth = 1.5; g.strokeRect(X(r.pb[0]), Y(r.pb[1]), (r.pb[2] - r.pb[0]) * sc, (r.pb[3] - r.pb[1]) * sc);
+    tag(X(r.pb[0]), Y(r.pb[1]), "病人 · " + (ST[r.ds] || "未定"), col);
+  }
+}
+
+// ---------- side panel
+function renderPanel(s) {
+  const r = D.sec[P.frameT[s]] || {}, c = clipAt(s);
+  $("clock").textContent = mmss(s);
+  $("clipinfo").textContent = `${c.id} · ${mmss(s - c.offset)}`;
+  $("dettxt").textContent = r.txt || "（这一段没有检测器读数）";
+  const g = D.gt.state[s];
+  $("nGt").innerHTML = g ? stTag(g) : `<span style="color:var(--faint)">无标签</span>`;
+  $("nDet").innerHTML = stTag(r.ds);
+  const ci = P.callAt[s];
+  $("nVlm").innerHTML = ci >= 0 ? stTag(D.steps[ci].patient_state) + `<small>${Math.round(s - D.steps[ci].t)} s 前</small>` : stTag(null);
+  $("nAnn").innerHTML = stTag(P.ann[s]);
+  // this step
+  const si = P.stepAt[s], st = si >= 0 ? D.steps[si] : null, live = st && s - st.t < (D.config.step || 2);
+  const vs = live ? P.verByT.get(Math.round(st.t)) || [] : [], al = live ? P.alertByT.get(Math.round(st.t)) : null;
+  const src = live ? st.src : [], called = live && st.called;
+  const okv = vs.find(v => v.ok);
+  // the VLM named a different state but nothing was checked: the 10 s flip-back guard dropped it
+  const flip = called && !vs.length && st.patient_state && st.patient_state !== P.ann[s];
+  const nodes = [
+    ["编码这一帧", "进缓存", "on"],
+    ["唤醒", src.length ? src.map(x => SRC[x]).join(" + ") : "没有", src.length ? "on" : ""],
+    ["VLM 回答", called ? (st.patient_state ? ST[st.patient_state] : "已回答") : "休眠", called ? "on" : ""],
+    ["状态变了？", vs.length ? "→ " + vs.map(v => ST[v.value]).join(" / ") : flip ? "防抖压下" : called ? "没变" : "—", vs.length ? "on" : ""],
+    ["核对", vs.length ? (okv ? `通过 ${okv.p_yes.toFixed(2)}` : "拦下") : "—", vs.length ? (okv ? "pass" : "fail") : ""],
+    ["告诉护士", al ? "已播报" : "—", al ? "say" : ""],
+  ];
+  $("flow").innerHTML = nodes.map(([a, b, k], i) => `<div class="node ${k}"><b>${i + 1} ${a}</b>${esc(b)}</div>`).join("");
+  let cap;
+  if (!live) cap = "";
+  else if (al) cap = `${src.length ? src.map(x => SRC[x]).join("、") + "唤醒了 VLM" : "定时心跳让 VLM 看了一眼"}；${ORIG[al.origin.patient_state]}“${ST[al.after.patient_state]}”，核对通过，于是告诉护士。`;
+  else if (vs.length) cap = `${ORIG[vs[0].origin]}“${ST[vs[0].value]}”，但核对没通过：${vs.map(why).join("；")}，所以不开口。`;
+  else if (flip) cap = `VLM 说“${ST[st.patient_state]}”，但 10 秒内刚从“${ST[st.patient_state]}”变过来，按防抖规则不报这种来回跳。`;
+  else if (called) cap = src.length ? `${src.map(x => SRC[x]).join("、")}唤醒了 VLM；它的回答和已告诉护士的状态一样，不用说话。` : `30 秒没看了，心跳让 VLM 回答一次；状态没变。`;
+  else cap = "没有唤醒信号：只把这一帧编码进缓存，VLM 不生成任何字。";
+  $("caption").textContent = cap;
+  $("calls").textContent = `到此为止 VLM 被调用 ${P.calls[s]} / ${P.nsteps[s]} 步（${P.nsteps[s] ? Math.round(100 * P.calls[s] / P.nsteps[s]) : 0}%）`;
+  const vb = $("vlmbadge"); vb.classList.toggle("on", !!called); $("vlmtxt").textContent = called ? "VLM 在回答" : "VLM 休眠，只编码画面";
+  // recent checks
+  const past = D.verify.filter(v => v.t <= s).slice(-3).reverse();
+  const key = past.map(v => v.t + v.value).join();
+  if (key !== renderPanel.ck) { renderPanel.ck = key;
+    $("checks").innerHTML = past.length ? past.map(v => `<li class="${v.ok ? "ok" : "no"}">
+      <span class="num">${mmss(v.t)}</span> 候选 ${stTag(v.value)} <span style="color:var(--muted)">（${ORIG[v.origin]}）</span>
+      <div class="q mono">${esc(v.p_yes !== undefined ? "Q: " + VQ[v.value] : "")}</div>
+      <div class="bar"><i style="width:${Math.round(100 * v.p_yes)}%;background:${v.p_yes >= .5 ? COL.hit : COL.wrong}"></i></div>
+      P(Yes) ${v.p_yes.toFixed(2)} · 检测器：${v.detector ? ST[v.detector] : "没把握"}${v.detector && v.detector !== v.value ? " ✗" : " ✓"}
+      → <b class="res">${v.ok ? "通过" : "拦下"}</b></li>`).join("") : `<li class="empty">还没有候选变化。</li>`; }
+  // alert feed
+  let n = 0; while (n < D.alerts.length && D.alerts[n].t <= s) n++;
+  $("acount").textContent = `${n} / ${D.alerts.length}`;
+  if (n !== renderPanel.an) { const grew = n === renderPanel.an + 1; renderPanel.an = n;
+    $("feed").innerHTML = n ? D.alerts.slice(0, n).reverse().map((a, i) => `<li class="l-${a.label}${grew && !i ? " fresh" : ""}" data-t="${Math.max(0, a.t - LEAD)}">
+      <div class="r1"><span class="num">${mmss(a.t)}</span> ${stTag(a.before.patient_state)} → ${stTag(a.after.patient_state)}
+      <span class="lab" title="${LABLONG[a.label]}">${LAB[a.label]}</span></div>
+      <p>“${esc(a.message)}”</p>
+      <div class="meta">唤醒：${a.src.map(x => SRC[x]).join(" + ") || "心跳"} · ${ORIG[a.origin.patient_state]}${a.py !== null ? " · 核对 P(Yes) " + a.py.toFixed(2) : ""}</div></li>`).join("")
+      : `<li class="empty" style="border:0;background:none;cursor:default">还没有提醒。</li>`; }
+}
+const NOW = " at the current moment (the last frame)";   // the exact questions wardstream.py asks (VERIFY_Q)
+const VQ = {lying: "Is the patient lying down on the bed" + NOW + "?",
+  sitting: "Is the patient sitting up on the bed or sitting on the bed edge" + NOW + "?",
+  off_bed: "Is the patient out of the bed" + NOW + " (standing, walking, in a chair, or the bed is empty)? Residual heat left on the mattress is not a person."};
+function why(v) {
+  const a = [];
+  if (v.p_yes < .5) a.push(`单独再问一遍，VLM 答 No（P(Yes) ${v.p_yes.toFixed(2)}）`);
+  if (v.detector && v.detector !== v.value) a.push(`检测器读数是“${ST[v.detector]}”`);
+  return a.join("，") || "原因未记录";
+}
+
+// ---------- toast when an alert is reached during playback
+function showToast(a) {
+  const el = $("toast"); el.hidden = false; el.style.borderLeftColor = COL[a.label];
+  el.innerHTML = `<div class="tt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+    告诉护士 · <span class="num">${mmss(a.t)}</span> · ${stTag(a.before.patient_state)} → ${stTag(a.after.patient_state)}
+    <span class="lab l-${a.label}" style="margin-left:auto">${LAB[a.label]}</span></div><p>“${esc(a.message)}”</p>`;
+  el.style.animation = "none"; void el.offsetWidth; el.style.animation = "";
+  clearTimeout(toastTimer); toastTimer = setTimeout(hideToast, 3800);
+}
+function hideToast() { $("toast").hidden = true; }
+
+// ---------- timeline
+const tl = $("tl");
+const ROWS = [["gt", "参考答案", 14], ["ann", "已告诉护士", 14], ["det", "检测器读数", 8], ["wake", "唤醒", 15],
+  ["call", "VLM 调用", 10], ["ver", "核对", 12], ["alert", "提醒", 16]];
+const LW = 78, TOP = 18, GAP = 6;
+let rowY = {}, TLH = 0;
+{ let y = TOP; ROWS.forEach(([k, , h]) => { rowY[k] = [y, h]; y += h + GAP; }); TLH = y + 14; }
+function range() {
+  if (view === "all") return [0, D.N];
+  const c = clipAt(Math.floor(t)); return [c.offset, Math.min(D.N, c.offset + c.n)];
+}
+function drawTL() {
+  const w = tl.clientWidth, dpr = devicePixelRatio || 1;
+  if (tl.width !== Math.round(w * dpr) || tl.height !== Math.round(TLH * dpr)) {
+    tl.style.height = TLH + "px"; tl.width = Math.round(w * dpr); tl.height = Math.round(TLH * dpr); }
+  const g = tl.getContext("2d"); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, w, TLH);
+  const [t0, t1] = range(), W = w - LW - 8, X = s => LW + (s - t0) / (t1 - t0) * W, px = W / (t1 - t0);
+  g.font = "12px -apple-system,PingFang SC,sans-serif"; g.textBaseline = "middle";
+  ROWS.forEach(([k, l, h]) => { g.fillStyle = COL.muted; g.fillText(l, 0, rowY[k][0] + h / 2); });
+  const band = (k, val) => { const [y, h] = rowY[k]; let a = t0, v = val(t0);
+    for (let s = t0 + 1; s <= t1; s++) { const u = s < t1 ? val(s) : Symbol();
+      if (u !== v) { g.fillStyle = v ? COL[v] : COL.nolab; g.fillRect(X(a), y, Math.max(1, X(s) - X(a)), h); a = s; v = u; } } };
+  band("gt", s => D.gt.state[s]);
+  band("ann", s => P.ann[s]);
+  band("det", s => { const r = D.sec[P.frameT[s]]; return r ? r.ds : null; });
+  // clip cuts
+  g.textBaseline = "alphabetic";
+  D.clips.forEach((c, i) => { if (c.offset + c.n < t0 || c.offset > t1) return;
+    const x = X(Math.max(t0, c.offset));
+    if (c.offset >= t0 && c.offset > 0) { g.fillStyle = COL.line; g.fillRect(x, TOP - 4, 1, TLH - TOP - 10); }
+    const wd = X(Math.min(t1, c.offset + c.n)) - x;
+    if (wd > 26) { g.fillStyle = COL.faint; g.fillText(c.id, x + 3, 12); } });
+  // ground-truth state changes and bed exits
+  const yb = rowY.alert[0] + rowY.alert[1];
+  D.gt_changes.forEach(c => { if (c.t < t0 || c.t > t1) return; g.fillStyle = "rgba(230,237,243,.22)"; g.fillRect(X(c.t), TOP, 1, yb - TOP);
+    g.fillStyle = COL.text; g.beginPath(); const x = X(c.t), y = rowY.gt[0]; g.moveTo(x - 4, y - 5); g.lineTo(x + 4, y - 5); g.lineTo(x, y); g.fill(); });
+  D.exits.forEach(e => { if (e < t0 || e > t1) return; const x = X(e), y = rowY.gt[0];
+    g.fillStyle = COL.off; g.beginPath(); g.moveTo(x - 5, y - 6); g.lineTo(x + 5, y - 6); g.lineTo(x, y); g.fill(); });
+  // wake-ups (three lanes) and VLM calls
+  const bw = Math.max(1.5, px * (D.config.step || 2) * .8);
+  D.steps.forEach(st => { if (st.t < t0 || st.t > t1) return; const x = X(st.t);
+    ["head", "detector", "diff"].forEach((k, j) => { if (st.src.includes(k)) { const [y, h] = rowY.wake;
+      g.fillStyle = COL[k]; g.fillRect(x, y + j * h / 3, bw, h / 3 - 1); } });
+    if (st.called) { const [y, h] = rowY.call; g.fillStyle = "rgba(230,237,243,.75)"; g.fillRect(x, y, Math.max(1, bw * .6), h); } });
+  // checks
+  D.verify.forEach(v => { if (v.t < t0 || v.t > t1) return; const [y, h] = rowY.ver, x = X(v.t) + bw / 2;
+    g.strokeStyle = v.ok ? COL.hit : COL.wrong; g.lineWidth = 1.6; g.beginPath();
+    if (v.ok) { g.moveTo(x - 4, y + h / 2); g.lineTo(x - 1, y + h - 2); g.lineTo(x + 4, y + 2); }
+    else { g.moveTo(x - 3, y + 2); g.lineTo(x + 3, y + h - 2); g.moveTo(x + 3, y + 2); g.lineTo(x - 3, y + h - 2); }
+    g.stroke(); });
+  // alerts
+  D.alerts.forEach(a => { if (a.t < t0 || a.t > t1) return; const [y, h] = rowY.alert, x = X(a.t) + bw / 2, r = 6;
+    g.fillStyle = COL[a.label]; g.beginPath(); g.moveTo(x, y + h / 2 - r); g.lineTo(x + r, y + h / 2); g.lineTo(x, y + h / 2 + r); g.lineTo(x - r, y + h / 2); g.fill(); });
+  // playhead
+  const x = X(t);
+  g.fillStyle = "#fff"; g.fillRect(x - 1, TOP - 6, 2, TLH - TOP);
+  g.font = "600 11px -apple-system,sans-serif"; const lbl = mmss(t), tw = g.measureText(lbl).width;
+  const lx = Math.min(Math.max(LW, x - tw / 2 - 4), w - tw - 8);
+  g.fillStyle = "#fff"; g.fillRect(lx, TLH - 14, tw + 8, 14); g.fillStyle = "#0d1117"; g.fillText(lbl, lx + 4, TLH - 3);
+  // remember mapping for clicks
+  drawTL.inv = cx => t0 + (cx - LW) / W * (t1 - t0);
+}
+let dragging = false;
+const tlSeek = e => { const r = tl.getBoundingClientRect(), cx = e.clientX - r.left; if (cx < LW - 4) return; seek(drawTL.inv(cx)); };
+tl.addEventListener("pointerdown", e => { dragging = true; tl.setPointerCapture(e.pointerId); tlSeek(e); });
+tl.addEventListener("pointermove", e => { if (dragging) tlSeek(e); });
+tl.addEventListener("pointerup", () => { dragging = false; });
+
+function buildLegend() {
+  const sw = (c, l, d) => `<span><i class="${d ? "d" : ""}" style="background:${c}"></i>${l}</span>`;
+  $("legend").innerHTML = [sw(COL.lying, "躺"), sw(COL.sitting, "坐"), sw(COL.off_bed, "离床"), sw(COL.nolab, "无标签/未定"),
+    `<span>▾ 真实状态变化</span>`, `<span style="color:${COL.off_bed}">▾ 参考答案里的下床</span>`,
+    sw(COL.head, "唤醒：信息头"), sw(COL.detector, "唤醒：检测器变化"), sw(COL.diff, "唤醒：画面突变"),
+    `<span><b style="color:${COL.hit}">✓</b> 核对通过</span>`, `<span><b style="color:${COL.wrong}">✕</b> 核对拦下</span>`,
+    sw(COL.hit, "提醒·命中", 1), sw(COL.late, "提醒·状态对", 1), sw(COL.wrong, "提醒·报错", 1), sw(COL.nolabel, "提醒·无标签", 1)].join("");
+}
+
+// ---------- main loop
+function render(jump, from) {
+  const s = Math.floor(t);
+  if (s !== lastT) {
+    if (!jump) { const a0 = from !== undefined ? from : lastT;
+      const crossed = D.alerts.filter(a => a.t > a0 && a.t <= s); if (crossed.length) showToast(crossed[crossed.length - 1]); }
+    img.src = frameSrc(s); warm(s); renderPanel(s); drawOverlay(); lastT = s;
+  }
+  drawTL();
+}
+let prevTs = 0;
+function loop(ts) {
+  const dt = prevTs ? Math.min(1, (ts - prevTs) / 1000) : 0; prevTs = ts;
+  if (playing) { const before = Math.floor(t); t += dt * speed;
+    if (t >= D.N - 1) { t = D.N - 1; playing = false; marks(); }
+    if (Math.floor(t) !== before) render(false, before); else drawTL(); }
+  requestAnimationFrame(loop);
+}
+function load(name) {
+  D = window.WS_DATA[name]; P = prepare(D); playing = false; renderPanel.ck = renderPanel.an = undefined;
+  preload.clear(); buildSummary(); marks();
+  const first = D.alerts.find(a => a.label === "hit") || D.alerts[0];
+  seek(first ? Math.max(0, first.t - 12) : 0);
+}
+window.addEventListener("resize", () => { drawOverlay(); drawTL(); });
+img.addEventListener("load", drawOverlay);
+buildTabs(); buildControls(); buildLegend();
+load((window.WS_RUNS || [])[0]);
+requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>

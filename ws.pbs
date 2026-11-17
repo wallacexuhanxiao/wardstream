@@ -1,0 +1,158 @@
+#!/bin/bash
+#PBS -P CFP04-CF-057
+#PBS -N wardstream
+#PBS -j oe
+#PBS -k oed
+#PBS -l select=1:ncpus=12:mem=200gb:ngpus=1
+# wardstream.py runs. Env:
+#   WS_TAG     prefix of the run names (default ws)
+#   WS_PHASES  "streams serve" (default both)
+#   WS_MAXSEC  stream seconds per long stream (0 = whole stream)      [streams phase]
+#   WS_QAEVERY seconds between past-event questions                    [streams phase]
+#   WS_SERVE_N concurrent beds to test, e.g. "1 2 4"                    [serve phase]
+#   WS_SERVE_SEC stream seconds per bed in the serve phase
+#   phase "percep": runs with --perception text / marks / both (needs signals/ from pipeline_signals.py)
+#   phases "features train head": informative-head features, training (train_head.py), live runs
+set -uo pipefail
+W=/scratch/e0985859/wardstream
+IMAGE=/app1/common/singularity-img/hopper/pytorch/pytorch_2.7.0_cuda_12.8.sif
+COMPAT=/scratch/e0985859/semantic_verifier/compat_libs/x11-ubuntu22
+PY=/scratch/e0985859/semantic_verifier/venvs/pt27cu128/bin/python
+MODEL=/scratch/e0985859/wardstream/hf_home/hub/models--Qwen--Qwen3-VL-8B-Instruct/snapshots/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b
+TAG=${WS_TAG:-ws}; PHASES=${WS_PHASES:-streams serve}; PHASES=${PHASES//+/ }   # qsub -v splits on commas: use "a+b"
+MAXSEC=${WS_MAXSEC:-0}; QAEVERY=${WS_QAEVERY:-240}
+SERVE_N=${WS_SERVE_N:-1 2 4 6}; SERVE_SEC=${WS_SERVE_SEC:-600}
+# S1: the Bed1 camera, clips in recording order (one real bed). S2: all other clips back to back.
+S1=c19,c10,c27,c09,c03,c29,c31
+S2=c01,c02,c04,c05,c06,c07,c08,c11,c12,c13,c14,c15,c16,c17,c18,c20,c21,c22,c23,c24,c25,c26,c28,c30
+module load singularity
+mkdir -p $W/runs $W/logs
+echo "host $(hostname) job ${PBS_JOBID:-?} start $(date -Is)"
+nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
+
+ws() {  # name stream extra...
+  local name=$1 stream=$2; shift 2
+  mkdir -p $W/runs/$name
+  singularity exec --nv -e --env LD_LIBRARY_PATH=$COMPAT:/usr/local/cuda/compat/lib:/.singularity.d/libs \
+    --env HF_HUB_OFFLINE=1 --env TRANSFORMERS_OFFLINE=1 --env PYTHONNOUSERSITE=1 --env OMP_NUM_THREADS=2 \
+    --env XDG_CACHE_HOME=$W/cache --env PYTHONPATH=$W/code --env PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True \
+    "$IMAGE" $PY -u $W/code/wardstream.py --manifest $W/clips_manifest.json --clips $W/clips --model $MODEL \
+    --out $W/runs/$name --stream $stream "$@" > $W/runs/$name/run.log 2>&1 < /dev/null
+  echo "$name rc=$? $(date +%T)"
+}
+
+if [[ " $PHASES " == *" streams "* ]]; then
+  for s in 1 2; do
+    name=${TAG}_s$s
+    [[ -s $W/runs/$name/stats.json ]] && { echo "skip $name"; continue; }
+    st=S$s
+    ws $name ${!st} --max-seconds $MAXSEC --qa-every $QAEVERY
+  done
+fi
+
+if [[ " $PHASES " == *" serve "* ]]; then
+  for n in $SERVE_N; do
+    bar=$W/cache/barrier_${TAG}_${n}_$$; rm -rf $bar
+    for i in $(seq 1 $n); do
+      # each bed gets a different starting clip of S2
+      rot=$(echo $S2 | tr , '\n' | awk -v k=$(( (i - 1) * 5 )) '{a[NR]=$0} END{for(j=0;j<NR;j++) printf "%s%s", a[(j+k)%NR+1], (j<NR-1?",":"")}')
+      name=${TAG}_serve_n${n}_b$i
+      ws $name $rot --max-seconds $SERVE_SEC --qa-every 0 --barrier-dir $bar --barrier-n $n &
+      sleep 20
+    done
+    wait
+  done
+fi
+if [[ " $PHASES " == *" features "* ]]; then   # frozen hidden states for the informative head
+  for s in 1 2; do
+    name=${TAG}f_s$s
+    [[ -s $W/runs/$name/features.npy ]] && { echo "skip $name"; continue; }
+    st=S$s
+    ws $name ${!st} --features-only --dump-features --qa-every 0
+  done
+fi
+
+if [[ " $PHASES " == *" train "* ]]; then      # MMDuet-style linear head, clip-fold cross-fitted
+  cd $W && $W/venv_baseline/bin/python -u code/train_head.py --runs runs --names ${TAG}f_s1,${TAG}f_s2 --gt gt \
+    --yesno ${TAG}_s1,${TAG}_s2 --out heads/info_head.npz --report logs/head_report > logs/train_head.log 2>&1
+  echo "train rc=$? $(date +%T)"
+fi
+
+if [[ " $PHASES " == *" head "* ]]; then       # live long streams with the trained trigger
+  for s in 1 2; do
+    name=${TAG}h_s$s
+    [[ -s $W/runs/$name/stats.json ]] && { echo "skip $name"; continue; }
+    st=S$s
+    ws $name ${!st} --trigger-head $W/heads/info_head.npz --qa-every 0 --no-archive
+  done
+fi
+
+if [[ " $PHASES " == *" headspeak "* ]]; then  # same, but alert whenever the head fires (MMDuet rule)
+  for s in 1 2; do
+    name=${TAG}hs_s$s
+    [[ -s $W/runs/$name/stats.json ]] && { echo "skip $name"; continue; }
+    st=S$s
+    ws $name ${!st} --trigger-head $W/heads/info_head.npz --speak-on-fire --qa-every 0 --no-archive
+  done
+fi
+if [[ " $PHASES " == *" percep "* ]]; then     # the existing pipeline's readings as text / marks / both
+  for s in 2 1; do
+    st=S$s
+    for v in text:p marks:m both:pm; do
+      mode=${v%%:*}; name=${TAG}${v##*:}_s$s
+      [[ -s $W/runs/$name/stats.json ]] && { echo "skip $name"; continue; }
+      ws $name ${!st} --perception $mode --signals $W/signals --max-seconds $MAXSEC --qa-every $QAEVERY &
+      sleep 20
+    done
+    wait
+  done
+fi
+PRO="--perception text --signals $W/signals --trigger-detector --trigger-diff 16 --alert-rule change --qa-every 0 --no-archive"
+if [[ " $PHASES " == *" prosmoke "* ]]; then    # 2 min of S1 through the new alert path (old head), to catch bugs early
+  ws ${TAG}_prosmoke $S1 $PRO --trigger-head $W/heads/info_head.npz --verify --max-seconds 120
+  tail -5 $W/runs/${TAG}_prosmoke/run.log; wc -l $W/runs/${TAG}_prosmoke/{alerts,verify,steps}.jsonl
+fi
+if [[ " $PHASES " == *" featp "* ]]; then      # informative-head features with the detector text in front of every frame
+  for s in 1 2; do
+    name=${TAG}fp_s$s
+    [[ -s $W/runs/$name/features.npy ]] && { echo "skip $name"; continue; }
+    st=S$s
+    ws $name ${!st} --perception text --signals $W/signals --features-only --dump-features --qa-every 0
+  done
+fi
+if [[ " $PHASES " == *" trainp "* ]]; then
+  cd $W && $W/venv_baseline/bin/python -u code/train_head.py --runs runs --names ${TAG}fp_s1,${TAG}fp_s2 --gt gt \
+    --yesno ${TAG}p_s1,${TAG}p_s2 --out heads/info_head_text.npz --report logs/head_report_text > logs/train_head_text.log 2>&1
+  echo "trainp rc=$? $(date +%T)"; tail -8 logs/head_report_text.md
+fi
+if [[ " $PHASES " == *" proactive "* ]]; then  # three wake-up sources; with (pa) and without (pn) the check before speaking
+  for s in 1 2; do
+    st=S$s
+    for v in pa:--verify pn:; do
+      name=${TAG}${v%%:*}_s$s; flag=${v#*:}
+      [[ -s $W/runs/$name/stats.json ]] && { echo "skip $name"; continue; }
+      ws $name ${!st} $PRO --trigger-head $W/heads/info_head_text.npz $flag &
+      sleep 20
+    done
+    wait
+  done
+fi
+if [[ " $PHASES " == *" statealerts "* ]]; then  # same as pa, but only lying / sitting / off-bed changes are announced
+  for s in 1 2; do
+    st=S$s; name=${TAG}ps_s$s
+    [[ -s $W/runs/$name/stats.json ]] && { echo "skip $name"; continue; }
+    ws $name ${!st} $PRO --trigger-head $W/heads/info_head_text.npz --verify --alert-fields patient_state &
+    sleep 20
+  done
+  wait
+fi
+if [[ " $PHASES " == *" stateflip "* ]]; then   # state-only alerts plus: no A->B->A flicker alert within 10 s
+  for s in 1 2; do
+    st=S$s; name=${TAG}pf_s$s
+    [[ -s $W/runs/$name/stats.json ]] && { echo "skip $name"; continue; }
+    ws $name ${!st} $PRO --trigger-head $W/heads/info_head_text.npz --verify --alert-fields patient_state --flipback 10 &
+    sleep 20
+  done
+  wait
+fi
+echo "end $(date -Is)"

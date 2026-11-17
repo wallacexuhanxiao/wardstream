@@ -1,0 +1,78 @@
+{
+ "stream": "c19,c10,c27,c09,c03,c29,c31",
+ "segments": [
+  {
+   "clip": "c19",
+   "offset": 0,
+   "dur": 198.0,
+   "frames": 199
+  },
+  {
+   "clip": "c10",
+   "offset": 199,
+   "dur": 199.66666666666666,
+   "frames": 200
+  },
+  {
+   "clip": "c27",
+   "offset": 399,
+   "dur": 196.33333333333334,
+   "frames": 197
+  },
+  {
+   "clip": "c09",
+   "offset": 596,
+   "dur": 199.66666666666666,
+   "frames": 200
+  },
+  {
+   "clip": "c03",
+   "offset": 796,
+   "dur": 199.66666666666666,
+   "frames": 200
+  },
+  {
+   "clip": "c29",
+   "offset": 996,
+   "dur": 196.33333333333334,
+   "frames": 197
+  },
+  {
+   "clip": "c31",
+   "offset": 1193,
+   "dur": 198.0,
+   "frames": 199
+  }
+ ],
+ "stream_seconds": 1392.0,
+ "run_seconds": 289.6786003112793,
+ "realtime_factor": 4.805325621237474,
+ "frames": 1392,
+ "steps": 696,
+ "full_answers": 191,
+ "alerts": 22,
+ "mean_s": {
+  "encode": 0.0694314774082995,
+  "head": 0.00047398949491566625,
+  "trigger": null,
+  "state": 0.9145439395105651,
+  "verify": 0.032992741157268655,
+  "alert": 0.35807632316242566,
+  "qa_window": null,
+  "qa_rekv": null,
+  "qa_uniform": null
+ },
+ "gpu_peak_gb": 17.835811328,
+ "gpu_cache_tokens": 739,
+ "cpu_archive_gb": 0.0,
+ "concurrent": 1,
+ "perception": "text",
+ "trigger": "head+detector+diff",
+ "alert_rule": "change+verify",
+ "verify_calls": 58,
+ "alert_fields": [
+  "patient_state"
+ ],
+ "flipback": 10.0,
+ "flipback_skipped": 12
+}
