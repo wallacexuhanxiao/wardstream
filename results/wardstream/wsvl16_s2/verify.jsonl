@@ -1,0 +1,29 @@
+{"t": 578.0, "field": "patient_state", "value": "off_bed", "origin": "vlm", "src": ["head"], "p_yes": 0.977, "detector": "lying", "ok": false}
+{"t": 716.0, "field": "patient_state", "value": "sitting", "origin": "vlm", "src": ["head", "detector"], "p_yes": 0.0601, "detector": null, "ok": false}
+{"t": 718.0, "field": "patient_state", "value": "sitting", "origin": "vlm", "src": ["detector"], "p_yes": 0.0474, "detector": null, "ok": false}
+{"t": 734.0, "field": "patient_state", "value": "sitting", "origin": "vlm", "src": ["head"], "p_yes": 0.9399, "detector": "sitting", "ok": true}
+{"t": 746.0, "field": "patient_state", "value": "off_bed", "origin": "detector", "src": ["detector"], "p_yes": 0.9968, "detector": "off_bed", "ok": true}
+{"t": 770.0, "field": "patient_state", "value": "lying", "origin": "vlm", "src": ["head"], "p_yes": 0.9993, "detector": "lying", "ok": true}
+{"t": 920.0, "field": "patient_state", "value": "off_bed", "origin": "vlm", "src": ["detector"], "p_yes": 0.0293, "detector": "off_bed", "ok": false}
+{"t": 926.0, "field": "patient_state", "value": "off_bed", "origin": "vlm", "src": ["detector"], "p_yes": 0.982, "detector": "off_bed", "ok": true}
+{"t": 938.0, "field": "patient_state", "value": "lying", "origin": "detector", "src": ["head", "detector"], "p_yes": 0.0474, "detector": "lying", "ok": false}
+{"t": 966.0, "field": "patient_state", "value": "lying", "origin": "vlm", "src": ["head"], "p_yes": 0.0025, "detector": "lying", "ok": false}
+{"t": 978.0, "field": "patient_state", "value": "lying", "origin": "vlm", "src": ["head"], "p_yes": 0.0012, "detector": "lying", "ok": false}
+{"t": 1008.0, "field": "patient_state", "value": "lying", "origin": "vlm", "src": [], "p_yes": 0.0759, "detector": "lying", "ok": false}
+{"t": 1038.0, "field": "patient_state", "value": "lying", "origin": "vlm", "src": [], "p_yes": 0.0002, "detector": "lying", "ok": false}
+{"t": 1068.0, "field": "patient_state", "value": "lying", "origin": "vlm", "src": [], "p_yes": 0.023, "detector": "lying", "ok": false}
+{"t": 1094.0, "field": "patient_state", "value": "lying", "origin": "vlm", "src": ["head"], "p_yes": 0.0003, "detector": null, "ok": false}
+{"t": 1110.0, "field": "patient_state", "value": "lying", "origin": "vlm", "src": ["head"], "p_yes": 0.5622, "detector": "lying", "ok": true}
+{"t": 1298.0, "field": "patient_state", "value": "off_bed", "origin": "detector", "src": ["head", "detector"], "p_yes": 0.9948, "detector": "off_bed", "ok": true}
+{"t": 1316.0, "field": "patient_state", "value": "lying", "origin": "vlm", "src": ["head"], "p_yes": 0.9914, "detector": "lying", "ok": true}
+{"t": 1714.0, "field": "patient_state", "value": "sitting", "origin": "detector", "src": ["detector"], "p_yes": 0.3208, "detector": "sitting", "ok": false}
+{"t": 1966.0, "field": "patient_state", "value": "off_bed", "origin": "detector", "src": ["detector"], "p_yes": 0.9933, "detector": "off_bed", "ok": true}
+{"t": 1972.0, "field": "patient_state", "value": "sitting", "origin": "detector", "src": ["detector"], "p_yes": 0.9914, "detector": "sitting", "ok": true}
+{"t": 1988.0, "field": "patient_state", "value": "off_bed", "origin": "detector", "src": ["detector"], "p_yes": 0.0953, "detector": "sitting", "ok": false}
+{"t": 1994.0, "field": "patient_state", "value": "off_bed", "origin": "detector", "src": ["detector"], "p_yes": 0.8176, "detector": "off_bed", "ok": true}
+{"t": 2008.0, "field": "patient_state", "value": "sitting", "origin": "vlm", "src": ["detector"], "p_yes": 0.0601, "detector": "off_bed", "ok": false}
+{"t": 2014.0, "field": "patient_state", "value": "sitting", "origin": "detector", "src": ["detector"], "p_yes": 0.8808, "detector": "sitting", "ok": true}
+{"t": 2080.0, "field": "patient_state", "value": "off_bed", "origin": "detector", "src": ["detector"], "p_yes": 0.982, "detector": "off_bed", "ok": true}
+{"t": 2108.0, "field": "patient_state", "value": "sitting", "origin": "vlm", "src": ["head"], "p_yes": 0.2689, "detector": "sitting", "ok": false}
+{"t": 2124.0, "field": "patient_state", "value": "sitting", "origin": "vlm", "src": ["head"], "p_yes": 0.852, "detector": "sitting", "ok": true}
+{"t": 2142.0, "field": "patient_state", "value": "lying", "origin": "vlm", "src": ["head"], "p_yes": 0.9948, "detector": "lying", "ok": true}

@@ -206,10 +206,11 @@ def main():
                 d[2] += int(yes); d[3] += 1
             d[5] += int(yes and abs(r["time_s"] - r["t"]) <= 5)
         res[name] = dict(stats=st, alerts=len(al), changes=len(ch))
+        gpu = (f"GPU peak {st['gpu_peak_gb']:.1f} GB, GPU cache {st['gpu_cache_tokens']} tok, "
+               f"CPU archive {st['cpu_archive_gb']:.1f} GB" if "gpu_peak_gb" in st else
+               f"{st.get('engine', '')}, GPU reserved {st.get('gpu_used_gb')} GB")   # vllm_stream.py runs
         lines.append(f"- {name}: {st['stream_seconds'] / 60:.1f} min, real-time factor {st['realtime_factor']:.2f}, "
-                     f"GPU peak {st['gpu_peak_gb']:.1f} GB, GPU cache {st['gpu_cache_tokens']} tok, "
-                     f"CPU archive {st['cpu_archive_gb']:.1f} GB, mean s/op "
-                     + ", ".join(f"{k} {v:.3f}" for k, v in st["mean_s"].items() if v is not None))
+                     f"{gpu}, mean s/op " + ", ".join(f"{k} {v:.3f}" for k, v in st["mean_s"].items() if v is not None))
     s = macro_f1(*mon["state"], ["lying", "sitting", "off_bed"])
     o = f1_binary(*mon["other"]); x = f1_binary(*mon["exercise"])
     A = alert_tot

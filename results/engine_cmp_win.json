@@ -1,0 +1,250 @@
+[
+ {
+  "pair": "wspx_s1:wsvl8_s1",
+  "runs": {
+   "wspx_s1": {
+    "name": "wspx_s1",
+    "engine": "ours (transformers, KV reuse)",
+    "rtf": 6.143608014234334,
+    "run_s": 226.5769555568695,
+    "n": {
+     "state": 191,
+     "verify": 58,
+     "alert": 22
+    },
+    "per_call": {
+     "state": 0.7415657305592642,
+     "verify": 0.02874863969868627,
+     "alert": 0.2893766598267989
+    },
+    "time": {
+     "encode": 69.8375792503357,
+     "state": 141.63905453681946,
+     "verify": 1.6674211025238037,
+     "alert": 6.366286516189575
+    },
+    "gpu": 17.835811328,
+    "prompt_tokens": null,
+    "cached": null
+   },
+   "wsvl8_s1": {
+    "name": "wsvl8_s1",
+    "engine": "vllm 0.11.0",
+    "rtf": 19.532694308696446,
+    "run_s": 71.26513004302979,
+    "n": {
+     "state": 191,
+     "verify": 56,
+     "alert": 23
+    },
+    "per_call": {
+     "state": 0.31640726983235146,
+     "verify": 0.020420674766813005,
+     "alert": 0.11764323193094005
+    },
+    "time": {
+     "encode": 0,
+     "state": 60.433788537979126,
+     "verify": 1.1435577869415283,
+     "alert": 2.705794334411621
+    },
+    "gpu": 50.0,
+    "prompt_tokens": 1481.2925925925927,
+    "cached": 0.3404034014336828
+   }
+  },
+  "both_called": 191,
+  "same": {
+   "patient_state": 0.8848167539267016,
+   "other_person": 0.8795811518324608,
+   "exercising": 0.9057591623036649
+  },
+  "same_all": 0.7068062827225131
+ },
+ {
+  "pair": "wspx_s2:wsvl8_s2",
+  "runs": {
+   "wspx_s2": {
+    "name": "wspx_s2",
+    "engine": "ours (transformers, KV reuse)",
+    "rtf": 11.240304402320152,
+    "run_s": 193.6780288219452,
+    "n": {
+     "state": 118,
+     "verify": 31,
+     "alert": 14
+    },
+    "per_call": {
+     "state": 0.7415001513594288,
+     "verify": 0.0265004942494054,
+     "alert": 0.25907160554613384
+    },
+    "time": {
+     "encode": 95.27704334259033,
+     "state": 87.4970178604126,
+     "verify": 0.8215153217315674,
+     "alert": 3.627002477645874
+    },
+    "gpu": 17.839235584,
+    "prompt_tokens": null,
+    "cached": null
+   },
+   "wsvl8_s2": {
+    "name": "wsvl8_s2",
+    "engine": "vllm 0.11.0",
+    "rtf": 45.65136222422841,
+    "run_s": 47.687514543533325,
+    "n": {
+     "state": 118,
+     "verify": 28,
+     "alert": 15
+    },
+    "per_call": {
+     "state": 0.33231348304425257,
+     "verify": 0.022372330938066756,
+     "alert": 0.1176222801208496
+    },
+    "time": {
+     "encode": 0,
+     "state": 39.2129909992218,
+     "verify": 0.6264252662658691,
+     "alert": 1.7643342018127441
+    },
+    "gpu": 50.0,
+    "prompt_tokens": 1491.2422360248447,
+    "cached": 0.3211462368278562
+   }
+  },
+  "both_called": 118,
+  "same": {
+   "patient_state": 0.864406779661017,
+   "other_person": 0.8983050847457628,
+   "exercising": 0.8983050847457628
+  },
+  "same_all": 0.7203389830508474
+ },
+ {
+  "pair": "wspx_s1:wsvl16_s1",
+  "runs": {
+   "wspx_s1": {
+    "name": "wspx_s1",
+    "engine": "ours (transformers, KV reuse)",
+    "rtf": 6.143608014234334,
+    "run_s": 226.5769555568695,
+    "n": {
+     "state": 191,
+     "verify": 58,
+     "alert": 22
+    },
+    "per_call": {
+     "state": 0.7415657305592642,
+     "verify": 0.02874863969868627,
+     "alert": 0.2893766598267989
+    },
+    "time": {
+     "encode": 69.8375792503357,
+     "state": 141.63905453681946,
+     "verify": 1.6674211025238037,
+     "alert": 6.366286516189575
+    },
+    "gpu": 17.835811328,
+    "prompt_tokens": null,
+    "cached": null
+   },
+   "wsvl16_s1": {
+    "name": "wsvl16_s1",
+    "engine": "vllm 0.11.0",
+    "rtf": 17.443233647372445,
+    "run_s": 79.80171728134155,
+    "n": {
+     "state": 191,
+     "verify": 43,
+     "alert": 23
+    },
+    "per_call": {
+     "state": 0.3629290570763393,
+     "verify": 0.024510200633559118,
+     "alert": 0.11342554507048233
+    },
+    "time": {
+     "encode": 0,
+     "state": 69.31944990158081,
+     "verify": 1.053938627243042,
+     "alert": 2.6087875366210938
+    },
+    "gpu": 50.0,
+    "prompt_tokens": 2589.350194552529,
+    "cached": 0.29068483146320684
+   }
+  },
+  "both_called": 191,
+  "same": {
+   "patient_state": 0.8272251308900523,
+   "other_person": 0.8795811518324608,
+   "exercising": 0.8900523560209425
+  },
+  "same_all": 0.6387434554973822
+ },
+ {
+  "pair": "wspx_s2:wsvl16_s2",
+  "runs": {
+   "wspx_s2": {
+    "name": "wspx_s2",
+    "engine": "ours (transformers, KV reuse)",
+    "rtf": 11.240304402320152,
+    "run_s": 193.6780288219452,
+    "n": {
+     "state": 118,
+     "verify": 31,
+     "alert": 14
+    },
+    "per_call": {
+     "state": 0.7415001513594288,
+     "verify": 0.0265004942494054,
+     "alert": 0.25907160554613384
+    },
+    "time": {
+     "encode": 95.27704334259033,
+     "state": 87.4970178604126,
+     "verify": 0.8215153217315674,
+     "alert": 3.627002477645874
+    },
+    "gpu": 17.839235584,
+    "prompt_tokens": null,
+    "cached": null
+   },
+   "wsvl16_s2": {
+    "name": "wsvl16_s2",
+    "engine": "vllm 0.11.0",
+    "rtf": 40.13256452213096,
+    "run_s": 54.24522519111633,
+    "n": {
+     "state": 118,
+     "verify": 29,
+     "alert": 14
+    },
+    "per_call": {
+     "state": 0.39039869631751106,
+     "verify": 0.026945114135742188,
+     "alert": 0.11083885601588658
+    },
+    "time": {
+     "encode": 0,
+     "state": 46.06704616546631,
+     "verify": 0.7814083099365234,
+     "alert": 1.551743984222412
+    },
+    "gpu": 50.0,
+    "prompt_tokens": 2594.3291925465837,
+    "cached": 0.30078024932545183
+   }
+  },
+  "both_called": 118,
+  "same": {
+   "patient_state": 0.8728813559322034,
+   "other_person": 0.8898305084745762,
+   "exercising": 0.8983050847457628
+  },
+  "same_all": 0.7033898305084746
+ }
+]

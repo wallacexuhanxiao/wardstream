@@ -24,6 +24,8 @@
 | `train_head.py` | MMDuet 式"信息头"：Qwen3-VL 冻结不动，只在每帧最后一个视觉 token 的最终隐藏状态上训一个线性层（logistic regression），判断"这一帧值不值得开口"。<br>- 特征来自 `wardstream.py --features-only --dump-features`<br>- 标签：变化发生后 0–3 s 内的帧<br>- 按片段分 5 折交叉拟合：每段只用没见过它的那个头打分<br>- 正则强度 C 和累加阈值只在训练折上选<br>输出 `heads/info_head.npz`，用 `wardstream.py --trigger-head` 加载 |
 | `eval_wardstream.py` | 给 `wardstream.py` 的运行打分：把参考答案按 `stats.json` 里的片段偏移拼到流时间轴上，评监测、提醒精确率和召回、回溯问答（含检索诊断）和开销。加 `--serve <前缀>` 时，再汇总多床并发的结果 |
 | `make_demo.py`, `demo/` | 回放演示：每个流时间秒存一张 VLM 实际看到的帧，加上检测器文字和框、唤醒来源、VLM 回答、开口前核对、推送给护士的提醒和参考答案。每条提醒按 `eval_wardstream.py --alert-fields state` 的口径标成命中 / 状态对 / 报错 / 无标签。在 Finder 里双击 `demo/index.html` 就能看；画面是病人的热成像，只在本地看 |
+| `vllm_stream.py` | 对照组：同一套主动提醒流程（推荐配置）改用 vLLM 0.11.0 部署。每次调用把系统提示和最近 4 帧作为新请求发出，开前缀缓存；信息头的唤醒从 `--replay-head` 指定的运行里回放。输出格式和 `wardstream.py` 相同，`eval_wardstream.py` 可以直接打分 |
+| `compare_engines.py` | 对比两种部署：实时倍数、各类调用的耗时、调用 / 核对 / 提醒次数，以及两边在同一步回答是否一致 |
 | `ws.pbs` | `wardstream.py` 的作业脚本。`streams` 阶段跑两路长流 S1（1 号床，7 段）和 S2（其余 24 段）；`serve` 阶段在一张卡上同时起 `WS_SERVE_N` 路，用 barrier 同步启动 |
 | `stream_vlm.py` | 窗口式 streaming VLM：每 2 s 取最近 4 帧（1 fps），让模型输出 JSON 状态。可选：`--memory ledger`（文字账本记忆）、`--gate`（画面没变就跳过）、`--crop bed`（裁剪床位）、`--hints`（热成像提示） |
 | `stream_kv.py` | KV cache 版 streaming：每帧只编码一次并追加到 LLM 的 KV cache，问完回滚。回答方式 `--answer mcq`（选择题打分）或 `json`（生成 JSON）。缓存策略：`full` / `window` / `redundancy` / `event`，对照组 `reprefill`。`event` 策略用 `--trigger` 决定什么样的帧被固定保留成锚点：`vlm`（模型自己的判断变了，默认）、`vlm_state`（只看状态变化）、`pipe`（原 pipeline 的状态变了，配 `--pipe-run`）、`oracle`（参考答案的状态变了，仅作上限诊断，配 `--gt`）、`diff`（画面和上一个锚点差异超过 `--diff-thr`）、`uniform`（每 `--every` 秒一帧）、`sink`（流开头的几帧） |
@@ -119,6 +121,18 @@ cd /scratch/e0985859/wardstream && venv_baseline/bin/python code/make_demo.py --
 cd streaming_vlm && ssh nus-hopper 'cd /scratch/e0985859/wardstream && tar cf - demo/frames demo/data_*.js' | tar xf -
 ```
 
+和 vLLM 部署对照（REPORT 3.9 节）。vLLM 0.11.0 装在单独的环境 `venvs/vllm` 里；单床只需 1 张 GPU、8 核、64 GB 内存，可以排 interactive 队列（最长 2 小时，每人同时 1 个作业）：
+
+```bash
+ssh nus-hopper "bash -lc 'qsub -q interactive -l walltime=01:00:00 -l select=1:ncpus=8:mem=64gb:ngpus=1 -N ws_vllm -v WS_TAG=ws,WS_PHASES=vlsmoke+vllmcmp /scratch/e0985859/wardstream/code/ws.pbs'"
+```
+
+```bash
+cd /scratch/e0985859/wardstream && venv_baseline/bin/python code/compare_engines.py --runs runs --pairs wspx_s1:wsvl_s1,wspx_s2:wsvl_s2 --out logs/engine_cmp
+```
+
+给 vLLM 版改发 8 帧和 16 帧（`WS_PHASES=vlwin`，结果名 `wsvl8_*`、`wsvl16_*`），检查效果差距是不是来自更早的上下文。
+
 训练信息头并用它重跑长流（`WS_PHASES` 里三个阶段可以分开跑）：
 
 ```bash
@@ -133,3 +147,6 @@ ssh nus-hopper "bash -lc 'qsub -q auto -l walltime=02:00:00 -l select=1:ncpus=12
 - **Qwen3-VL 跑不起来**：要用 `pt27cu128` 环境（transformers 5.2）。这个环境没有 `accelerate`，所以加载时不能用 `device_map`；它的 OpenCV 需要 X11 兼容库，`job.pbs` 已自动设置 `LD_LIBRARY_PATH`。
 - **作业中途退出**：`/scratch` 是网络文件系统，作业运行时不要整体覆盖它正在读的计划文件。现在的 `job2.pbs` 启动时就把计划整个读进内存。
 - **KV 打分失真**：答案词的首个 token 可能被切成泛化碎片（如 sitting → `s`），导致选项概率没有区分度。现在改用 A/B/C 字母和 Yes/No，它们都是单个 token。
+- **vLLM 装不上**：容器设了 `PIP_CONSTRAINT`，把 pydantic 锁在 2.10.6，和 vLLM 0.11.0 冲突。在新环境里安装前先 `unset PIP_CONSTRAINT`。另外登录节点的 `/tmp` 只有约 1.5 GB，pip 下载会报"磁盘空间不足"，要把 `TMPDIR` 设到 `/scratch` 下。
+- **vLLM 引擎起不来（`libcuda.so cannot found`）**：Triton 按容器登记的路径 `/usr/local/cuda/compat/lib` 找驱动，但这个路径在计算节点上不存在。`ws.pbs` 里已设 `TRITON_LIBCUDA_PATH=/.singularity.d/libs`，指向 Singularity 挂进来的驱动。
+- **单床作业不用要 200 GB 内存**：200 GB 是给 ReKV 的 CPU 存档和多床压测准备的。不开存档的单床作业实际只用约 23 GB，申请 64 GB 就够了。

@@ -1,0 +1,20 @@
+{
+ "manifest": "/scratch/e0985859/wardstream/clips_manifest.json",
+ "clips": "/scratch/e0985859/wardstream/clips",
+ "model": "/scratch/e0985859/wardstream/hf_home/hub/models--Qwen--Qwen3-VL-8B-Instruct/snapshots/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+ "out": "/scratch/e0985859/wardstream/runs/wsvl16_s1",
+ "stream": "c19,c10,c27,c09,c03,c29,c31",
+ "signals": "/scratch/e0985859/wardstream/signals",
+ "window": 16,
+ "step": 2,
+ "heartbeat": 30,
+ "trigger_detector": true,
+ "trigger_diff": 16.0,
+ "replay_head": "/scratch/e0985859/wardstream/runs/wspf_s1",
+ "verify": true,
+ "alert_fields": "patient_state",
+ "flipback": 10.0,
+ "max_seconds": 0,
+ "gpu_mem": 0.35,
+ "max_model_len": 8192
+}

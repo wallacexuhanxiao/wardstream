@@ -13,6 +13,7 @@
 #   WS_SERVE_SEC stream seconds per bed in the serve phase
 #   phase "percep": runs with --perception text / marks / both (needs signals/ from pipeline_signals.py)
 #   phases "features train head": informative-head features, training (train_head.py), live runs
+#   phases "vlsmoke vllmcmp": the recommended config served by vLLM (vllm_stream.py) vs ours, one process at a time
 set -uo pipefail
 W=/scratch/e0985859/wardstream
 IMAGE=/app1/common/singularity-img/hopper/pytorch/pytorch_2.7.0_cuda_12.8.sif
@@ -154,5 +155,43 @@ if [[ " $PHASES " == *" stateflip "* ]]; then   # state-only alerts plus: no A->
     sleep 20
   done
   wait
+fi
+VL=$W/venvs/vllm/bin/python                  # vLLM 0.11.0 in its own venv (venvs/vllm)
+vl() {  # name stream extra...: the same alert loop served by vLLM (vllm_stream.py)
+  local name=$1 stream=$2; shift 2
+  mkdir -p $W/runs/$name
+  singularity exec --nv -e --env LD_LIBRARY_PATH=$COMPAT:/usr/local/cuda/compat/lib:/.singularity.d/libs \
+    --env HF_HUB_OFFLINE=1 --env TRANSFORMERS_OFFLINE=1 --env PYTHONNOUSERSITE=1 --env OMP_NUM_THREADS=2 \
+    --env XDG_CACHE_HOME=$W/cache --env VLLM_CACHE_ROOT=$W/cache/vllm --env PYTHONPATH=$W/code \
+    --env TRITON_LIBCUDA_PATH=/.singularity.d/libs \
+    "$IMAGE" $VL -u $W/code/vllm_stream.py --manifest $W/clips_manifest.json --clips $W/clips --model $MODEL \
+    --out $W/runs/$name --stream $stream "$@" > $W/runs/$name/run.log 2>&1 < /dev/null
+  echo "$name rc=$? $(date +%T)"
+}
+VLARGS="--signals $W/signals --trigger-detector --trigger-diff 16 --verify --alert-fields patient_state --flipback 10"
+if [[ " $PHASES " == *" vlsmoke "* ]]; then     # 2 min of S1 through vLLM, to catch setup bugs early
+  vl ${TAG}vl_smoke $S1 $VLARGS --replay-head $W/runs/${TAG}pf_s1 --max-seconds 120
+  tail -5 $W/runs/${TAG}vl_smoke/run.log; wc -l $W/runs/${TAG}vl_smoke/{alerts,verify,steps}.jsonl
+fi
+if [[ " $PHASES " == *" vllmcmp "* ]]; then     # recommended config, one process at a time: ours (px) vs vLLM (vl)
+  for s in 1 2; do
+    st=S$s; name=${TAG}px_s$s
+    [[ -s $W/runs/$name/stats.json ]] && { echo "skip $name"; continue; }
+    ws $name ${!st} $PRO --trigger-head $W/heads/info_head_text.npz --verify --alert-fields patient_state --flipback 10
+  done
+  for s in 1 2; do
+    st=S$s; name=${TAG}vl_s$s
+    [[ -s $W/runs/$name/stats.json ]] && { echo "skip $name"; continue; }
+    vl $name ${!st} $VLARGS --replay-head $W/runs/${TAG}pf_s$s
+  done
+fi
+if [[ " $PHASES " == *" vlwin "* ]]; then       # REPORT 3.9 check: does giving vLLM more frames close the gap to ours?
+  for w in 8 16; do
+    for s in 1 2; do
+      st=S$s; name=${TAG}vl${w}_s$s
+      [[ -s $W/runs/$name/stats.json ]] && { echo "skip $name"; continue; }
+      vl $name ${!st} $VLARGS --window $w --replay-head $W/runs/${TAG}pf_s$s
+    done
+  done
 fi
 echo "end $(date -Is)"

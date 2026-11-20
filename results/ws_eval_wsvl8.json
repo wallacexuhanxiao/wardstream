@@ -1,0 +1,345 @@
+{
+ "wsvl8_s1": {
+  "stats": {
+   "engine": "vllm 0.11.0",
+   "stream": "c19,c10,c27,c09,c03,c29,c31",
+   "segments": [
+    {
+     "clip": "c19",
+     "offset": 0,
+     "dur": 198.0,
+     "frames": 199
+    },
+    {
+     "clip": "c10",
+     "offset": 199,
+     "dur": 199.66666666666666,
+     "frames": 200
+    },
+    {
+     "clip": "c27",
+     "offset": 399,
+     "dur": 196.33333333333334,
+     "frames": 197
+    },
+    {
+     "clip": "c09",
+     "offset": 596,
+     "dur": 199.66666666666666,
+     "frames": 200
+    },
+    {
+     "clip": "c03",
+     "offset": 796,
+     "dur": 199.66666666666666,
+     "frames": 200
+    },
+    {
+     "clip": "c29",
+     "offset": 996,
+     "dur": 196.33333333333334,
+     "frames": 197
+    },
+    {
+     "clip": "c31",
+     "offset": 1193,
+     "dur": 198.0,
+     "frames": 199
+    }
+   ],
+   "stream_seconds": 1392.0,
+   "run_seconds": 71.26513004302979,
+   "realtime_factor": 19.532694308696446,
+   "frames": 1392,
+   "steps": 696,
+   "full_answers": 191,
+   "alerts": 23,
+   "mean_s": {
+    "state": 0.31640726983235146,
+    "verify": 0.020420674766813005,
+    "alert": 0.11764323193094005
+   },
+   "sum_s": {
+    "state": 60.433788537979126,
+    "verify": 1.1435577869415283,
+    "alert": 2.705794334411621
+   },
+   "prompt_tokens_mean": 1481.2925925925927,
+   "cached_token_share": 0.3404034014336828,
+   "gpu_used_gb": 50.0,
+   "gpu_mem_fraction": 0.35,
+   "perception": "text",
+   "trigger": "head(replayed)+detector+diff",
+   "alert_rule": "change+verify",
+   "verify_calls": 56,
+   "alert_fields": [
+    "patient_state"
+   ],
+   "flipback": 10.0,
+   "flipback_skipped": 10
+  },
+  "alerts": 23,
+  "changes": 17
+ },
+ "wsvl8_s2": {
+  "stats": {
+   "engine": "vllm 0.11.0",
+   "stream": "c01,c02,c04,c05,c06,c07,c08,c11,c12,c13,c14,c15,c16,c17,c18,c20,c21,c22,c23,c24,c25,c26,c28,c30",
+   "segments": [
+    {
+     "clip": "c01",
+     "offset": 0,
+     "dur": 348.3333333333333,
+     "frames": 349
+    },
+    {
+     "clip": "c02",
+     "offset": 349,
+     "dur": 116.66666666666667,
+     "frames": 117
+    },
+    {
+     "clip": "c04",
+     "offset": 466,
+     "dur": 95.66666666666667,
+     "frames": 96
+    },
+    {
+     "clip": "c05",
+     "offset": 562,
+     "dur": 55.333333333333336,
+     "frames": 56
+    },
+    {
+     "clip": "c06",
+     "offset": 618,
+     "dur": 89.0,
+     "frames": 90
+    },
+    {
+     "clip": "c07",
+     "offset": 708,
+     "dur": 42.333333333333336,
+     "frames": 43
+    },
+    {
+     "clip": "c08",
+     "offset": 751,
+     "dur": 55.666666666666664,
+     "frames": 56
+    },
+    {
+     "clip": "c11",
+     "offset": 807,
+     "dur": 35.0,
+     "frames": 36
+    },
+    {
+     "clip": "c12",
+     "offset": 843,
+     "dur": 72.33333333333333,
+     "frames": 73
+    },
+    {
+     "clip": "c13",
+     "offset": 916,
+     "dur": 33.8,
+     "frames": 34
+    },
+    {
+     "clip": "c14",
+     "offset": 950,
+     "dur": 142.33333333333334,
+     "frames": 143
+    },
+    {
+     "clip": "c15",
+     "offset": 1093,
+     "dur": 36.0,
+     "frames": 37
+    },
+    {
+     "clip": "c16",
+     "offset": 1130,
+     "dur": 70.33333333333333,
+     "frames": 71
+    },
+    {
+     "clip": "c17",
+     "offset": 1201,
+     "dur": 91.33333333333333,
+     "frames": 92
+    },
+    {
+     "clip": "c18",
+     "offset": 1293,
+     "dur": 8.333333333333334,
+     "frames": 9
+    },
+    {
+     "clip": "c20",
+     "offset": 1302,
+     "dur": 270.1666666666667,
+     "frames": 270
+    },
+    {
+     "clip": "c21",
+     "offset": 1573,
+     "dur": 109.0,
+     "frames": 110
+    },
+    {
+     "clip": "c22",
+     "offset": 1683,
+     "dur": 32.0,
+     "frames": 33
+    },
+    {
+     "clip": "c23",
+     "offset": 1716,
+     "dur": 86.66666666666667,
+     "frames": 87
+    },
+    {
+     "clip": "c24",
+     "offset": 1803,
+     "dur": 39.333333333333336,
+     "frames": 40
+    },
+    {
+     "clip": "c25",
+     "offset": 1843,
+     "dur": 95.66666666666667,
+     "frames": 96
+    },
+    {
+     "clip": "c26",
+     "offset": 1939,
+     "dur": 15.666666666666666,
+     "frames": 16
+    },
+    {
+     "clip": "c28",
+     "offset": 1955,
+     "dur": 178.0,
+     "frames": 179
+    },
+    {
+     "clip": "c30",
+     "offset": 2134,
+     "dur": 42.0,
+     "frames": 43
+    }
+   ],
+   "stream_seconds": 2177.0,
+   "run_seconds": 47.687514543533325,
+   "realtime_factor": 45.65136222422841,
+   "frames": 2176,
+   "steps": 1088,
+   "full_answers": 118,
+   "alerts": 15,
+   "mean_s": {
+    "state": 0.33231348304425257,
+    "verify": 0.022372330938066756,
+    "alert": 0.1176222801208496
+   },
+   "sum_s": {
+    "state": 39.2129909992218,
+    "verify": 0.6264252662658691,
+    "alert": 1.7643342018127441
+   },
+   "prompt_tokens_mean": 1491.2422360248447,
+   "cached_token_share": 0.3211462368278562,
+   "gpu_used_gb": 50.0,
+   "gpu_mem_fraction": 0.35,
+   "perception": "text",
+   "trigger": "head(replayed)+detector+diff",
+   "alert_rule": "change+verify",
+   "verify_calls": 28,
+   "alert_fields": [
+    "patient_state"
+   ],
+   "flipback": 10.0,
+   "flipback_skipped": 7
+  },
+  "alerts": 15,
+  "changes": 3
+ },
+ "summary": {
+  "state": {
+   "macro_f1": 0.7133529610512029,
+   "acc": 0.8579528498955535,
+   "recall": {
+    "lying": 0.922,
+    "sitting": 0.604,
+    "off_bed": 0.6
+   },
+   "n": 3351
+  },
+  "other": {
+   "f1": 0.8116480793060719,
+   "precision": 0.7065803667745415,
+   "recall": 0.9534206695778749,
+   "acc": 0.8938547486033519,
+   "n": 2864
+  },
+  "exercise": {
+   "f1": 0.5716272600834493,
+   "precision": 0.5700416088765603,
+   "recall": 0.5732217573221757,
+   "acc": 0.7535014005602241,
+   "n": 2499
+  },
+  "alerts": {
+   "alerts": 38,
+   "alert_hits": 13,
+   "changes": 20,
+   "change_hits": 13,
+   "exits": 8,
+   "exit_hits": 8,
+   "minutes": 59.483333333333334,
+   "steps": 1784,
+   "full_answers": 309
+  },
+  "alert_src": {
+   "detector": [
+    25,
+    10
+   ],
+   "head": [
+    13,
+    4
+   ],
+   "diff": [
+    6,
+    3
+   ],
+   "(none)": [
+    1,
+    0
+   ]
+  },
+  "alert_origin": {
+   "vlm": [
+    20,
+    5
+   ],
+   "detector": [
+    18,
+    8
+   ]
+  },
+  "verify": {
+   "rejected/False": 39,
+   "vlm_no/False": 31,
+   "det_disagrees/False": 17,
+   "accepted/False": 25,
+   "accepted/True": 13,
+   "rejected/True": 5,
+   "vlm_no/True": 4,
+   "det_disagrees/True": 3
+  },
+  "qa": {},
+  "qa_diag": {}
+ }
+}
